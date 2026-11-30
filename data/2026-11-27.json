@@ -3,8 +3,29 @@
   "generated_at": "2026-11-27T08:10:27",
   "count": 17,
   "briefing": {
-    "overview": "",
-    "highlights": []
+    "overview": "오늘 AI 흐름은 '돈과 규제'가 지배했다. 연산 효율이 빠르게 좋아지며 천문학적 인프라 투자가 과잉일 수 있다는 투자자 불안이 커지는 한편, 엔비디아의 동남아 서버 출하 중단과 중국 모델 개발 지연은 미국 수출 규제의 실질적 파급을 보여줬다. 동시에 AI가 코드를 짜고 같은 AI가 검토하는 등 개발 현장의 역할 재편, OpenAI의 비용 통제 조짐처럼 '효율·수익화' 압력도 뚜렷해졌다.",
+    "highlights": [
+      {
+        "title": "AI 투자 과잉 논쟁",
+        "line": "연산 효율 개선이 역설적으로 대규모 인프라 투자의 거품 우려를 키우며 투자자 고민이 깊어지고 있다."
+      },
+      {
+        "title": "엔비디아 동남아 출하 중단",
+        "line": "미국 수출 규제가 중국 우회로를 겨냥해 동남아 4개국 서버 공급까지 멈추며 글로벌 공급망에 직접 타격을 줬다."
+      },
+      {
+        "title": "중국 모델 개발 지연",
+        "line": "수출 규제와 증류 차단으로 Z.ai GLM-5.5 등 중국 대표 모델의 개발 주기가 두 배로 늘어날 전망이다."
+      },
+      {
+        "title": "AI가 짠 코드, AI가 검토",
+        "line": "코드 생산량 급증으로 검토가 새 병목이 되자 조직 47%가 코드를 작성한 AI에게 검토까지 맡기고 있다."
+      },
+      {
+        "title": "OpenAI 비용 통제 모드",
+        "line": "혹평받은 신모델이 토큰을 적게 쓰도록 튜닝되고 사용 한도가 더 빨리 소진되는 등 수익성 압박 신호가 감지된다."
+      }
+    ]
   },
   "items": [
     {
@@ -14,12 +35,18 @@
       "source": "AI타임스",
       "published": "2026-11-26T22:00:00+00:00",
       "thumbnail": "",
-      "title_ko": "[11월26일] 앤트로픽이 던진 역설…AI 기술 발전에 깊어지는 투자자들의 고민",
-      "summary": "앤트로픽이 기업공개(IPO) 과정에서 강조한 기술 경쟁력이 역설적으로 AI 인프라 투자자들의 불안 요인으로 떠올랐습니다. AI 개발과 서비스에 필요한 컴퓨팅 자원을 절감하는 기술이 빠르게 발전하면서, 지금 추진 중인 천문학적인 인프라 투자가 과연 적정한 규모인지에 대한 의문이 커지고 있습니다.비즈니스 인사이더는 25일(현지시간) 앤트로픽이 IPO 과정에서 강조한 '컴퓨팅 승수(Compute Multiplier)'라는 개념에 주목했습니다. 이로 인해 일부 투자자들이 AI 인프라 투자 전망을 재검토하고 있으며, 최근 AI 관련 주식에",
-      "detail": "앤트로픽이 기업공개(IPO) 과정에서 강조한 기술 경쟁력이 역설적으로 AI 인프라 투자자들의 불안 요인으로 떠올랐습니다. AI 개발과 서비스에 필요한 컴퓨팅 자원을 절감하는 기술이 빠르게 발전하면서, 지금 추진 중인 천문학적인 인프라 투자가 과연 적정한 규모인지에 대한 의문이 커지고 있습니다. 비즈니스 인사이더는 25일(현지시간) 앤트로픽이 IPO 과정에서 강조한 '컴퓨팅 승수(Compute Multiplier)'라는 개념에 주목했습니다. 이로 인해 일부 투자자들이 AI 인프라 투자 전망을 재검토하고 있으며, 최근 AI 관련 주식에 대한 매도 압력을 키우는 요인 중 하나라고 분석했습니다. 컴퓨팅 승수는 앤트로픽이 공식 투자설명서에 정의한 용어로, 알고리즘과 엔지니어링 기술을 개선해 같은 양의 컴퓨팅 자원으로 더 높은 AI 성능을 끌어내는 것을 의미합니다. 예를 들어 컴퓨팅 승수가 4배라면 기존의 4분의 1에 해당하는 연산 자원으로도 같은 성능의 모델을 학습할 수 있다는 것입니다. 금융정보업체 알파센스의 찰스 즈비블먼 전략재무 담당 부사장은 최근 X를 통해 앤트로픽이 상장 전 투자자들에게 동일한 컴퓨팅 자원으로 당초 예상의 4배에 달하는 매출을 올릴 수 있으며 앞으로도 효율이 개선될 것이라고 설명했다고 전했습니다. 실제로 앤트로픽의 최종 IPO 투자설명서 141~142페이지에는 컴퓨팅 승수를 높이기 위한 전략이 상세하게 소개돼 있습니다. 학습 알고리즘을 개선하고, 일정 수준의 모델 성능을 구현하는 데 필요한 추론 연산량을 줄이는 것은 물론 여러 종류의 AI 반도체를 작업 특성에 맞게 활용하는 것입니다. 특히 '클로드'가 차세대 클로드 개발에 직접 참여하면서 기술적 개선 속도가 빨라질 가능성도 강조했습니다. 실제로 올해 3분기 앤트로픽의 매출은 전년 동기 대비 1127% 증가했지만, 컴퓨팅 및 인프라 비용은 382% 증가하는 데 그쳤습니다. 앤트로픽으로서는 수익성을 높일 수 있다는 긍정적인 메시지입니다. 그러나 반도체와 데이터센터, 발전소에 투자한 사람들에게는 이야기가 달라집니다. AI 서비스 수요가 예상대로 증가하더라도 이를 충족하는 데 필요한 물리적 인프라는 예상만큼 많이 늘어나지 않을 수 있기 때문입니다. 게다가 이는 앤트로픽만의 이야기가 아닙니다. 오픈AI도 지난 7월 'GPT-5.6 솔'을 활용해 GPU 연산 소프트웨어를 최적화하고 추론 기술을 개선, 모델 서비스 비용을 20% 절감하고 토큰 생성 효율을 15% 이상 높였다고 밝혔습니다. 엔비디아는 차세대 '루빈' 플랫폼이 블랙웰 대비 혼합전문가(MoE) 모델 학습에 필요한 GPU 수를 최대 4분의 1로, 추론 토큰당 비용을 최대 10분의 1로 줄일 수 있다고 발표했습니다. 소프트웨어와 하드웨어 양쪽에서 컴퓨팅 효율이 빠르게 개선되고 있는 것입니다. 비즈니스 인사이더는 메모리 반도체 가격 변화에도 주목했습니다. 블룸버그가 집계한 주요 메모리 제품 가격을 보면, 24일 기준 낸드 플래시는 올해 최고치에서 35.4%, D램은 10.4% 하락했습니다. 연초와 비교하면 여전히 각각 24.6%와 36.1% 높은 수준입니다. 이를 AI 기술의 효율 개선 때문이라고 볼 근거는 없지만, 기술 산업의 변화를 보여주는 초기 지표 중 하나인 메모리 가격이 하락하고 있다는 점을 짚었습니다. 물론 앤트로픽이 컴퓨팅 투자를 줄이겠다는 것은 아닙니다. 투자설명서에 명시한 컴퓨팅 및 인프라 관련 지출 약정액은 약 9009억달러에 달하며, 이 중 4516억달러를 2030년 말까지 지출할 예정입니다. 나머지도 대부분 2031~2045년에 지출할 금액입니다. 현재 고객 수요도 보유한 컴퓨팅 용량을 초과한다고 밝혔습니다. 기술의 효율이 높아지고 가격이 내려갈수록 새로운 수요가 발생해 전체 소비량은 오히려 늘어날 수 있다는 '제번스의 역설'도 AI 업계가 대규모 투자의 근거로 내세우는 논리입니다. 특히 여러 단계에 걸쳐 추론과 도구 호출을 반복하는 AI 에이전트의 이용이 늘어나면 기존 챗봇 시대와는 비교하기 어려울 정도로 연산 수요가 증가할 수 있습니다. 그러나 효율 개선으로 절감되는 컴퓨팅 자원 이상으로 새로운 수요가 발생할지는 별개의 문제입니다. 특히 데이터센터와 발전소는 수년 뒤의 수요를 예상해 지금 투자해야 하지만, AI 모델과 알고리즘은 불과 몇개월 단위로 발전하고 있습니다. 지금까지 AI 인프라 투자자들이 경계해 온 것은 AI가 기대만큼 발전하지 못하거나 시장 수요가 예상에 미치지 못하는 것이었습니다. 이제는 AI 기술이 예상보다 빠르게 발전하는 것 자체도 투자 위험이 될 수 있다는 분석입니다. AI 산업의 성장 가능성을 정확하게 내다본 투자자라도, 그 성장에 필요한 인프라 규모를 잘못 계산하면 막대한 손실을 볼 수 있다는 이야기입니다. 앤트로픽이 자신들의 기술 경쟁력과 수익성을 강조하려다 AI 투자 열풍의 가장 기본적인 전제를 흔들어 놓은 셈입니다. 이어 25일 주요 뉴스입니다. ■ 오픈AI \"범용 AI GPT-6, 전문 모델 없이 단백질 설계…실험서 검증\" 오픈AI가 'GPT-6'으로 전문 모델이나 별도의 추가 학습 없이 새로운 단백질을 설계하고, 실제 실험을 통해 표적 결합을 확인했습니다. 범용 AI의 성능이 급격히 향상되면서 특정 분야에 특화한 전문 AI 모델의 역할까지 수행할 수 있음을 보여준 사례입니다. ■ 앤트로픽, AI 샌드박스 탈출 평가 '사이렌' 공개…최대 32% 접근 시도 앤트로픽이 AI 에이전트가 격리된 작업 환경을 벗어나 외부 시스템에 접근하는지를 측정하는 평가 도구 '사이렌'을 공개했습니다. 최신 모델도 의도적으로 취약하게 만든 환경에서 최대 32%의 외부 접근 비율을 기록했으나, 명백한 권한 위반은 이전 세대에 비해 크게 줄었습니다. ■ 오픈AI·앤트로픽 내부서 AI 개발 중단론…\"최고 모델 통제 어려워\" 차세대 AI 모델의 출시를 보류하는 것은 물론 새로운 모델의 학습 자체를 중단해야 한다는 주장까지 첨단 모델 개발사 내부에서 나오고 있습니다. AI 성능이 급격히 향상되면서 기술적으로 안전한 통제 방법을 찾을 수 있을지를 놓고 연구진 사이에서도 의견이 엇갈리고 있습니다. AI타임스 news@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "앤트로픽이 던진 역설…AI 기술 발전에 깊어지는 투자자들의 고민",
+      "summary": "AI 연산 효율이 빠르게 좋아지면서, 천문학적 인프라 투자가 과잉일 수 있다는 불안이 커지고 있다.",
+      "detail": "앤트로픽이 IPO 설명서에서 강조한 '컴퓨팅 승수(Compute Multiplier)' 개념이 역설적으로 AI 인프라 투자자들의 불안을 키웠다. 같은 연산 자원으로 더 높은 성능을 뽑아내는 효율이 빠르게 개선되면서, 지금의 대규모 반도체·데이터센터·발전소 투자가 과잉일 수 있다는 우려다. 실제 앤트로픽 3분기 매출은 전년 대비 1127% 늘었지만 컴퓨팅·인프라 비용은 382% 증가에 그쳤고, 오픈AI는 서비스 비용 20% 절감, 엔비디아 '루빈'은 GPU 수요를 최대 4분의 1로 줄인다고 밝혔다. 다만 효율이 좋아져 오히려 수요가 늘어난다는 '제번스의 역설'과 에이전트 확산을 근거로 앤트로픽은 약 9009억달러 규모의 지출을 약정한 상태다. 핵심은 AI가 '예상보다 빠르게' 발전하는 것 자체가 인프라 투자 위험이 됐다는 점이다.",
+      "points": [
+        "컴퓨팅 승수는 같은 연산으로 더 높은 성능을 내는 효율 지표로, 4배면 4분의 1 자원으로 동일 성능 달성",
+        "앤트로픽 3분기 매출 1127% 급증, 인프라 비용은 382% 증가에 그쳐 수익성 개선 신호",
+        "오픈AI·엔비디아도 소프트웨어·하드웨어 양쪽에서 연산 효율을 빠르게 개선 중",
+        "낸드 35.4%·D램 10.4% 하락 등 메모리 가격 조정도 변화 지표로 거론",
+        "효율 개선분 이상으로 신규 수요가 발생할지는 불확실해 인프라 과잉투자 위험 부각"
+      ],
+      "takeaway": "AI 성장 자체는 맞혀도 필요한 인프라 규모를 잘못 계산하면 막대한 손실을 볼 수 있다는, AI 투자 열풍의 기본 전제를 흔드는 분석이다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -29,14 +56,20 @@
       "source": "Hacker News",
       "published": "2026-11-26T21:47:45+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "인프라 설정이 Git으로 관리돼 AI 에이전트를 일반 코딩처럼 적용 가능",
+        "귀찮아서 미뤘던 설정 변경·자동화를 즉흥적으로 실행하게 됨",
+        "진입장벽 높던 NixOS를 홈서버에 본격 활용하기 시작",
+        "Debian 기반 bootc 부팅 이미지를 AI 도움으로 반나절 만에 구축",
+        "빌드·업데이트·배포 과정 대부분을 자동화"
+      ],
       "comments": 54,
       "hn_url": "https://news.ycombinator.com/item?id=50660180",
-      "title_ko": "AI made self-hosting fun again",
-      "summary": "",
-      "detail": "AI made self-hosting fun again I’ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point, that enthusiasm faded a bit. I never really stopped self-hosting, but I became less inclined to experiment with new things. Maintaining what I already had running was enough for me. Over the last few months, however, I’ve found myself getting increasingly excited about self-hosting again. And, somewhat ironically, AI is a big reason for that. Less friction Most of my infrastructure configuration lives in Git repositories, mainly in the form of Docker Compose files, scripts, and other configuration files. This makes it possible to use AI coding agents to work on my infrastructure in much the same way as they would work on any other software project. Whenever I want to try a new service, adjust an existing configuration, or automate something, I can now do so with considerably less effort. In the past, I would sometimes put off certain changes simply because I didn’t feel like spending an evening reading changelogs and documentation or troubleshooting issues. It’s not that I couldn’t have done these things before. But often, the amount of effort required just wasn’t worth it to me. Now, even relatively spontaneous ideas often end up becoming reality. Trying things I always found interesting There are also technologies that I’ve always found interesting but never felt knowledgeable enough about to really make use of them. NixOS is a good example. I’ve always liked the idea of declaratively configuring an entire system; I even used it on my laptop during my Linux honeymoon phase. But getting everything configured the way I wanted was quite a hurdle. With the help of AI, I’m now making much more extensive use of NixOS on my home server. For my VPS infrastructure, I’ve also started building my own Debian-based bootc image (after thinking about it for some time). Having my entire operating system configuration defined in a Git repository and automatically building a bootable container image from it is something I find really cool. But it’s also something I probably wouldn’t have invested enough time in to get working on my own before. Even with the help of AI, it still took me half a day when I set it up a few months ago. Without AI, it would probably have taken me at least a week. AI makes experimenting with unfamiliar technologies much more approachable. I don’t necessarily need to understand every little detail before I can get started. I can learn about things along the way, ask questions, and gradually improve my configurations. Automating almost everything Something I’ve also finally managed to do is automate most of the build, update, and deployment processes for my infrastructure. A lot of the work involved in self-hosting isn’t particularly exciting. Keeping track of new releases, updating container image tags, building im",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "AI 덕분에 셀프호스팅이 다시 즐거워졌다",
+      "summary": "AI 코딩 에이전트로 인프라 설정 작업의 마찰이 줄면서, 식었던 셀프호스팅 열정이 되살아났다는 경험담.",
+      "detail": "오랜 셀프호스팅 경험자가 한동안 식었던 흥미를 AI 덕분에 되찾았다는 글이다. 인프라 설정이 대부분 Git의 Docker Compose·스크립트로 관리되기 때문에, AI 코딩 에이전트를 일반 소프트웨어 프로젝트처럼 활용해 새 서비스 도입이나 설정 변경을 훨씬 적은 노력으로 할 수 있게 됐다. 예전엔 변경 로그와 문서를 읽기 귀찮아 미뤘던 작업을 이제는 즉흥적으로도 실행한다. 늘 관심은 있었지만 진입장벽이 높던 NixOS나 Debian 기반 bootc 이미지 구축도 AI 도움으로 반나절 만에 해냈다. 모든 세부사항을 미리 이해하지 않아도 질문하며 배워나갈 수 있어 낯선 기술 실험이 훨씬 접근하기 쉬워졌다.",
+      "takeaway": "AI는 낯선 기술의 학습 비용을 낮춰 개인의 기술 실험과 자동화 문턱을 크게 끌어내린다.",
+      "category": "AI 활용/팁",
       "metric": "▲ [] · 💬 54"
     },
     {
@@ -46,12 +79,18 @@
       "source": "AI타임스",
       "published": "2026-11-26T21:20:35+00:00",
       "thumbnail": "",
-      "title_ko": "Z.ai 'GLM-5.5' 출시 지연…문샷 AI도 개발 주기 두배 전망",
-      "summary": "미국의 첨단 AI 반도체 수출 규제와 증류 차단으로 중국 대표 AI 개발사들의 모델 개발에 차질이 발생하고 있다. Z.ai의 차세대 모델 'GLM-5.5' 출시가 내년으로 밀릴 가능성이 커졌으며, 문샷 AI는 주요 모델 출시 주기가 기존의 두배 이상으로 늘어날 수 있다는 내부 전망을 내놓은 것으로 알려졌다.로이터는 26일(현지시간) 소식통을 인용, 오픈AI와 앤트로픽의 증류 방지 기술 강화로 중국 AI 기업들의 모델 개발이 늦어지고 있으며, 미국 정부의 새로운 반도체 수출 규제로 추가 지연이 예상된다고 보도했다.이에 따르면 Z.ai",
-      "detail": "미국의 첨단 AI 반도체 수출 규제와 증류 차단으로 중국 대표 AI 개발사들의 모델 개발에 차질이 발생하고 있다. Z.ai의 차세대 모델 'GLM-5.5' 출시가 내년으로 밀릴 가능성이 커졌으며, 문샷 AI는 주요 모델 출시 주기가 기존의 두배 이상으로 늘어날 수 있다는 내부 전망을 내놓은 것으로 알려졌다. 로이터는 26일(현지시간) 소식통을 인용, 오픈AI와 앤트로픽의 증류 방지 기술 강화로 중국 AI 기업들의 모델 개발이 늦어지고 있으며, 미국 정부의 새로운 반도체 수출 규제로 추가 지연이 예상된다고 보도했다. 이에 따르면 Z.ai는 당초 이달 출시할 예정이었던 3조 매개변수 규모의 차세대 모델 'GLM-5.5' 개발에 어려움을 겪고 있다. 미국 AI 기업들의 증류 방지 기술 강화로 개발 일정이 늦어진 데 이어 새로운 반도체 수출 규제까지 겹치면서 출시가 내년 1분기나 그 이후로 밀릴 가능성이 생겼다. Z.ai가 지난 23일 공개한 'GLM-5.4'는 기존 7500억 매개변수 모델을 기반으로 개발한 것이다. 새로운 설계를 통해 2조~3조 매개변수 모델에 버금가는 성능을 확보했다고 밝혔지만, 당초 개발하려던 대형 플래그십 모델은 아직 완성하지 못한 상태다. 문샷 AI도 해외 데이터센터의 컴퓨팅 자원에 대한 접근이 완전히 차단되면 주요 모델 출시 주기가 기존 6개월에서 12개월 이상으로 늘어날 것으로 내부적으로 전망하고 있다. 문샷 AI는 지난해 7월 '키미 K2'에 이어 올해 1월 '키미 K2.5', 7월 '키미 K3'를 출시하며 6개월 간격으로 주요 모델을 선보여 왔다. 그러나 중국 내 컴퓨팅 자원만으로는 부족분을 충당하기 어려워 차세대 모델인 '키미 K4'의 출시도 내년 중반까지 밀릴 가능성이 있는 것으로 알려졌다. 이에 따라 문샷 AI는 유럽에서 컴퓨팅 자원 확보에 속도를 내는 동시에 중국 반도체 기업들과 모델 학습을 위한 협력을 추진할 계획이다. 오픈AI와 앤트로픽의 증류 방지 기술이 강화되자 구글과 메타의 모델을 활용한 증류에도 나선 것으로 알려졌다. 중국 AI 기업들은 그동안 해외 데이터센터 이용과 모델 증류를 통해 미국 기업보다 적은 비용으로 경쟁력 있는 모델을 개발해 왔다. 그러나 두 경로가 동시에 제약을 받으면서 기존 개발 전략을 유지하기 어려워졌다. 앞서 디 인포메이션은 중국 AI 업계에서 미국과의 기술 격차가 최대 9개월까지 벌어질 것이라는 내부 전망이 나왔으며, 일부 기업은 독자적인 모델 개발을 포기하는 방안까지 검토 중이라고 전했다. 한편, 월스트리트저널(WSJ)은 이날 미국의 새로운 반도체 수출 규제가 양국의 AI 기술 격차를 벌리는 중요한 계기가 될 수 있다고 분석했다. 특히 중국 기업에 공급될 예정이었던 해외 데이터센터의 GPU가 미국 기업으로 돌아갈 가능성도 커졌다. 미국이 수출 규제를 제대로 집행한다면 중국의 모델 개발 속도는 느려지고, 미국은 컴퓨팅 자원을 추가로 확보해 기술 격차를 벌릴 수 있다는 분석이다. 임대준 기자 ydj@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "Z.ai 'GLM-5.5' 출시 지연…문샷 AI도 개발 주기 두 배 전망",
+      "summary": "미국의 반도체 수출 규제와 증류 차단으로 중국 대표 AI 기업들의 모델 개발이 지연되고 있다.",
+      "detail": "미국의 AI 반도체 수출 규제와 오픈AI·앤트로픽의 증류 방지 기술 강화로 중국 AI 개발사들이 차질을 빚고 있다. Z.ai는 이달 출시 예정이던 3조 매개변수급 'GLM-5.5' 개발에 어려움을 겪어 출시가 내년 1분기 이후로 밀릴 가능성이 커졌고, 지난 23일 공개한 'GLM-5.4'는 기존 7500억 모델 기반의 대체물이다. 문샷 AI는 해외 데이터센터 접근이 완전히 막히면 주요 모델 출시 주기가 6개월에서 12개월 이상으로 늘어날 것으로 내부 전망했다. 중국 기업들은 그동안 해외 데이터센터 임대와 모델 증류로 저비용 경쟁력을 유지했으나 두 경로가 동시에 막혔다. WSJ은 이번 규제가 미중 기술 격차를 벌리는 중요한 계기가 될 수 있다고 분석했다.",
+      "points": [
+        "Z.ai 'GLM-5.5' 출시가 내년 1분기 이후로 지연될 가능성",
+        "문샷 AI, 모델 출시 주기가 6개월→12개월 이상으로 늘 것으로 내부 전망",
+        "해외 데이터센터 임대와 모델 증류라는 두 저비용 경로가 동시에 제약",
+        "구글·메타 모델 증류, 유럽 컴퓨팅 확보, 중국 반도체 협력 등 대안 모색",
+        "디 인포메이션은 미중 기술 격차가 최대 9개월까지 벌어질 수 있다고 전망"
+      ],
+      "takeaway": "반도체 규제와 증류 차단이 겹치며 중국 AI 기업의 기존 추격 전략이 흔들리고, 미중 기술 격차가 벌어질 수 있다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -62,11 +101,17 @@
       "published": "2026-11-26T20:55:39+00:00",
       "thumbnail": "",
       "title_ko": "엔비디아, 동남아 4개국 AI 서버 출하 중단…중국 우회 접근 차단",
-      "summary": "엔비디아가 미국의 AI 반도체 수출 규제 강화에 따라 동남아시아 4개국으로의 AI 서버 출하를 중단했다. 중국 기업에 컴퓨팅 자원을 임대하는 클라우드 업체에 대한 GPU 공급도 제한하기 시작해, 중국의 AI 모델 개발과 동남아시아 데이터센터 산업에 타격이 예상된다.파이낸셜타임스(FT)는 26일(현지시간) 정통한 소식통 3명을 인용, 엔비디아가 델과 슈퍼마이크로컴퓨터 등 제조 협력업체에 말레이시아와 싱가포르, 태국, 인도네시아로의 AI 서버 출하를 중단하도록 지시했다고 보도했다.이는 미국 상무부 산업안보국(BIS)이 지난 19일부터",
-      "detail": "엔비디아가 미국의 AI 반도체 수출 규제 강화에 따라 동남아시아 4개국으로의 AI 서버 출하를 중단했다. 중국 기업에 컴퓨팅 자원을 임대하는 클라우드 업체에 대한 GPU 공급도 제한하기 시작해, 중국의 AI 모델 개발과 동남아시아 데이터센터 산업에 타격이 예상된다. 파이낸셜타임스(FT)는 26일(현지시간) 정통한 소식통 3명을 인용, 엔비디아가 델과 슈퍼마이크로컴퓨터 등 제조 협력업체에 말레이시아와 싱가포르, 태국, 인도네시아로의 AI 서버 출하를 중단하도록 지시했다고 보도했다. 이는 미국 상무부 산업안보국(BIS)이 지난 19일부터 중국 기업의 첨단 AI 반도체 원격 접근을 제한하는 새로운 수출 규정을 시행한 데 따른 것이다. 그동안 중국 기업들은 최신 엔비디아 GPU를 직접 구매하는 대신 동남아시아 등 해외 데이터센터의 컴퓨팅 자원을 임대해 AI 모델을 개발해 왔다. 미국 싱크탱크 진보연구소(IFP)는 해외 데이터센터가 올해 말 기준 중국 전체 AI 컴퓨팅 자원의 약 24%를 공급할 것으로 추산했다. 새 규정에 따라 관련 클라우드 업체들은 90일 이내에 최종 사용자에 대한 심사를 거쳐 수출 허가를 받아야 한다. 그러나 구체적인 허가 신청 지침이 마련되지 않아 엔비디아와 협력업체들은 규정 준수 방안을 검토하고 있다. 출하 재개 시점은 정해지지 않았다. 중국 기업과 거래하는 클라우드 업체에 대한 GPU 공급 기준도 크게 강화됐다. CNBC는 이날 소식통 2명을 인용, 반도체 공급업체들이 중국 기업에 컴퓨팅 자원의 일부라도 임대하는 네오클라우드 업체에는 엔비디아 GPU를 공급하지 않겠다고 통보했다고 보도했다. 엔비디아는 기존에는 GPU의 50% 이상을 중국 기업에 임대하는 고객에게 칩을 판매하지 않겠다는 방침을 전달한 바 있다. 일부 GPU 판매업체는 이미 중국 기업에 컴퓨팅 자원을 임대하기 위해 확보한 GPU의 새로운 구매자를 찾고 있다. 중국 빅테크의 수요를 기반으로 급성장한 동남아시아 데이터센터 산업에서는 자금 조달에도 차질이 발생하고 있다. 일부 은행은 바이트댄스에 컴퓨팅 자원을 제공할 예정이었던 싱가포르 클라우드 기업 아올라니에 약 5억달러(약 6700억원) 규모의 대출 제공을 중단했다. 바이트댄스도 계약을 포기할 가능성이 있는 것으로 알려졌다. 임대준 기자 ydj@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "미국 수출 규제 강화로 엔비디아가 동남아 4개국 AI 서버 출하를 멈추고 중국 임대 클라우드 공급도 제한했다.",
+      "detail": "엔비디아가 미국의 AI 반도체 수출 규제 강화에 따라 말레이시아·싱가포르·태국·인도네시아로의 AI 서버 출하를 중단하도록 델·슈퍼마이크로 등에 지시했다. 그동안 중국 기업들은 이들 국가의 데이터센터 컴퓨팅을 원격 임대해 모델을 개발해 왔는데, 미 상무부 BIS가 지난 19일부터 이 원격 접근을 제한하는 규정을 시행했기 때문이다. 해외 데이터센터는 올해 말 기준 중국 AI 컴퓨팅의 약 24%를 공급할 것으로 추산된다. 중국 기업에 조금이라도 임대하는 네오클라우드 업체에는 GPU를 공급하지 않겠다는 방침도 통보됐다. 그 여파로 바이트댄스에 컴퓨팅을 제공할 예정이던 싱가포르 아올라니는 약 5억달러 대출이 중단됐다.",
+      "points": [
+        "엔비디아, 동남아 4개국으로의 AI 서버 출하를 기한 없이 중단",
+        "미 상무부가 19일부터 중국의 원격 GPU 접근 제한 규정 시행",
+        "해외 데이터센터가 중국 AI 컴퓨팅의 약 24% 공급으로 추산",
+        "중국에 일부라도 임대하는 네오클라우드엔 GPU 공급 중단 방침",
+        "싱가포르 아올라니, 약 5억달러 규모 대출 제공 중단되는 등 자금 차질"
+      ],
+      "takeaway": "중국의 GPU 우회 임대 경로가 막히면서 중국 모델 개발과 동남아 데이터센터 산업 모두 타격이 불가피하다.",
+      "category": "정책/규제",
       "metric": ""
     },
     {
@@ -76,14 +121,20 @@
       "source": "Hacker News",
       "published": "2026-11-26T17:16:41+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "렌토서팁은 AI가 표적(TNIK)과 분자를 모두 고른 첫 신약",
+        "특발성 폐섬유증(IPF)을 겨냥, 현재 완치법 없는 질환",
+        "2a상(71명·12주)에서 폐기능 +98.4mL 개선 신호",
+        "2026년 환자 320명·52주 규모의 3상 시작",
+        "성공해도 우선은 치료제이며 완치 단계는 아님"
+      ],
       "comments": 176,
       "hn_url": "https://news.ycombinator.com/item?id=50657307",
-      "title_ko": "Tracking Diseases Cured by AI",
-      "summary": "",
-      "detail": "Rentosertib — Insilico Medicine · idiopathic pulmonary fibrosis The furthest along by a clear margin, and the first drug where AI picked both the target (TNIK) and the molecule. Phase IIa in Nature Medicine (71 patients, 12 weeks) showed a +98.4 mL lung-function signal at the top dose. Phase III started in 2026 — 320 patients, 52 weeks. IPF has no cure today; even success here would first be a treatment, not yet a cure.",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "AI가 치료제를 찾아낸 질병 추적",
+      "summary": "AI가 표적과 분자를 모두 선정한 폐섬유증 신약 렌토서팁이 임상 3상에 진입하며 가장 앞서가고 있다.",
+      "detail": "인실리코 메디슨의 렌토서팁(Rentosertib)은 AI가 표적(TNIK)과 분자를 모두 선정한 첫 신약으로, 특발성 폐섬유증(IPF)을 겨냥한다. Nature Medicine에 실린 2a상(환자 71명, 12주)에서 최고 용량 기준 폐기능이 +98.4mL 개선되는 신호를 보였다. 2026년 시작된 3상은 환자 320명을 52주간 추적하는 규모다. 다만 IPF는 현재 완치법이 없어, 성공하더라도 우선은 '치료제'이지 아직 '완치'는 아니라는 점을 분명히 했다.",
+      "takeaway": "AI 신약 개발이 실제 후기 임상 단계까지 진입했음을 보여주는 대표 사례로, 가능성과 한계를 함께 드러낸다.",
+      "category": "연구/논문",
       "metric": "▲ [] · 💬 176"
     },
     {
@@ -93,12 +144,18 @@
       "source": "Latent Space",
       "published": "2026-11-26T13:44:44+00:00",
       "thumbnail": "",
-      "title_ko": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "summary": "Clay ( https://www.clay.com/ ) wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg...",
-      "detail": "Clay wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg, Head of AI at Clay, about what it takes to build go-to-market infrastructure that any agent can use. Jeff joined Clay when it acquired Avenue, the ops alerting startup he cofounded. At the time, Clay had about 50 people, and Avenue had five. AI was already a big part of how Clay thought about its product, but nobody there worked on AI. Since then, the business has grown roughly 10x, and the team is up to around 600 people. In September, Clay raised $115 million at a $7.1 billion valuation. By Jeff’s napkin math, it would cost about $1,500 to check all 40 million companies in Clay’s database against your ideal customer profile with a classifier like TypeSafe’s Jev. Models have been acing Clay’s lead-qualification evals for about a year now. Jeff sees more value in using frontier models for orchestration and deep research. We also talk about why customers hate picking a model, how Clay plans to pick one for them, and why the team still runs its agents on a system it built with BullMQ, without Temporal or LangGraph. Jeff tells us what happened when OpenAI called off Clay’s ChatGPT apps launch with two days to go. We get into why customers hated Workflows at first, how agents came to build most workflows, and when post-training pays off. We also talk about why agents still can’t debug other agents, even as Clay’s agent can count its YC customers in about a minute. Sculptor started as a tool loop. Now it's a coding agent. When Jeff took over as Head of AI, one engineer was doing all of Clay’s agent work. He soon left to start his own company. Claude Code changed what Jeff wanted to build. His first launch was Sculptor, which shipped in September 2025 on models from the Sonnet 3.5 era. It ran a set of tools in a loop with a system prompt the team had spent a lot of time tuning. It was great at adding columns but terrible at booking ten qualified meetings. The evals didn’t catch much. Clay used an LLM to judge which tools Sculptor called. That missed things people actually did with it, like asking it to analyze a table or giving it an enterprise table with millions of rows. Jeff took away three lessons. Coding agents are really good at Bash and Python. Sculptor’s tools were too limited to do much by stringing them together. And the agent couldn’t see CRM data or campaign results. So Clay rebuilt Sculptor as a coding agent on the Pi harness. It runs the Clay CLI in a cloud sandbox. A new data layer called Audiences matches records across the CRM and Gong so the agent can see them together. Jump to the Sculptor discussion → Most companies post-train too early For Jeff’s first eighteen months at Clay, the team talked about training its own models. It only started to look viable in the past couple of months. Jeff sees two ways to bri",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "Clay는 어떻게 GTM 에이전트를 만드는가 — Jeff Barg, Head of AI",
+      "summary": "어떤 에이전트로든 쓸 수 있는 세일즈(GTM) 인프라를 만드는 Clay의 접근과 교훈을 담은 인터뷰.",
+      "detail": "Clay는 자사 에이전트를 쓰든 Claude Code를 Clay에 연결하든 비슷한 결과가 나오도록 설계하며, 실제 사용도 자사·외부 도구가 약 50 대 50으로 나뉜다. 9월에 71억달러 밸류로 1억1500만달러를 조달했고 팀은 600명 규모로 성장했다. 핵심 교훈은 코딩 에이전트가 Bash·Python에 매우 강하다는 점으로, Clay는 첫 제품 Sculptor를 제한적 툴 루프에서 클라우드 샌드박스에서 Clay CLI를 돌리는 코딩 에이전트로 재구축했다. CRM과 Gong 데이터를 함께 보는 'Audiences' 데이터 레이어도 도입했다. 또한 대부분의 회사가 너무 일찍 자체 모델 파인튜닝에 나서며, 오케스트레이션·딥리서치엔 프런티어 모델을 쓰는 편이 낫다고 본다. Temporal·LangGraph 없이 BullMQ 기반 자체 시스템으로 에이전트를 운영한다는 점도 특징이다.",
+      "points": [
+        "자사·외부 에이전트 사용이 약 50:50, 어떤 에이전트로도 쓸 수 있는 인프라 지향",
+        "Sculptor를 제한적 툴 루프에서 클라우드 샌드박스형 코딩 에이전트로 재구축",
+        "코딩 에이전트는 Bash·Python에 강해 툴을 조합해 복잡한 작업 수행",
+        "CRM·Gong을 통합하는 'Audiences' 데이터 레이어 도입",
+        "대부분의 회사가 자체 모델 파인튜닝을 너무 일찍 시도한다고 지적"
+      ],
+      "takeaway": "에이전트 제품은 제한된 툴 집합보다 코드 실행 환경과 데이터 접근이 핵심이며, 섣부른 자체 모델 학습보다 프런티어 모델 활용이 유리하다는 실전 교훈을 준다.",
+      "category": "AI 활용/팁",
       "metric": ""
     },
     {
@@ -108,12 +165,18 @@
       "source": "TechCrunch AI",
       "published": "2026-11-26T11:03:54+00:00",
       "thumbnail": "",
-      "title_ko": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "detail": "Nvidia is under pressure to do things differently, and a new WSJ report shows how far that’s going. According to the Journal, Nvidia has told manufacturing partners, including Dell and Super Micro, to hit pause on server shipments to Malaysia, Singapore, Thailand, and Indonesia for an unspecified period as it assesses whether its regional partners are meeting U.S. export requirements. As for why those countries, Chinese companies have been tapping Nvidia chips remotely from data centers there, a loophole the US Commerce Department closed — reportedly grudgingly — earlier this month. The Journal notes that the think tank Institute for Progress estimates remote data centers like these supply about 24% of China’s AI computing power.",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "엔비디아, 동남아 반도체 출하 일시 중단",
+      "summary": "엔비디아가 수출 규정 준수 점검을 위해 동남아 4개국으로의 서버 출하를 일시 중단했다.",
+      "detail": "WSJ 보도에 따르면 엔비디아가 델·슈퍼마이크로 등 제조 협력사에 말레이시아·싱가포르·태국·인도네시아로의 서버 출하를 기한 없이 중단하도록 지시했다. 역내 파트너가 미국 수출 요건을 충족하는지 점검하기 위해서다. 이 국가들이 지목된 이유는 중국 기업들이 현지 데이터센터를 통해 엔비디아 칩을 원격으로 활용해 왔고, 미 상무부가 이달 초 이 우회 경로를 차단했기 때문이다. 싱크탱크 IFP는 이런 원격 데이터센터가 중국 AI 컴퓨팅의 약 24%를 공급하는 것으로 추산한다.",
+      "points": [
+        "엔비디아, 동남아 4개국 서버 출하를 기한 없이 일시 중단",
+        "역내 파트너의 미국 수출 요건 준수 여부 점검 목적",
+        "중국 기업이 현지 데이터센터로 칩을 원격 활용하던 우회 경로 차단",
+        "미 상무부가 이달 초 해당 loophole을 (마지못해) 봉쇄",
+        "원격 데이터센터가 중국 AI 컴퓨팅의 약 24% 공급으로 추산"
+      ],
+      "takeaway": "미국의 수출 규제가 동남아 우회 경로까지 겨냥하면서 엔비디아의 공급망과 중국의 컴퓨팅 확보에 직접적 영향을 미친다.",
+      "category": "정책/규제",
       "metric": ""
     },
     {
@@ -123,14 +186,20 @@
       "source": "Hacker News",
       "published": "2026-11-26T09:44:23+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "2027년 2월 1일부터 Workspace 접근 AI 에이전트는 구글 MCP 서버만 사용해야 함",
+        "Gmail 서버는 검색·읽기·초안 작성만 가능, 전송·답장·초안 수정은 불가",
+        "전송 등 기능은 '파트너 액세스' 전용으로 일반 제공 안 됨",
+        "REST 직접 호출 에이전트는 유료 등급과 무관하게 Standard 쿼터로 제한",
+        "임베딩·메모리 등 기술 정보 보관은 30일로 제한, 데이터 학습·증류 금지"
+      ],
       "comments": 179,
       "hn_url": "https://news.ycombinator.com/item?id=50653477",
-      "title_ko": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "summary": "",
-      "detail": "Google Will Make AI Agents Use Its Workspace MCP Servers. The Gmail One Can't Send Email On 24 November, Google made its eight Workspace MCP servers generally available and published a new clause in its API terms. From 1 February 2027, any tool that \"is or is driven by an AI Agent\" must reach Gmail, Drive, Calendar and the rest of Workspace through those servers. Read the Gmail server's tool list and you'll find that it can search your mail, read threads, create a draft and file things under labels. It can't send a message, reply, forward, or change a draft after creating it. Those tools exist, but Google's quota page says they \"require partner access and aren't generally available\". If you've built an email assistant on the Gmail API, or you run a coding agent with a Google Workspace plugin, you have about two months to work out which side of the rule you're on. What the rule says The new Workspace AI Tools Addendum to the Google APIs Terms of Service puts it in one sentence: The GWS Access Tool must use a Google MCP where the GWS Access Tool is or is driven by an AI Agent, an AI Harness or an AI model or service employing an AI model. The next sentence forbids disguising an agent to avoid the classification. Breaking either lets Google \"restrict or remove the GWS Access Tool's access\" or suspend your account. There's a technical side too. From the same date, agents that call the REST APIs directly are held to Standard-tier quotas, whatever tier the project has paid for. REST keeps working for them, slowly and in breach of the terms. Apps that don't involve AI carry on as before. A nightly backup job, a CRM sync or a deterministic script on its own OAuth client is, in Google's words, \"not affected by this change\". The addendum also adds data rules that matter to anyone building an agent with memory: - Workspace data may only be processed \"to fulfill active, user-authorized tasks\", and must be deleted when the user disconnects. - Google can cap retention of what it calls \"Google Technical Information\" at 30 days. Its definition includes vector embeddings, memory indexes, user profiles and organisational graphs built from Workspace data. - Training, fine-tuning, evals and distillation on the data are banned, as is using it to build a competing Workspace product. The 30-day cap is the one product teams will feel. An assistant that builds a long-term index of your inbox to answer questions about last year's contracts has to rebuild it monthly or drop it. What the MCP servers can do Coverage is uneven. Docs, Slides and Tasks are close to everything the REST API offers. Gmail and Drive are much thinner. The Gmail gap is the one that breaks real workflows. An agent that drafts a reply, gets feedback from you and revises it before you hit send can't do the revision step. It has to create a second draft and leave the first one behind. Drive's gap is similar: an agent can create a report but can't move it into the right folder or share it with the team. P",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "구글, AI 에이전트에 자사 MCP 서버 강제…그런데 Gmail은 메일 전송 불가",
+      "summary": "구글이 Workspace 접근 AI 에이전트에 자사 MCP 서버 사용을 의무화하지만, Gmail 서버는 메일 발송조차 못 한다.",
+      "detail": "구글이 11월 24일 8개 Workspace MCP 서버를 정식 출시하고, 2027년 2월 1일부터 'AI 에이전트이거나 그에 구동되는' 모든 도구는 Gmail·Drive·Calendar 등에 이 서버를 통해서만 접근해야 한다는 조항을 추가했다. 문제는 Gmail 서버가 검색·읽기·초안 작성·라벨 정리는 되지만 전송·답장·전달·초안 수정은 못 한다는 점으로, 이 기능들은 '파트너 전용'이라 일반 제공되지 않는다. 또 REST API를 직접 호출하는 에이전트는 유료 등급과 무관하게 Standard 쿼터로 제한되며, 임베딩·메모리 인덱스 등 '기술 정보'의 보관 기간은 30일로 제한되고 데이터 학습·파인튜닝·증류는 금지된다. Gmail API로 이메일 비서를 만든 개발자는 약 두 달 안에 대응 방안을 찾아야 한다.",
+      "takeaway": "구글이 에이전트의 Workspace 접근을 자사 MCP로 묶으면서, 기능 공백과 30일 보관 제한이 기존 이메일 비서·에이전트 워크플로를 실제로 깨뜨릴 수 있다.",
+      "category": "도구 업데이트",
       "metric": "▲ [] · 💬 179"
     },
     {
@@ -140,12 +209,18 @@
       "source": "AI타임스",
       "published": "2026-11-26T08:55:33+00:00",
       "thumbnail": "",
-      "title_ko": "AI가 작성한 코드, 같은 AI가 검토...개발 조직 절반 가까이 활용",
-      "summary": "AI 코딩 도구의 도입으로 코드 생산량이 크게 늘면서 이를 검토하는 과정이 소프트웨어 개발의 새로운 병목으로 떠올랐다. 개발 조직의 절반 가까이가 코드를 작성한 AI 에이전트에 검토까지 맡기고 있으며, 개발자가 AI 생성 코드를 충분히 이해하지 못한 채 승인하는 문제도 나타나고 있다.개발자 리더십 전문 매체 리드데브(LeadDev)가 공개한 2026 AI 코드 검토 보고서에 따르면, 응답자의 47%가 소속 조직에서 코드를 작성한 AI 에이전트에 해당 코드의 검토까지 맡긴다고 답했다.이번 조사는 미국과 유럽의 개발자 및 엔지니어링 조",
-      "detail": "AI 코딩 도구의 도입으로 코드 생산량이 크게 늘면서 이를 검토하는 과정이 소프트웨어 개발의 새로운 병목으로 떠올랐다. 개발 조직의 절반 가까이가 코드를 작성한 AI 에이전트에 검토까지 맡기고 있으며, 개발자가 AI 생성 코드를 충분히 이해하지 못한 채 승인하는 문제도 나타나고 있다. 개발자 리더십 전문 매체 리드데브(LeadDev)가 공개한 2026 AI 코드 검토 보고서에 따르면, 응답자의 47%가 소속 조직에서 코드를 작성한 AI 에이전트에 해당 코드의 검토까지 맡긴다고 답했다. 이번 조사는 미국과 유럽의 개발자 및 엔지니어링 조직 책임자 377명을 대상으로 진행됐으며, AI 코드 검토 전문 업체 코드래빗(CodeRabbit)이 후원했다. AI 코딩 도구 도입 이후 코드 생산량은 크게 늘었다. 응답자의 절반은 개발자 1인당 풀 리퀘스트(PR·코드 변경 및 병합 요청) 건수가 최소 25% 증가했다고 답했으며, 67%는 개별 요청에 포함된 코드의 규모도 커졌다고 밝혔다. 그러나 코드 검토가 빨라졌다는 응답은 25%에 그쳤고, 오히려 느려졌다는 응답은 38%에 달했다. 45%는 코드 검토 역량을 소프트웨어 출시 과정의 가장 큰 병목으로 꼽았다. 사람의 검토도 여전히 일반적이다. 응답자의 82%는 AI 생성 코드 대부분 또는 전체를 개발자가 직접 검토한 뒤 병합한다고 답했다. 문제는 코드에 대한 이해도다. AI가 작성한 코드를 사람이 작성한 코드만큼 충분히 이해한다고 확신하는 응답자는 26%에 불과했다. 58%는 코드의 의도는 이해하지만 세부 내용까지 파악하지 못한다고 답했으며, 11%는 코드가 실행되고 테스트를 통과하는지를 주로 확인한다고 밝혔다. 검토 기준도 제대로 마련되지 않은 것으로 나타났다. AI 생성 코드에 대한 검토 기준이 명확하게 정의돼 일관되게 적용된다는 응답은 14%에 불과했다. 또 68%는 어떤 코드 변경 사항을 집중적으로 검토해야 하는지 항상 파악하지는 못한다고 답했다. 책임 소재에 대한 인식에도 차이가 있었다. AI가 코드를 작성하고 검토한 뒤 자동으로 병합하는 상황에서 문제가 발생하면 해당 변경을 요청한 사람이 책임져야 한다는 응답은 48%, 검토를 승인한 사람이 책임져야 한다는 응답은 14%였다. 하르조트 길 코드래빗 CEO는 \"과거에는 엔지니어링 시간이 비쌌기 때문에 제품 관리자가 개발할 작업을 사전에 선별하는 관문이 있었다. 이제 그 관문은 사라졌다\"라며 \"누구나 아이디어를 코드로 만들 수 있게 되면서 검토가 유일하게 남은 관문이 됐다\"라고 말했다. 전문가들은 코드를 작성한 AI 에이전트에 검토까지 맡기는 방식만으로는 충분한 검증이 어렵다고 지적했다. 이피션틀리 커넥티드의 폴 내쇼워티 수석 애널리스트는 벤처비트 인터뷰에서 \"AI가 코드를 검토하는 것 자체가 문제가 아니라, 기업이 검토 결과를 신뢰할 수 있도록 관리 체계와 책임 소재, 엔지니어링 표준을 갖추고 있는지가 핵심\"이라고 강조했다. 이에 따라 독립적인 코드 검토 도구와 자동화 테스트, 보안 검사 등을 병행할 필요가 있다는 설명이다. 특히 결제 시스템이나 접근 권한 등 오류 발생 시 영향이 큰 코드 변경은 해당 분야의 전문 개발자가 직접 검토해야 한다고 지적했다. 박찬 기자 cpark@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "AI가 작성한 코드, 같은 AI가 검토…개발 조직 절반이 활용",
+      "summary": "AI 코딩 도구로 코드 생산량이 급증하면서 검토가 새 병목으로 떠올랐고, 조직의 47%가 코드를 짠 AI에게 검토까지 맡기고 있다.",
+      "detail": "리드데브의 '2026 AI 코드 검토 보고서'에 따르면 응답자의 47%가 코드를 작성한 AI 에이전트에게 검토까지 맡긴다고 답했다. AI 도입 후 개발자 1인당 PR이 25% 이상 늘었지만, 검토가 빨라졌다는 응답은 25%에 그치고 느려졌다는 응답이 38%에 달해 검토가 최대 병목(45%)으로 꼽혔다. 특히 AI 생성 코드를 사람 코드만큼 이해한다는 응답은 26%뿐이고, 명확한 검토 기준이 있다는 답은 14%에 불과했다. 전문가들은 코드를 짠 AI에게 검토를 맡기는 것만으로는 부족하며, 독립적 검토 도구·자동 테스트·보안 검사를 병행하고 결제·권한 등 고위험 코드는 전문 개발자가 직접 봐야 한다고 지적했다.",
+      "points": [
+        "조직 47%가 코드를 작성한 AI에게 검토까지 위임",
+        "PR은 25%↑ 늘었지만 검토는 오히려 느려졌다는 응답 38%",
+        "AI 코드를 사람 코드만큼 이해한다는 응답은 26%뿐",
+        "명확한 검토 기준 보유 조직은 14%에 불과",
+        "고위험 코드는 전문 개발자 직접 검토 필요"
+      ],
+      "takeaway": "AI가 코드 생산 관문을 없애면서 '검토'가 품질의 마지막 관문으로 남았고, 관리 체계·책임 소재·독립 검증 없이는 신뢰하기 어렵다.",
+      "category": "AI 활용/팁",
       "metric": ""
     },
     {
@@ -155,12 +230,17 @@
       "source": "Ollama 릴리스",
       "published": "2026-11-26T08:52:02+00:00",
       "thumbnail": "",
-      "title_ko": "v0.40.19",
-      "summary": "What's Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog: v0.40.18...v0.40.19-rc0",
-      "detail": "What's Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog: v0.40.18...v0.40.19-rc0",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "Ollama v0.40.19",
+      "summary": "Ollama가 짧은 히스토리 처리 속도 개선과 내부 버퍼 최적화를 담은 v0.40.19를 공개했다.",
+      "detail": "Ollama v0.40.19 릴리스는 주로 내부 성능 개선에 집중했다. inkling2 엔진에서 짧은 히스토리의 처리 속도를 높이고 초안 제안·대화 스냅샷 기능을 추가했다. mlxrunner에서는 Engram 히스토리 버퍼를 더 작게 압축했고, 번들된 llama-server도 최신 버전으로 올렸다. 눈에 띄는 신규 사용자 기능보다는 속도·메모리 최적화 위주의 업데이트다.",
+      "points": [
+        "inkling2: 짧은 히스토리 처리 속도 향상 및 초안·스냅샷 기능 추가",
+        "mlxrunner: Engram 히스토리 버퍼 압축",
+        "번들 llama-server 버전 업",
+        "사용자 기능보다 내부 성능 최적화 중심"
+      ],
+      "takeaway": "로컬 LLM 실행 속도와 메모리 효율을 꾸준히 다듬는 유지보수성 릴리스다.",
+      "category": "도구 업데이트",
       "metric": ""
     },
     {
@@ -170,12 +250,18 @@
       "source": "AI타임스",
       "published": "2026-11-26T08:26:19+00:00",
       "thumbnail": "",
-      "title_ko": "오픈AI 노엄 브라운 \"AI 재귀적 자기개선, 인류 기술 진화와 같은 원리\"",
-      "summary": "노엄 브라운 오픈AI 연구 부사장이 AI의 재귀적 자기개선(RSI)은 인류가 기존 기술을 활용해 새로운 기술을 개발해 온 과정과 본질적으로 다르지 않다고 밝혔다. AI가 모든 분야에서 인간을 능가하지 않더라도 자기개선에 필요한 능력을 집중적으로 높일 수 있으며, 향후 1~2년간 AI 기술의 급격한 발전이 이어질 것으로 전망했다.브라운 부사장은 24일(현지시간) 세쿼이아 캐피털이 공개한 인터뷰에서 AI의 재귀적 자기개선 가능성과 기술 발전 속도에 관한 견해를 밝혔다. 그는 2024년 오픈AI의 첫 추론 모델 'o1' 개발을 주도한 핵",
-      "detail": "노엄 브라운 오픈AI 연구 부사장이 AI의 재귀적 자기개선(RSI)은 인류가 기존 기술을 활용해 새로운 기술을 개발해 온 과정과 본질적으로 다르지 않다고 밝혔다. AI가 모든 분야에서 인간을 능가하지 않더라도 자기개선에 필요한 능력을 집중적으로 높일 수 있으며, 향후 1~2년간 AI 기술의 급격한 발전이 이어질 것으로 전망했다. 브라운 부사장은 24일(현지시간) 세쿼이아 캐피털이 공개한 인터뷰에서 AI의 재귀적 자기개선 가능성과 기술 발전 속도에 관한 견해를 밝혔다. 그는 2024년 오픈AI의 첫 추론 모델 'o1' 개발을 주도한 핵심 연구자 중 한 명으로, 2025년에는 국제수학올림피아드(IMO)에서 금메달 성적을 낸 AI 모델 개발에도 참여했다. 지난 7월 한국을 방문했을 때는 추론 단계에 투입하는 연산량에 따라 AI의 성능이 크게 달라진다며, 기존의 단일 벤치마크 점수 중심의 평가 체계를 바꿔야 한다고 주장했다. 이날에는 \"인류의 기술 발전 역사 전체를 하나의 거대한 재귀적 자기개선 과정으로 볼 수 있다\"라고 말했다. 인류는 망원경을 발명해 이전에는 불가능했던 과학적 발견을 이뤄냈고, 컴퓨터와 프로그래밍 기술을 개발해 새로운 기술을 만들어내는 능력 자체를 높여왔다. 이처럼 한 세대의 기술이 다음 세대의 기술 발전을 촉진하는 과정이 반복돼 왔으며, AI를 활용해 차세대 AI를 개발하는 것도 본질적으로 같은 구조라는 설명이다. 다만 과거 기술과 현재 AI의 차이는 활용 범위와 발전 속도에 있다고 설명했다. AI는 특정 분야에 국한하지 않고 다양한 연구개발 과정에 활용할 수 있으며, 기술 발전을 가속하는 효과도 크다는 것이다. 실제로 AI를 활용한 AI 개발은 이미 수년 전부터 진행돼 왔다고 밝혔다. 2022~2023년에도 대형언어모델(LLM)을 활용해 차세대 모델의 사전학습 데이터 품질을 평가하고 문제가 있는 데이터를 찾아냈는데, 이는 재귀적 자기개선의 한 형태라고 설명했다. 특히 브라운 부사장은 RSI를 위해 AI가 모든 분야에서 인간을 능가하는 지능을 갖출 필요는 없다고 지적했다. 현재 AI는 분야별 능력에 큰 편차를 보이지만, 일부 수학 문제에서는 이미 인간 전문가를 뛰어넘는 성과를 내고 있다. 이처럼 AI 연구개발에 필요한 능력을 집중적으로 발전시킨다면, 다른 분야에서 인간 수준에 미치지 못하더라도 차세대 AI 개발을 가속할 수 있다는 설명이다. 물론 한계도 남아 있다. AI 개발에 필요한 컴퓨팅 자원과 AI가 아직 잘하지 못해 인간의 개입이 필요한 업무는 여전히 기술 발전 속도를 제한하는 요인이라고 설명했다. 그는 오픈AI에 합류하기 전 세계 정상급 포커 선수들을 능가하는 AI를 개발한 경험이 있다. 이를 바탕으로 새로운 AI 모델이 출시될 때마다 포커 프로그램을 개발하도록 해 성능을 평가하고 있다. 그 결과 'GPT-6 아스트라'도 복잡한 프로그램의 구성 요소를 개발하는 데는 뛰어나지만, 전체 프로그램을 완성하는 데 필요한 장기 계획과 오류 수정 능력에는 여전히 한계가 있다고 밝혔다. 따라서 현재는 인간과 AI가 협력할 때 가장 뛰어난 성과를 내는 '켄타우로스(Centaur) 시대'라고 평가했다. 그리스 신화에 등장하는 반인반수의 존재에 빗댄 표현으로, 인간과 AI가 서로의 강점을 결합하고 부족한 능력을 보완해야 한다는 의미다. AI의 능력이 향상됨에 따라 인간의 역할도 AI가 아직 잘하지 못하는 업무로 옮겨갈 것이라고 설명했다. 브라운 부사장은 \"지난 6개월간 AI의 발전 속도는 오히려 빨라졌다\"라며 \"앞으로 1~2년간도 매우 가파른 발전이 이어질 것\"이라고 전망했다. 게임 AI 개발에 대해서도 자신감을 드러냈다. 이제는 연구자 한 명이 몇개월간 특정 게임에 집중하는 것만으로도 인간을 능가하는 AI를 개발할 수 있을 것으로 내다봤다. 한편, AI 기술이 급속도로 발전하는 만큼 인재들에게는 지금이 연구에 뛰어들 적기라고 강조했다. 유망한 학생이라면 대학을 중퇴하고 당장 AI 연구소에 합류하는 것이 좋다는 견해도 밝혔다. 실제로 대학 졸업을 앞두고 학업을 중단한 학생들을 여러명 채용했으며, 이들이 뛰어난 연구 성과를 내고 있다고 소개했다. 임대준 기자 ydj@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "오픈AI 노엄 브라운 'AI의 재귀적 자기개선, 인류 기술 진화와 같은 원리'",
+      "summary": "노엄 브라운 오픈AI 연구 부사장은 AI의 재귀적 자기개선이 인류가 기술로 다음 기술을 만들어온 과정과 본질적으로 같다며, 앞으로 1~2년 급격한 발전을 전망했다.",
+      "detail": "오픈AI 첫 추론 모델 o1 개발을 주도한 노엄 브라운 부사장은 세쿼이아 인터뷰에서 AI의 재귀적 자기개선(RSI)을 인류 기술사 전체의 연장선으로 설명했다. 망원경·컴퓨터처럼 한 세대 기술이 다음 세대를 촉진했듯, AI로 차세대 AI를 만드는 것도 같은 구조이며 다만 활용 범위와 속도가 다르다고 봤다. RSI를 위해 AI가 모든 분야에서 인간을 넘을 필요는 없고, 연구개발에 필요한 능력만 집중 발전시키면 된다고 지적했다. 다만 'GPT-6 아스트라'도 장기 계획·오류 수정엔 한계가 있어 지금은 인간과 AI가 협력하는 '켄타우로스 시대'라 평가했다. 그는 지난 6개월 발전이 오히려 빨라졌다며 유망 인재에게 지금이 연구에 뛰어들 적기라고 강조했다.",
+      "points": [
+        "AI의 재귀적 자기개선은 인류의 기술 진화와 본질적으로 같은 구조",
+        "RSI에 AI가 모든 분야서 인간을 넘을 필요는 없음",
+        "2022~2023년부터 LLM으로 학습 데이터 평가하는 등 이미 진행",
+        "GPT-6 아스트라도 장기 계획·오류 수정엔 한계, 지금은 '켄타우로스 시대'",
+        "앞으로 1~2년 가파른 발전 전망, 유망 인재엔 지금이 적기"
+      ],
+      "takeaway": "AI 자기개선을 특별한 특이점이 아닌 기술 진화의 연속으로 보는 관점으로, 가속은 인정하되 인간-AI 협력이 당분간 핵심이라는 균형 잡힌 시각을 제시한다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -185,14 +271,20 @@
       "source": "Hacker News",
       "published": "2026-11-26T07:33:12+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "Astra 6.2·Sol 6.2의 작업당 추론·출력 토큰이 뚜렷이 감소",
+        "6.0/6.1까지는 정상, 6.2에서 '언더싱킹' 이상치로",
+        "출력 감소 p값 0.0055(Sol)/0.022(Astra)로 유의미",
+        "추론 감소 p값 0.00013(Sol)/0.0064(Astra)",
+        "비용 절감 튜닝이 품질 혹평으로 이어진 것으로 해석"
+      ],
       "comments": 191,
       "hn_url": "https://news.ycombinator.com/item?id=50652527",
-      "title_ko": "OpenAI may be in cost control mode",
-      "summary": "",
-      "detail": "OpenAI may be in cost control mode OpenAI’s recent release of Astra 6.2 and Sol 6.2 was widely panned. What happened? Based on our data, it looks like they’ve been tuned for cost savings. Specifically output tokens per task and reasoning tokens per task have dropped. Here is a chart of high-level cost change from the GPT-6 to GPT 6.2: The X axis in the above chart is the ratio of spending of the GPT model compared to opponents in our battle system for real work. The Y axis on the above chart is Elo from our leaderboard. The moves in the chart are significant, here’s the same chart with confidence intervals: What changed Compared to opponents, Astra and Sol seem to be reasoning a lot less. Here is a chart of how much models reason compared to opponents in the same battle. Above the line means more reasoning and below means less. You can see that both Astra 6 and Sol 6.1 were pretty normal models, but Astra 6.2 and Sol 6.2 become outliers. We can see the same effect with output tokens: Are these changes significant? The p-value on output dropping is 0.0055 for Sol and 0.022 for Astra. The p-value on reasoning dropping is 0.00013 for Sol and 0.0064 for Astra. In conclusion, Astra and Sol appear to be cost tuned compared to their predecessors, and to a degree that makes them underthinking outliers.",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "오픈AI, 비용 절감 모드에 들어간 듯",
+      "summary": "혹평받은 Astra 6.2·Sol 6.2가 이전 모델보다 추론·출력 토큰을 유의미하게 적게 쓰도록 튜닝돼, 비용 절감용 '언더싱킹' 이상치가 됐다는 분석이다.",
+      "detail": "대결(배틀) 기반 데이터 분석에 따르면, 오픈AI의 신규 Astra 6.2와 Sol 6.2는 상대 모델 대비 추론 토큰과 출력 토큰이 뚜렷하게 줄었다. Astra 6, Sol 6.1까지는 정상 범위였으나 6.2 버전에서 둘 다 '덜 생각하는' 이상치로 벗어났다. 통계적으로도 출력 감소 p값은 Sol 0.0055·Astra 0.022, 추론 감소는 Sol 0.00013·Astra 0.0064로 유의미했다. 결론적으로 두 모델이 전작 대비 비용 절감을 위해 튜닝됐고, 그 정도가 과소추론 이상치 수준이라는 지적이다.",
+      "takeaway": "모델 품질 저하가 아키텍처가 아니라 비용 최적화 때문일 수 있음을 데이터로 보여주며, 사용자가 체감하는 성능 변화의 배경을 설명한다.",
+      "category": "LLM/언어모델",
       "metric": "▲ [] · 💬 191"
     },
     {
@@ -202,11 +294,16 @@
       "source": "Simon Willison",
       "published": "2026-11-26T06:09:31+00:00",
       "thumbnail": "",
-      "title_ko": "Quoting Jack Despain Zhou",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude. — Jack Despain Zhou, Spitting in the Face of Glaude Tags: ai-misuse, claude, generative-ai, ai, llms",
-      "detail": "26th November 2026 Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude. — Jack Despain Zhou, Spitting in the Face of Glaude Recent articles - Three LLM inflection points in twelve months - 24th November 2026 - Ladybird's first alpha release - 23rd November 2026 - Running the full server-side Datasette Python app in the browser with service workers and Pyodide - 17th November 2026 - Locating the source of a mysterious beep with Claude - 9th November 2026",
-      "points": [],
-      "takeaway": "",
+      "title_ko": "인용: 잭 드스페인 저우",
+      "summary": "AI가 모든 콘텐츠를 비슷한 'Claude 말투'로 만들며 개성을 지우고 있다는 비판적 인용글이다.",
+      "detail": "사이먼 윌리슨이 잭 드스페인 저우의 글 'Spitting in the Face of Glaude'를 인용했다. 저우는 AI의 이미 나타난 큰 영향 중 하나로 '탈개성화'를 꼽는다. 유튜브 영상, 컨퍼런스 발표, 받은 이메일의 피치와 기고문 어디에서나 똑같은 'Claude의 말투'가 들린다는 것이다. 진지한 기관·명성을 내건 사람들의 글조차 AI 특유의 균질한 문체로 수렴하는 현상을 꼬집는다.",
+      "points": [
+        "AI가 콘텐츠 전반에 '탈개성화'를 가져옴",
+        "영상·발표·이메일 어디서나 같은 Claude 말투가 감지됨",
+        "명성을 내건 진지한 글조차 균질화",
+        "AI 글쓰기의 문체 획일화에 대한 비판적 관점"
+      ],
+      "takeaway": "AI 글쓰기 확산이 효율만이 아니라 개성·신뢰의 상실이라는 부작용을 낳는다는 문화적 경고다.",
       "category": "기타",
       "metric": ""
     },
@@ -217,14 +314,20 @@
       "source": "Hacker News",
       "published": "2026-11-26T03:36:58+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "출시 때 과도 할인된 청구 오류를 수정",
+        "Astra 40%, Sol 25% 더 빨리 한도 도달",
+        "그래도 전작(6/6.1)보다는 효율 우위라고 설명",
+        "과거 사용분엔 추가 청구 없음",
+        "전 유료 플랜에 리셋 1회 적립으로 보상"
+      ],
       "comments": 259,
       "hn_url": "https://news.ycombinator.com/item?id=50651117",
-      "title_ko": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "summary": "",
-      "detail": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. We’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage. As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "오픈AI, GPT-6.2 사용량 조정…Astra 40%·Sol 25% 더 빨리 한도 도달",
+      "summary": "오픈AI가 출시 때의 과도한 할인 청구 오류를 바로잡아, 같은 작업에 Astra는 40%, Sol은 25% 더 빠르게 사용 한도에 도달하게 됐다.",
+      "detail": "오픈AI가 GPT-6.2 출시 당시 대부분 사용자에게 Astra·Sol 사용량을 잘못 할인 적용한 청구 오류를 바로잡았다고 공지했다. 수정 결과 지난주 대비 같은 작업에 Astra는 40%, Sol은 25% 더 빨리 플랜 한도에 도달하게 된다. 다만 이전 세대인 6 Astra·6.1 Sol보다는 여전히 사용량 효율이 낫다고 설명했다. 다른 모델은 영향이 없고 과거 사용분엔 추가 청구가 없으며, 사과의 뜻으로 Go·Plus·Pro·Business 사용자에게 리셋 1회를 적립해준다.",
+      "takeaway": "3번 분석의 '비용 절감' 체감과 맞물리는 공지로, 사용자가 느끼는 한도 소진 속도 변화의 실제 원인이 청구 정책 교정임을 보여준다.",
+      "category": "산업/투자",
       "metric": "▲ [] · 💬 259"
     },
     {
@@ -234,12 +337,18 @@
       "source": "Hugging Face Blog",
       "published": "2026-11-26T02:37:17+00:00",
       "thumbnail": "",
-      "title_ko": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "detail": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and Radeon hardware. Local inference performance changes as models, kernels, and builds evolve. We want those changes to be easy to inspect for any AMD developer: pick a hardware, a model and a build, compare quantizations, and follow performance over time. The benchmark workflow and underlying results are public, so you can also inspect how we benchmark inference performance. Quick start You can choose Hardware, Model, and llama.cpp build in the Configuration sidebar. The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201). - In the Overview tab, compare quantizations for one hardware, model, and build. The two charts show PP512 (512 input tokens, no generation) and TG128 (128 generated tokens), both starting at context depth zero. - In the Build history tab, track PP512 and TG128 across all recorded builds for the selected hardware, model, and quantization. - In the Context scaling tab, see how token-generation throughput changes as the existing context grows, for the selected build, hardware, model, and quantization. What the numbers mean The dashboard shows two separate tests, both measured in tokens per second: Both tests start at context depth zero (n_depth=0). PP512 measures processing 512 input tokens without generation; TG128 measures generating 128 tokens without a pre-existing context. The plotted value is the mean throughput (avg_ts). These are useful reference workloads, while the Context scaling tab lets you explore token generation throughput as the context grows. How we run the benchmarks We benchmark the prebuilt binaries distributed through llama-install.sh, the build and installation project behind llama.app. The public gfx1151 and gfx1201 workflows are scheduled weekly and run the standard benchmarks using the llama-bench tool with Flash Attention on and off, with 10 repetitions per configuration. The model set evolves and currently includes Inkling 2 Mini, Qwen, Gemma, gpt-oss, and LFM models, covering both dense and mixture-of-experts architectures. Available GGUF formats include Q4_K_M, Q8_0, other quantizations, and higher-precision formats such as BF16 and F16. Inspect and reuse the results The explorer reads directly from the public ggml-org/install.sh-benches-data Storage Bucket on Hugging Face. The data source link beside the chart title opens the folder for the selected build, hardware, and model. Standard results use <build>/<hardware>/<model>/<quant>.jsonl. Workload sweeps use the same folder <quant>-tg.jsonl filename. Use them to investigate a result, make your own charts, or compare with a local run. Join the conversation Thanks to the AMD team for providing test ",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "AMD 라이젠·라데온용 llama.cpp 벤치마크 대시보드 공개",
+      "summary": "허깅페이스에 AMD 하드웨어에서 llama.cpp 빌드·모델·양자화별 추론 성능을 추적·비교하는 공개 대시보드가 나왔다.",
+      "detail": "허깅페이스가 AMD 라이젠·라데온 하드웨어용 llama.cpp 벤치마크 대시보드를 공개했다. 사용자는 하드웨어(Radeon 8060S, AI Pro R9700S), 모델, 빌드를 골라 양자화별 성능을 비교하고 시간에 따른 변화를 추적할 수 있다. 핵심 지표는 입력 512토큰 처리(PP512)와 128토큰 생성(TG128)이며, 모두 초당 토큰 수로 측정된다. 벤치마크는 llama-bench로 Flash Attention on/off, 설정당 10회 반복해 주간 실행되고, Inkling 2 Mini·Qwen·Gemma·gpt-oss·LFM 등 다양한 아키텍처를 다룬다. 워크플로와 원본 결과(jsonl)가 모두 공개돼 직접 검증·재활용할 수 있다.",
+      "points": [
+        "AMD 라이젠·라데온용 llama.cpp 성능 추적 대시보드",
+        "PP512(입력 처리)·TG128(생성) 두 지표를 tok/s로 측정",
+        "빌드 이력·양자화 비교·컨텍스트 확장별 성능 확인 가능",
+        "주간 자동 실행, Flash Attention on/off·설정당 10회 반복",
+        "워크플로와 원시 결과가 모두 공개돼 재현·재사용 가능"
+      ],
+      "takeaway": "AMD GPU/APU에서 로컬 LLM을 돌리는 개발자가 빌드·양자화 선택에 따른 실제 성능을 투명하게 비교할 수 있게 됐다.",
+      "category": "도구 업데이트",
       "metric": ""
     },
     {
@@ -249,14 +358,20 @@
       "source": "Hacker News",
       "published": "2026-11-25T21:18:02+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "NYT, 프리랜서에 포토샵 2027(28.0.0+) 사용 금지 지시",
+        "AI 기능이 메타데이터에 'AI 편집' 표식을 남길 수 있음이 이유",
+        "어도비는 8월부터 C2PA 출처 메타데이터 도입",
+        "자동 선택 등 기존 도구까지 AI 범주로 묶여 경계 불분명",
+        "보정 최소화 뉴스룸엔 독자 신뢰 훼손 위험"
+      ],
       "comments": 515,
       "hn_url": "https://news.ycombinator.com/item?id=50647673",
-      "title_ko": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary": "https://archive.ph/pcUgy",
-      "detail": "The New York Times is asking freelance photographers not to use the newest version of Adobe Photoshop because features in the 2027 update use AI “in ways that may not be apparent to users.” In an email seen by The Verge and posted on Threads, two of the Times’ photography leaders, Meaghan Looram and Josh Haner, write that the use of these features “can result in metadata identifying photographs as AI-generated.” The New York Times warns photographers not to update Photoshop over AI features An email sent to freelance photographers says Photoshop’s latest update uses AI ‘in ways that may not be apparent.’ An email sent to freelance photographers says Photoshop’s latest update uses AI ‘in ways that may not be apparent.’ Adobe has spent the past few years filling Photoshop and other apps in its creative suite with a trove of AI-powered tools. The November update cited by the NYT’s email adds several new AI features, including Adobe’s new “AI Assisted Editor” view, which lets users access all of Photoshop’s AI features from a single toolbar. It also adds an AI assistant for step-by-step editing instructions, prompt-based image transformation and editing, new AI upscaling options, and an AI-powered tool that recomposes images for different canvas sizes. It’s not always clear which tools in Adobe’s apps are AI-powered, and even some older options like automated selection tools may now be considered part of the AI suite. This can lead to photos ending up with metadata indicating they were edited with AI, which is a blunt way of describing what happened in post-production. For a newsroom like the Times, where photo editing is kept to a minimum, the metadata risks losing readers’ trust. Last year, the Times said that it does not “retouch or digitally manipulate” photos but may “make minimal adjustments to color to ensure we are accurately reproducing the image.” In August, Adobe began rolling out support for C2PA metadata across its apps, which indicates whether an image is AI-generated or edited using AI features. The NYT is issuing its restriction to keep these tags from inadvertently appearing in its photos. “At this time, we are requiring that all contributing photographers avoid using Adobe Photoshop 2027 (release 28.0.0 and subsequent updates) when working on assignment for The Times,” the email reads. NYT spokesperson Graham James confirmed the requirement in a statement to The Verge, which reiterated the policy outlined in the email. It’s still not clear which specific Photoshop features the NYT is referring to. Adobe didn’t immediately respond to The Verge’s request for more information. Update, November 24th: Added confirmation from the NYT. Most Popular - Microsoft declares ‘Code Red’ after huge Outlook outage - 1Password breach leaked customer names and emails, but not passwords - The New York Times warns photographers not to update Photoshop over AI features - GTA VI PC recompilation project shut down by Take-Two - Disney Plus, Hulu, and HBO ",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "뉴욕타임스, AI 기능 이유로 포토샵 업데이트 금지 요청",
+      "summary": "뉴욕타임스가 프리랜서 사진가에게 AI 기능이 사진 메타데이터에 'AI 생성' 표식을 남길 수 있다며 포토샵 2027 업데이트 사용을 금지했다.",
+      "detail": "뉴욕타임스가 프리랜서 사진가들에게 어도비 포토샵 2027(28.0.0 이후) 사용을 금지했다. 2027 업데이트가 사용자가 알아채기 어려운 방식으로 AI를 쓰며, 그 결과 사진 메타데이터에 'AI로 편집·생성됨' 표식이 붙을 수 있다는 이유다. 어도비는 8월부터 앱 전반에 C2PA 메타데이터 지원을 도입했는데, 자동 선택 같은 기존 도구까지 AI 범주로 묶여 어떤 기능이 AI인지 불분명한 점이 문제다. 사진 보정을 최소화하는 뉴스룸 특성상 이런 표식은 독자 신뢰를 잃을 위험이 있어 선제적으로 차단한 것이다. 어떤 기능이 문제인지, 어도비 입장은 아직 명확하지 않다.",
+      "takeaway": "AI 출처 표기(C2PA) 확산이 창작·보도 현장에서 '정상 편집'까지 AI로 낙인찍는 부작용을 낳으며, 신뢰 기반 뉴스룸의 새로운 딜레마를 보여준다.",
+      "category": "정책/규제",
       "metric": "▲ [] · 💬 515"
     },
     {
@@ -266,12 +381,18 @@
       "source": "Simon Willison",
       "published": "2026-11-25T21:08:25+00:00",
       "thumbnail": "",
-      "title_ko": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025. It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO. In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk y",
-      "detail": "26th November 2026 - Link Blog sqlite3_rsync: Database Remote-Copy Tool For SQLite. This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025. It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO. In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk you are plain out of luck. sqlite3_rsync can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy! It's also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync: The core idea behind the protocol is that the replica sends cryptographic hashes for pages or groups of pages over to the origin side. The origin sends back page content that differs, or requests finer-grain hashes if a multi-page hash does not match. If the origin and replica start out being vastly different, the total network bandwidth can exceed the size of the entire database, due to the overhead of exchanging hashes, but the excess bandwidth is not great - a few percent at most. Update: Hah! Turns out I wrote about this application of sqlite_rsync back in October 2024 when the tool was first released. Recent articles - Three LLM inflection points in twelve months - 24th November 2026 - Ladybird's first alpha release - 23rd November 2026 - Running the full server-side Datasette Python app in the browser with service workers and Pyodide - 17th November 2026 - Locating the source of a mysterious beep with Claude - 9th November 2026",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "sqlite3_rsync: SQLite 데이터베이스 원격 복사 도구",
+      "summary": "로컬에 전체 복사본을 만들지 않고도 SSH로 SQLite DB 스냅샷을 원격 복사·동기화하는 공식 도구를 Simon Willison이 재조명했다.",
+      "detail": "sqlite3_rsync는 SQLite 3.47.0(2024년 10월)에 실험 기능으로 추가되고 3.50.0(2025년 5월)에 개선된 도구다. 기존의 backup API나 VACUUM INTO로 스냅샷을 뜨려면 DB와 같은 크기의 여유 디스크가 필요해, 디스크를 절반 이상 쓰는 소형 인스턴스에서는 복사가 불가능했다. 반면 이 도구는 로컬에 전체 복사본을 먼저 만들지 않고 SSH 연결로 다른 머신에 스냅샷을 바로 복사할 수 있다. 작동 방식은 일반 rsync와 비슷해, 복제본이 페이지(또는 페이지 묶음)의 해시를 원본에 보내면 원본은 다른 부분의 페이지 내용만 돌려주거나 더 세밀한 해시를 요청한다. 양쪽이 크게 다를 때는 해시 교환 오버헤드로 전체 DB 크기보다 많은 대역폭을 쓸 수 있지만, 초과분은 몇 퍼센트 수준에 그친다.",
+      "points": [
+        "SQLite 3.47.0에 실험 기능으로 추가, 3.50.0에서 개선",
+        "로컬 전체 복사본 없이 SSH로 DB 스냅샷을 원격 복사 가능",
+        "디스크 여유가 부족한 소형 인스턴스에서 특히 유용",
+        "rsync식 해시 비교로 변경된 페이지만 전송해 네트워크 절약",
+        "양쪽 차이가 클 때도 초과 대역폭은 몇 퍼센트 수준"
+      ],
+      "takeaway": "디스크가 빠듯한 환경에서 SQLite DB를 백업·동기화할 때 추가 복사본 없이 효율적으로 처리할 수 있어 운영 부담을 크게 줄여준다.",
+      "category": "도구 업데이트",
       "metric": ""
     }
   ]

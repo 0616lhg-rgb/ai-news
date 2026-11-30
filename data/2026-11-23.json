@@ -3,27 +3,27 @@
   "generated_at": "2026-11-23T17:26:15",
   "count": 24,
   "briefing": {
-    "overview": "오늘 AI 업계는 '지능의 측정·한계·책임'이라는 공통 축을 중심으로 움직였다. 오픈AI가 퍼플렉시티 수치를 공개하며 RSI(재귀적 자기개선) 대비 개발 제한 논의를 촉발했고, 동시에 AI 인프라 전쟁(오라클·엔비디아 규제)과 에이전트 경쟁(챗GPT·클로드 앱 개편)이 맞물리며 기술·산업·규제 세 전선이 동시에 달아올랐다. 수익성·기후·사이버 안보 등 AI의 외부 비용도 잇따라 수면 위로 올라왔다.",
+    "overview": "오늘 AI 업계는 '돈'과 '안전'이라는 두 축으로 요약된다. 머스크의 자금난 경고와 구글 검색 광고 수익성 저하 등 AI 투자의 수익성 회의론이 정면으로 부상한 가운데, 오픈AI의 자율적 개발 제한 제안과 사이버·통제 불능 위험 경고까지 겹치며 안전 논의도 한층 무거워졌다. 한편 엔비디아·애플은 차량 내 추론, 단일 카메라 거리 추정 등 온디바이스·물리 AI 기술을 내놓으며 실사용 영역의 기술 경쟁을 이어갔다.",
     "highlights": [
       {
-        "title": "오픈AI, 퍼플렉시티 지표 공개 + RSI 안전선 제안",
-        "line": "GPT-3.5 이후 최초로 내부 지능 성장 수치를 공개하며 AI 기업들이 공동 개발 제한선을 마련해야 한다는 의제를 직접 꺼낸 점에서 업계 판도에 영향을 줄 선언이다."
+        "title": "AI 자금난 경고 본격화",
+        "line": "머스크가 2027년 수천억 달러 현금 부족을 경고하고 구글 AI 검색마저 수익성이 떨어지면서, 업계 최대 화두가 '수익성'으로 옮겨가고 있다."
       },
       {
-        "title": "챗GPT·클로드 모바일 앱 동시 개편, 에이전트 전면화",
-        "line": "하루 간격으로 양대 AI가 앱 UI를 에이전트·코딩 중심으로 재편한 것은 '대화 AI'에서 '작업 수행 AI'로의 전환점을 공식화한 신호다."
+        "title": "오픈AI, 공동 개발 제한선 제안",
+        "line": "퍼플렉시티 지표로 사전학습발 지능 급성장을 보여주며 RSI(재귀적 자기개선) 대비 개발 제한을 제안해, 경쟁과 안전의 긴장을 드러냈다."
       },
       {
-        "title": "미 수출 규제로 중국 AI 기업들 공개 차질 인정",
-        "line": "엔비디아 GPU 봉쇄 효과가 중국 주요 기업들의 모델 개발 지연으로 현실화되며, 칩 규제가 실질적 기술 격차 확대 수단임이 확인됐다."
+        "title": "엔비디아 '알파마요 2 엣지' 온디바이스 자율주행",
+        "line": "20억 매개변수 경량 모델로 차량 내부에서 직접 추론·경로 생성이 가능해져, 물리 AI의 엣지 추론 경쟁이 현실화됐다."
       },
       {
-        "title": "메타 CAIO, 샘 알트먼 딥페이크 영상 게시 논란",
-        "line": "경쟁사 AI 기업 CEO의 딥페이크를 메타 임원이 직접 올리고 '정책 위반 아님'으로 처리된 사건은 AI 콘텐츠 규범의 현재 한계를 단적으로 드러낸다."
+        "title": "AI 사이버 위협 지수적 확산 경고",
+        "line": "브리지워터가 1년 내 경제를 흔들 대규모 AI 사이버 공격 확률을 3분의 1로 추산해, 규제·방어 체계의 시급성이 커졌다."
       },
       {
-        "title": "AI 데이터센터, 중견국 수준 CO2 배출 경고",
-        "line": "400곳 이상의 미국 대형 데이터센터가 화석연료 의존도를 높이고 있다는 연구는 AI 성장의 환경 비용이 더 이상 외면하기 어려운 수준임을 보여준다."
+        "title": "챗GPT·클로드, 에이전트 기능 전면 배치",
+        "line": "오픈AI와 앤트로픽이 하루 간격으로 모바일 앱을 개편해 에이전트·코딩을 핵심에 올리며 '작업 수행 AI' 전환을 가속했다."
       }
     ]
   },
@@ -36,11 +36,17 @@
       "published": "2026-11-23T08:08:39+00:00",
       "thumbnail": "",
       "title_ko": "엔비디아, 차량에서 직접 추론하는 자율주행 모델 '알파마요 2 엣지' 공개",
-      "summary": "엔비디아가 차량용 컴퓨팅 환경에서도 복잡한 추론을 수행할 수 있도록 설계한 경량 AI 모델을 선보이며 자율주행 기술의 온디바이스화에 속도를 내고 있다.엔비디아는 최근 차량 내부에서 직접 추론하고 주행 경로를 생성하는 자율주행 AI 모델 '알파마요 2 엣지(Alpamayo 2 Edge)'를 공개했다. 대형 클라우드 모델의 추론 능력을 차량용 연산 환경에 맞게 경량화한 모델로, 주행 상황을 분석하고 판단 근거까지 설명하는 것이 특징이다.알파마요 2 엣지는 엔비디아가 20억 매개변수급 모델로 소개한 비전-언어-행동(VLA) 모델이다. 주",
-      "detail": "엔비디아가 차량용 컴퓨팅 환경에서도 복잡한 추론을 수행할 수 있도록 설계한 경량 AI 모델을 선보이며 자율주행 기술의 온디바이스화에 속도를 내고 있다. 엔비디아는 최근 차량 내부에서 직접 추론하고 주행 경로를 생성하는 자율주행 AI 모델 '알파마요 2 엣지(Alpamayo 2 Edge)'를 공개했다. 대형 클라우드 모델의 추론 능력을 차량용 연산 환경에 맞게 경량화한 모델로, 주행 상황을 분석하고 판단 근거까지 설명하는 것이 특징이다. 알파마요 2 엣지는 엔비디아가 20억 매개변수급 모델로 소개한 비전-언어-행동(VLA) 모델이다. 주변 카메라 영상과 내비게이션 지시, 과거 차량 움직임 정보를 바탕으로 최대 6.4초 앞까지의 주행 궤적을 예측한다. 단순히 경로만 제시하는 것이 아니라 판단의 원인을 설명하는 '인과관계 추론(CoC·Chain-of-Causation)'도 생성한다. 연산 효율을 높이기 위해 상황에 따라 추론 수준을 조절하는 방식도 적용했다. 일반적인 주행 상황에서는 전체 추론 과정을 생략하고 특수 토큰인 '노미널(NOMINAL)'을 출력한다. 복잡한 상황에서만 상세한 추론을 수행해 불필요한 연산과 토큰 생성을 줄인다. 차량용 고성능 컴퓨팅 플랫폼인 '드라이브 AGX 토르(DRIVE AGX Thor)'에서 실행하도록 설계됐으며, 최적화된 FP8·텐서RT 기반 구성을 적용하면 픽셀 입력부터 주행 궤적 생성까지 160~190밀리초(ms)가 걸린다. 엔비디아의 자율주행 시뮬레이션 환경인 알파심(AlpaSim)에서는 도로 이탈이나 과실 충돌이 발생하기까지 평균 15.15km를 주행했다. 이는 같은 환경에서 평가한 알리바바의 40억 매개변수급 '큐원-드라이브-1.0'의 0.25km보다 약 60배 긴 거리다. 개발 과정에는 대형 모델 '알파마요 2 슈퍼'가 생성한 추론 데이터를 활용한 지식 증류와 폐루프 강화학습이 적용됐다. 시뮬레이션에서 모델이 직접 행동하고 그 결과를 학습하는 방식으로 실제 주행 성능을 개선했다. 추론 품질을 평가하고 학습에 활용하기 위한 인간 평가 기반 모델 '알파저지(AlpaJudge)'도 함께 공개했다. 모델 가중치는 허깅페이스에서 제공하며, 추론 코드는 깃허브에 공개했다. 개발자는 이를 활용해 모델을 미세조정하거나 차량용 자율주행 시스템 개발에 적용할 수 있다. 박찬 기자 cpark@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "엔비디아가 차량 내부에서 직접 추론하고 주행 경로를 생성하는 20억 매개변수급 경량 자율주행 모델 '알파마요 2 엣지'를 공개했다.",
+      "detail": "알파마요 2 엣지는 카메라 영상·내비 지시·과거 움직임을 바탕으로 최대 6.4초 앞 주행 궤적을 예측하는 비전-언어-행동(VLA) 모델로, 판단 근거를 설명하는 '인과관계 추론(CoC)'까지 생성한다. 일반 상황에서는 추론을 생략하고 '노미널' 토큰만 출력해 연산을 아끼고, 복잡한 상황에서만 상세 추론을 수행한다. 드라이브 AGX 토르 플랫폼에서 FP8·텐서RT로 최적화하면 픽셀 입력부터 궤적 생성까지 160~190ms가 걸린다. 알파심 시뮬레이션에서 사고 없이 평균 15.15km를 주행해 알리바바 큐원-드라이브-1.0(0.25km)의 약 60배 거리를 기록했다. 대형 모델의 추론 데이터를 활용한 지식 증류와 폐루프 강화학습이 적용됐으며, 가중치는 허깅페이스, 추론 코드는 깃허브에 공개됐다.",
+      "points": [
+        "20억 매개변수 VLA 모델로 차량 내 온디바이스 추론 수행",
+        "판단 근거를 설명하는 인과관계 추론(CoC) 생성",
+        "일반 상황은 '노미널' 토큰으로 처리해 연산·토큰 절감",
+        "드라이브 AGX 토르에서 160~190ms 내 궤적 생성",
+        "시뮬레이션 주행거리 15.15km로 경쟁 모델 대비 약 60배"
+      ],
+      "takeaway": "클라우드급 추론 능력을 차량 연산 환경에 맞춰 경량화함으로써 자율주행의 온디바이스화와 설명 가능성을 동시에 끌어올린 사례다.",
+      "category": "LLM/언어모델",
       "metric": ""
     },
     {
@@ -51,11 +57,17 @@
       "published": "2026-11-23T07:49:33+00:00",
       "thumbnail": "",
       "title_ko": "구글 AI 검색에 애플·레딧도 영향…검색 광고 수익성 저하",
-      "summary": "구글의 AI 검색 서비스 이용이 늘면서 기존 검색보다 낮은 광고 수익성이 새로운 과제로 떠오르고 있다. 검색 광고 매출 성장세가 둔화하는 가운데, 구글과 광고 수익을 공유하는 애플과 검색을 통해 이용자를 확보해 온 레딧에도 영향을 미치고 있다는 분석이다.21일(현지시간) 디 인포메이션에 따르면, 구글의 검색 광고 매출 성장률은 올해 1분기 19%, 2분기 17%, 3분기 12%로 낮아졌다.필립 신들러 구글 최고사업책임자(CBO)는 지난달 3분기 실적 발표에서 검색어 증가율은 5년 만에 가장 빠른 수준을 기록했지만, AI 모드에서는",
-      "detail": "구글의 AI 검색 서비스 이용이 늘면서 기존 검색보다 낮은 광고 수익성이 새로운 과제로 떠오르고 있다. 검색 광고 매출 성장세가 둔화하는 가운데, 구글과 광고 수익을 공유하는 애플과 검색을 통해 이용자를 확보해 온 레딧에도 영향을 미치고 있다는 분석이다. 21일(현지시간) 디 인포메이션에 따르면, 구글의 검색 광고 매출 성장률은 올해 1분기 19%, 2분기 17%, 3분기 12%로 낮아졌다. 필립 신들러 구글 최고사업책임자(CBO)는 지난달 3분기 실적 발표에서 검색어 증가율은 5년 만에 가장 빠른 수준을 기록했지만, AI 모드에서는 광고 수익화가 상대적으로 저조하다고 밝혔다. 구글은 환율과 일부 광고 업종의 지출 변화도 검색 광고 매출 성장률 둔화에 영향을 미쳤다고 설명했다. 이 같은 변화는 구글의 주요 파트너인 애플에도 영향을 미치고 있다는 분석이다. 아이폰과 사파리 브라우저를 통해 구글 검색을 이용하는 사용자에게서 발생하는 광고 수익 일부를 배분받기 때문이다. 애플 서비스 부문 매출 성장률은 직전 분기 12%에서 최근 분기 10%로 떨어졌으며, 회사 경영진은 이번 분기에도 성장세가 더 둔화할 것으로 전망했다. 구글 AI 검색의 낮은 광고 수익성이 애플 서비스 매출에도 부담이 되고 있다는 분석이지만, 실제 영향 규모는 확인되지 않았다. 앞서 2023년 구글의 반독점 재판에서는 사파리 검색 광고 매출의 36%를 애플에 지급한다는 내용이 공개된 바 있다. 구글이 2022년 애플에 지급한 금액은 200억달러(약 27조원)에 달했다. 현재 지급 규모는 확인되지 않았다. 레딧도 구글 검색을 통한 이용자 유입 감소의 영향을 받고 있다. 'AI 개요'가 검색 결과를 요약해 질문에 직접 답하면서 이용자들이 레딧 게시물로 이동하는 사례가 줄어들고 있기 때문이다. 레딧의 미국 일일 순이용자는 올해 2분기 5320만명에서 3분기 5070만명으로 250만명 감소했다. 그러나 전 세계 일일 순이용자는 1억3030만명으로 전년 동기 대비 12% 증가해, 미국의 검색 유입 감소가 주요 문제로 나타났다. 스티브 허프먼 레딧 CEO는 실적 발표에서 \"인터넷 이용자들의 레딧 수요가 줄었다는 의미는 아니다. 사람들은 여전히 레딧을 원한다\"라며 \"구글이 예전만큼 이용자를 레딧으로 보내주지 않는다는 뜻\"이라고 말했다. 주가도 최근 기술주 하락의 영향을 받았다. 구글 주가는 검색 광고 성장 둔화가 발표된 이후 18% 하락했으며, 레딧 주가는 10월 29일 종가 이후 34% 떨어졌다. 같은 기간 나스닥 종합지수 하락률은 13.6%였다. 이에 레딧은 구글 검색에 대한 의존도를 낮추기 위해 자체 앱을 통한 이용을 확대하고, 이용자들이 직접 서비스를 방문하도록 유도할 계획이다. 구글은 AI 검색의 수익성을 높이기 위해 AI 개요와 AI 모드에서 광고 노출을 더 많은 이용자와 검색어로 확대하고 있다. 구글은 \"AI 검색을 통해 웹사이트를 부각하고 이용자들이 외부 사이트를 방문하도록 유도하고 있다\"라며 \"AI 검색 기능을 통해 매주 수십억건의 클릭을 웹사이트로 보내고 있다\"고 밝혔다. 시장에서는 구글이 우선 AI 검색 이용자를 늘린 뒤 광고를 점진적으로 확대할 것으로 보고 있다. 모닝스타의 아흐메드 칸 선임 애널리스트는 AI 모드의 광고 수익화 수준이 2027년 말이나 2028년 초에는 기존 검색과 비슷해질 것으로 전망했다. 박찬 기자 cpark@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "구글 AI 검색 이용이 늘면서 기존 검색보다 낮은 광고 수익성이 문제로 떠올라, 수익을 나누는 애플과 유입에 의존하던 레딧까지 영향을 받고 있다.",
+      "detail": "구글 검색 광고 매출 성장률은 올해 1분기 19%에서 3분기 12%로 둔화했고, AI 모드의 광고 수익화가 상대적으로 저조하다는 점이 원인으로 지목된다. 구글 검색 광고 수익을 배분받는 애플은 서비스 매출 성장률이 12%에서 10%로 떨어졌고, 'AI 개요'가 질문에 직접 답하면서 레딧은 미국 일일 이용자가 분기 만에 250만명 줄었다. 구글 주가는 성장 둔화 발표 후 18%, 레딧 주가는 34% 하락하는 등 시장 충격도 나타났다. 레딧은 자체 앱 이용 확대로 구글 의존도를 낮추려 하고, 구글은 AI 개요·AI 모드의 광고 노출을 넓히고 있다. 모닝스타는 AI 모드의 수익화 수준이 2027년 말~2028년 초에야 기존 검색과 비슷해질 것으로 전망했다.",
+      "points": [
+        "구글 검색 광고 성장률 1분기 19%→3분기 12%로 둔화",
+        "AI 모드의 광고 수익화가 상대적으로 저조",
+        "애플 서비스 매출 성장률 12%→10%로 하락",
+        "레딧 미국 일일 이용자 분기 만에 250만명 감소",
+        "구글 주가 18%·레딧 주가 34% 하락"
+      ],
+      "takeaway": "AI 검색으로의 전환이 검색 광고라는 수익 모델 자체를 흔들면서 구글 생태계 전반의 수익성에 구조적 부담을 주고 있음을 보여준다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -65,12 +77,18 @@
       "source": "AI타임스",
       "published": "2026-11-23T07:34:25+00:00",
       "thumbnail": "",
-      "title_ko": "머스크, AI 업계 자금난 재차 경고...\"2027년 수천억달러 추가 필요\"",
-      "summary": "일론 머스크 CEO가 AI 데이터센터의 가동 지연으로 내년 업계 전체에 수천억달러의 자금 부족이 발생할 수 있다고 경고했다. GPU 구매에 막대한 돈을 쏟아붓고도 실제 매출을 올리기까지 시간이 오래 걸리면서, 추가 자금을 어떻게 확보하느냐가 AI 기업들의 과제로 떠오를 것이라는 전망이다.머스크는 지난 21일(현지시간) 반도체 기업들의 예상 수익 대비 낮은 주가 수준을 보여주는 X 게시물에 댓글을 달고 \"내년에는 현금 부족 문제가 엄청나게 심각해질 것\"이라고 밝혔다.데이터센터 가동이 몇 달씩 지연되면 그동안 부족한 현금을 메우는 데만",
-      "detail": "일론 머스크 CEO가 AI 데이터센터의 가동 지연으로 내년 업계 전체에 수천억달러의 자금 부족이 발생할 수 있다고 경고했다. GPU 구매에 막대한 돈을 쏟아붓고도 실제 매출을 올리기까지 시간이 오래 걸리면서, 추가 자금을 어떻게 확보하느냐가 AI 기업들의 과제로 떠오를 것이라는 전망이다. 머스크는 지난 21일(현지시간) 반도체 기업들의 예상 수익 대비 낮은 주가 수준을 보여주는 X 게시물에 댓글을 달고 \"내년에는 현금 부족 문제가 엄청나게 심각해질 것\"이라고 밝혔다. 데이터센터 가동이 몇 달씩 지연되면 그동안 부족한 현금을 메우는 데만 \"수천억달러의 추가 자금이 필요하다\"라며 \"그 돈은 어디서 나올 것인가\"라고 반문했다. AI 기업들은 모델 개발과 서비스 확장을 위해 막대한 연산 자원을 확보하고 있지만, 이를 뒷받침할 데이터센터 구축과 가동에는 여러 난관이 있다. 전력 공급과 냉각, 설비 안정화 등의 문제로 GPU를 확보하더라도 실제 서비스에 투입하기까지 상당한 시간이 걸릴 수 있다. 머스크는 \"이 정도 규모의 연산 자원을 가동하고 냉각하며 안정적으로 작동시키는 일은 매우 어렵다\"고 강조했다. 데이터센터가 제때 가동되지 않으면 운영사들은 수십억달러를 투자하고도 수익을 내지 못하고, AI 기업도 투자자들이 기대하는 수준으로 서비스를 확장하기 어려워진다. 최근 미국 증시에서는 기술주가 급락하고 AI 인프라 투자에 대한 자금 조달 부담도 커지고 있다. 막대한 설비투자가 실제 매출로 이어지기까지 시간이 길어질수록 데이터센터 운영사의 금융 비용과 자금 부담이 늘어날 수 있다는 지적이다. 머스크는 지난달 25일에도 AI 데이터센터 기업들의 자금 조달 위기를 경고했다. 당시 데이터센터 외에 안정적인 매출원이 없는 기업들은 대출을 받기 사실상 어려워졌다며, 200개가 넘는 네오클라우드 기업 가운데 상당수가 대규모 파산이나 인수·합병을 겪을 것으로 내다봤다. 박찬 기자 cpark@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "머스크, AI 업계 자금난 재차 경고…'2027년 수천억달러 추가 필요'",
+      "summary": "머스크가 데이터센터 가동 지연으로 내년 AI 업계 전체에 수천억달러 규모의 현금 부족이 닥칠 수 있다고 경고했다.",
+      "detail": "머스크는 X에서 '내년 현금 부족 문제가 엄청나게 심각해질 것'이라며 데이터센터 가동이 몇 달씩 지연되면 그 공백을 메우는 데만 수천억달러가 필요하다고 지적했다. GPU를 확보해도 전력·냉각·설비 안정화 문제로 실제 서비스 투입까지 오래 걸려, 운영사는 수십억달러를 투자하고도 수익을 내지 못할 수 있다는 것이다. 최근 미국 증시의 기술주 급락과 AI 인프라 자금 조달 부담도 이런 우려를 키우고 있다. 그는 지난달에도 안정적 매출원이 없는 네오클라우드 기업 다수가 파산이나 인수·합병을 겪을 것이라 경고한 바 있다.",
+      "points": [
+        "데이터센터 가동 지연으로 내년 수천억달러 현금 부족 전망",
+        "GPU 확보 후 실제 매출까지 시간이 오래 걸리는 구조",
+        "전력·냉각·안정화 문제로 가동 지연 빈번",
+        "설비투자-매출 시차로 운영사 금융 비용 급증 우려",
+        "네오클라우드 다수의 파산·M&A 가능성 재경고"
+      ],
+      "takeaway": "막대한 AI 인프라 투자가 실제 매출로 전환되기까지의 시차가 업계 전반의 자금 조달 리스크로 번질 수 있다는 경고다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -81,11 +99,17 @@
       "published": "2026-11-23T07:15:12+00:00",
       "thumbnail": "",
       "title_ko": "애플, 사진·영상 속 실제 거리 추정하는 AI '뎁스 프로 2' 공개",
-      "summary": "애플이 일반 카메라로 촬영한 사진과 영상만으로 사물의 실제 거리를 m 단위로 추정하는 AI 모델을 공개했다. 기존 단일 이미지 기반 깊이 추정 기술의 한계였던 영상 프레임 간 거리 정보의 불안정성을 개선하면서 사물 경계까지 선명하게 표현하는 것이 특징이다.애플은 19일(현지시간) 별도의 라이다(LiDAR) 센서나 다중 카메라 없이 한 대의 카메라로 촬영한 사진과 영상에서 픽셀마다 깊이 정보를 계산하는 AI 모델 '뎁스 프로 2(Depth Pro 2)'를 공개했다.영상에서는 여러 프레임을 함께 분석해 사물의 거리가 프레임마다 달라지는",
-      "detail": "애플이 일반 카메라로 촬영한 사진과 영상만으로 사물의 실제 거리를 m 단위로 추정하는 AI 모델을 공개했다. 기존 단일 이미지 기반 깊이 추정 기술의 한계였던 영상 프레임 간 거리 정보의 불안정성을 개선하면서 사물 경계까지 선명하게 표현하는 것이 특징이다. 애플은 19일(현지시간) 별도의 라이다(LiDAR) 센서나 다중 카메라 없이 한 대의 카메라로 촬영한 사진과 영상에서 픽셀마다 깊이 정보를 계산하는 AI 모델 '뎁스 프로 2(Depth Pro 2)'를 공개했다. 영상에서는 여러 프레임을 함께 분석해 사물의 거리가 프레임마다 달라지는 현상을 줄인다. 기존 기술이 사물 경계의 선명도와 시간적 일관성 중 하나를 우선했던 것과 달리 두 가지를 동시에 확보했다는 설명이다. 이를 활용하면 일반 영상에서도 인물과 배경을 정밀하게 분리해 인물 뒤쪽만 흐리게 처리하는 보케(Bokeh) 효과를 적용할 수 있다. 단일 이미지 기반 3D 재구성이나 증강현실(AR), 로봇의 공간 인식 등에도 활용할 수 있다. 기술적으로는 여러 영상 프레임의 정보를 함께 분석하는 멀티뷰 트랜스포머와 픽셀별 깊이를 계산하는 DPT 디코더를 결합했다. 여러 프레임에서 같은 사물의 거리 정보를 비교하면서도 머리카락이나 동물의 털처럼 세밀한 사물 경계를 유지하는 방식으로, 영상에서 깊이 정보가 갑자기 달라지는 현상을 줄인다. 영상 처리 방식은 두 가지다. 기본 버퍼링 모드(Buffered Mode)는 16개 프레임을 하나의 클립으로 처리하며, 연속된 클립 사이에 4개 프레임을 중복시켜 구간이 바뀌어도 깊이 정보가 자연스럽게 이어지도록 한다. 비버퍼링 모드(Unbuffered Mode)는 실시간 카메라 스트리밍에 적합한 방식이다. 새로운 프레임이 들어올 때마다 해당 프레임과 이전 15개 프레임을 함께 분석해 깊이 정보를 추정한다. 애플 연구진은 합성 영상 데이터셋 신텔(Sintel)에서 가장 큰 H+ 모델의 경계 정확도 점수가 43.4로, 기존 뎁스 프로의 36.3보다 높았다고 밝혔다. 프레임 간 깊이 정보의 흔들림을 측정하는 지터(Jitter) 지표도 기존 11.26에서 1.39로 약 88% 줄었다. 경계 정확도는 높을수록, 지터는 낮을수록 성능이 우수하다는 의미다. Apple just released Depth Pro 2 Sharp and Temporally Consistent Metric Monocular Depth HF: https://t.co/4IqIaKiLTY pic.twitter.com/6tz6mq3HMv — AK (@_akhaliq) November 20, 2026 처리 속도에서도 실시간 활용 가능성을 확인했다. 소형 모델은 엔비디아 'B200' GPU 한 대에서 1080p 영상을 초당 53프레임(fps) 처리했다. 가장 큰 H+ 모델은 같은 조건에서 초당 8프레임을 처리해 정확도와 처리 속도 사이에 차이가 나타났다. 모델은 S·B·L·H+ 등 4가지 크기로 제공하며, 매개변수 규모는 2400만개부터 8억7200만개까지다. 애플은 허깅페이스를 통해 모델 가중치를 공개했다. 다만 모델 가중치는 비상업적 과학 연구와 학술 개발 용도로 제한된다. 개발자는 깃허브에 공개된 추론 코드를 이용해 사진과 녹화 영상은 물론 실시간 카메라 스트림에서도 깊이 정보를 추정할 수 있다. 애플 실리콘 맥을 위한 '코어ML(Core ML)' 모델도 제공한다. 박찬 기자 cpark@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "애플이 일반 카메라 한 대로 촬영한 사진·영상에서 사물의 실제 거리를 m 단위로 추정하는 '뎁스 프로 2'를 공개했다.",
+      "detail": "뎁스 프로 2는 라이다나 다중 카메라 없이 단일 카메라로 픽셀별 깊이를 계산하며, 여러 프레임을 함께 분석해 영상에서 거리 정보가 프레임마다 흔들리는 현상을 줄인다. 멀티뷰 트랜스포머와 DPT 디코더를 결합해 머리카락·털 같은 세밀한 경계를 유지하면서 시간적 일관성을 함께 확보한 것이 특징이다. 신텔 데이터셋에서 경계 정확도는 36.3→43.4로 높아지고 지터는 11.26→1.39로 약 88% 줄었다. 소형 모델은 B200 한 대에서 1080p를 초당 53프레임 처리해 실시간 활용 가능성을 보였다. 모델은 S·B·L·H+ 4종(2400만~8억7200만 매개변수)으로 허깅페이스에 공개됐으나 가중치는 비상업적 연구용으로 제한된다.",
+      "points": [
+        "단일 카메라만으로 픽셀별 실제 거리를 m 단위로 추정",
+        "영상에서 사물 경계 선명도와 시간적 일관성을 동시 확보",
+        "보케 효과·3D 재구성·AR·로봇 공간 인식 등에 활용 가능",
+        "지터 약 88% 감소, 경계 정확도 36.3→43.4로 개선",
+        "4가지 크기 모델을 허깅페이스에 비상업적 연구용으로 공개"
+      ],
+      "takeaway": "고가 센서 없이 일반 카메라만으로 정밀한 거리 정보를 얻을 수 있어 AR·로봇·영상 편집 등 응용 범위가 넓은 기술이다.",
+      "category": "연구/논문",
       "metric": ""
     },
     {
@@ -95,12 +119,18 @@
       "source": "AI타임스",
       "published": "2026-11-23T06:35:32+00:00",
       "thumbnail": "",
-      "title_ko": "앤트로픽, IPO 은행에 오픈AI 업무 제한...월가 불만",
-      "summary": "앤트로픽이 기업공개(IPO)에 참여한 투자은행 담당자들에게 오픈AI 등 경쟁사와의 업무를 6개월간 제한하도록 요구한 것으로 알려졌다. 정보 유출을 막기 위한 강도 높은 보안 조치와 촉박한 일정까지 겹치면서 IPO 주관을 맡은 월가 은행권에서는 불만이 터져 나왔다.로이터는 22일(현지시간) 앤트로픽의 IPO에 참여한 관계자들을 인용, 앤트로픽이 일부 은행의 핵심 거래 담당자들에게 상장 이후 6개월 동안 오픈AI와 커서, 딥시크, 허깅페이스 등 경쟁사 업무를 맡지 못하도록 하는 법적 문서에 서명할 것을 요구했다고 보도했다. IPO 주관",
-      "detail": "앤트로픽이 기업공개(IPO)에 참여한 투자은행 담당자들에게 오픈AI 등 경쟁사와의 업무를 6개월간 제한하도록 요구한 것으로 알려졌다. 정보 유출을 막기 위한 강도 높은 보안 조치와 촉박한 일정까지 겹치면서 IPO 주관을 맡은 월가 은행권에서는 불만이 터져 나왔다. 로이터는 22일(현지시간) 앤트로픽의 IPO에 참여한 관계자들을 인용, 앤트로픽이 일부 은행의 핵심 거래 담당자들에게 상장 이후 6개월 동안 오픈AI와 커서, 딥시크, 허깅페이스 등 경쟁사 업무를 맡지 못하도록 하는 법적 문서에 서명할 것을 요구했다고 보도했다. IPO 주관사단에 참여한 22개 은행 가운데 일부에는 거래 담당 인원을 고위직 4명으로 제한하도록 지시한 것으로 전해졌다. 은행권에서는 이 같은 제한이 정보 유출 우려에서 비롯된 것으로 보고 있다. 앤트로픽은 실제 문서 공유에도 일반적인 PDF 대신 넷로드쇼(NetRoadshow) 플랫폼을 활용했다. 문서 열람자와 페이지별 접근 기록을 추적할 수 있고, 은행 담당자 개인의 이름을 워터마크로 표시하는 방식이다. 다만 문서를 내려받거나 별도 사본으로 저장하기 어려워 은행 업무에 불편을 초래했다는 지적도 나왔다. 증권신고서 승인 과정에서도 불만이 제기됐다. 거래에 참여한 법률회사가 공모가 범위와 주식 수가 잘못 기재된 캐나다 주식 판매 관련 문서를 전달했다가 이를 취소하는 일이 발생했다. 이후 정식 수정 증권신고서 초안이 뉴욕 시간 새벽 2시쯤 넷로드쇼를 통해 배포됐고, 은행들은 미국 증권거래위원회(SEC)에 제출하기 전까지 불과 몇 시간 안에 검토와 승인을 마쳐야 했다. 이처럼 까다로운 조건에도 은행들은 IPO 주관을 맡았다. 앤트로픽의 상장으로 은행들이 받은 수수료는 5억달러(약 6700억원)를 웃돈다. 앞서 지난 6월 스페이스X IPO에서도 은행들은 약 5억달러의 수수료를 챙겼지만, 일론 머스크의 회사 측이 정보 공개와 주식 마케팅 방식 등을 강하게 통제해 비슷한 불만이 나왔다. 두 사례는 대형 기술기업이 IPO 과정에서 월가보다 우위에 선 새로운 시장 분위기를 보여준다. AI 산업의 성장 기대감으로 투자자 수요가 몰리면서 기업들이 은행에 까다로운 조건을 제시해도 주관사단을 구성하는 데 큰 어려움이 없는 것이다. 플로리다대학교의 IPO 연구자인 제이 리터 명예교수는 \"이들 기업은 주관사에 기존 방식대로 진행하지 않겠다고 요구할 만큼의 시장 지배력을 갖고 있었다\"고 말했다. 실제로 앤트로픽과 스페이스X는 초과배정옵션을 통해 판매하는 추가 주식에 대해서는 은행에 인수 수수료를 지급하지 않기로 합의했다. 통상 은행들이 받는 추가 주식 인수 수수료까지 면제받았다는 점에서 두 기업의 협상력을 보여주는 사례다. 앤트로픽과 스페이스X의 상장은 모두 흥행했지만, 주가 흐름은 엇갈렸다. 앤트로픽 주가는 상장 첫날 17% 상승한 뒤 20일에는 8.5% 하락했다. AI 투자 열기가 식으면서 대형 IPO도 시장 전반의 불안에서 벗어나지 못하는 모습이다. 박찬 기자 cpark@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "앤트로픽, IPO 은행에 오픈AI 업무 제한 요구…월가 불만",
+      "summary": "앤트로픽이 IPO 주관 은행 담당자들에게 상장 후 6개월간 오픈AI 등 경쟁사 업무를 맡지 못하도록 요구해 월가에서 불만이 나왔다.",
+      "detail": "앤트로픽은 일부 은행 핵심 담당자에게 상장 후 6개월간 오픈AI·커서·딥시크·허깅페이스 업무를 금지하는 법적 문서 서명을 요구하고, 일부 은행에는 거래 인원을 고위직 4명으로 제한했다. 정보 유출 방지를 위해 PDF 대신 열람 기록 추적과 개인별 워터마크가 가능한 넷로드쇼 플랫폼을 사용해 업무 불편도 컸다. 수정 증권신고서가 새벽 2시에 배포돼 몇 시간 내 검토·승인을 마쳐야 하는 촉박한 일정도 겹쳤다. 그럼에도 은행들이 받은 수수료는 5억달러를 넘었고, 앤트로픽은 초과배정 주식 인수 수수료까지 면제받았다. 스페이스X IPO와 함께 대형 기술기업이 월가보다 우위에 선 새 시장 분위기를 보여주는 사례로 평가된다.",
+      "points": [
+        "IPO 은행 담당자에 6개월간 경쟁사 업무 금지 요구",
+        "일부 은행은 거래 인원을 고위직 4명으로 제한",
+        "PDF 대신 추적·워터마크 가능한 넷로드쇼로 문서 공유",
+        "은행 수수료 5억달러 초과, 초과배정 인수 수수료는 면제",
+        "상장 첫날 17% 상승 후 20일 8.5% 하락"
+      ],
+      "takeaway": "AI 투자 열기 속에서 대형 AI 기업이 월가 은행에 전례 없는 조건을 관철할 만큼의 협상력을 갖게 됐음을 보여준다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -111,11 +141,17 @@
       "published": "2026-11-23T06:29:05+00:00",
       "thumbnail": "",
       "title_ko": "KT, 한국수자원공사와 물관리 분야 피지컬AI 협력",
-      "summary": "KT(대표 박윤영)는 한국수자원공사와 ‘물관리 분야 피지컬 AI(Physical AI) 구축 협력'을 위한 업무협약(MOU)을 맺었다고 23일 밝혔다.이번 협약은 KT가 한국수자원공사와 추진해 온 물관리 디지털플랫폼 구축 협력을 피지컬 AI 분야로 확대하기 위한 것으로 양사는 KT의 AI 인프라·네트워크·플랫폼 기술과 수자원공사의 물관리 현장 경험을 바탕으로 피지컬 AI 기술의 현장 적용과 실증을 추진한다.이번 협약은 ▲물관리 특화 피지컬 AI 적용 및 로드맵 수립 ▲정수장·댐 등 물관리 현장 기반 피지컬 AI 데이터 실증 ▲폼팩터",
-      "detail": "KT(대표 박윤영)는 한국수자원공사와 ‘물관리 분야 피지컬 AI(Physical AI) 구축 협력'을 위한 업무협약(MOU)을 맺었다고 23일 밝혔다. 이번 협약은 KT가 한국수자원공사와 추진해 온 물관리 디지털플랫폼 구축 협력을 피지컬 AI 분야로 확대하기 위한 것으로 양사는 KT의 AI 인프라·네트워크·플랫폼 기술과 수자원공사의 물관리 현장 경험을 바탕으로 피지컬 AI 기술의 현장 적용과 실증을 추진한다. 이번 협약은 ▲물관리 특화 피지컬 AI 적용 및 로드맵 수립 ▲정수장·댐 등 물관리 현장 기반 피지컬 AI 데이터 실증 ▲폼팩터 및 기존 설비의 통합 운영체계 마련 ▲물관리 피지컬 AI 데이터 표준 및 운영 모델 개발 등 4개 분야 협력을 포함한다. 특히 물관리 특화 피지컬 AI 구현용 인프라 구축에 중점을 두고 AI 데이터센터와 AI 엣지, 네트워크, 플랫폼 등 핵심 인프라를 연계하고, 기존 물관리 디지털플랫폼에 피지컬 AI 기술을 접목해 고도화할 예정이다. 앞서 KT는 지난 2025년부터 물관리 분야 AX를 위한 ‘K-워터 디지털플랫폼 구축’ 사업을 수행하고 있다. 올해 K-워터 전사 AI 서비스를 오픈할 예정이다. 이정환 기자 ryanlee@aitimes.com 관련기사",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "KT가 한국수자원공사와 물관리 분야 피지컬 AI 구축을 위한 업무협약을 맺고 현장 적용·실증을 추진한다.",
+      "detail": "이번 협약은 KT가 추진해 온 물관리 디지털플랫폼 협력을 피지컬 AI 분야로 확대하는 것으로, KT의 AI 인프라·네트워크·플랫폼 기술과 수자원공사의 물관리 현장 경험을 결합한다. 협력은 피지컬 AI 로드맵 수립, 정수장·댐 현장 데이터 실증, 폼팩터·기존 설비 통합 운영체계 마련, 데이터 표준·운영 모델 개발 등 4개 분야를 포함한다. 특히 AI 데이터센터·엣지·네트워크·플랫폼 등 핵심 인프라를 연계하고 기존 디지털플랫폼에 피지컬 AI를 접목해 고도화할 계획이다. KT는 2025년부터 'K-워터 디지털플랫폼 구축' 사업을 수행 중이며 올해 전사 AI 서비스를 오픈할 예정이다.",
+      "points": [
+        "KT·한국수자원공사, 물관리 피지컬 AI MOU 체결",
+        "로드맵 수립·현장 데이터 실증 등 4개 분야 협력",
+        "AI 데이터센터·엣지·네트워크·플랫폼 인프라 연계",
+        "기존 물관리 디지털플랫폼에 피지컬 AI 접목",
+        "올해 K-워터 전사 AI 서비스 오픈 예정"
+      ],
+      "takeaway": "공공 물관리 현장에 물리세계와 결합한 피지컬 AI를 적용하려는 시도로, AI의 산업 현장 실증 사례가 확대되고 있음을 보여준다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -146,14 +182,20 @@
       "source": "Hacker News",
       "published": "2026-11-22T21:01:16+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "윈도우 PC·GPU·Unsloth Desktop만으로 로컬 AI 구축",
+        "VRAM 용량이 돌릴 수 있는 모델 크기를 좌우",
+        "풀사이즈 Qwen은 소비자 GPU에 안 맞아 양자화 필요",
+        "양자화는 정확도를 조금 내주고 크기·속도를 개선",
+        "LAN 접속을 켜면 집 안 모든 기기에서 공유 가능"
+      ],
       "comments": 188,
       "hn_url": "https://news.ycombinator.com/item?id=50603845",
-      "title_ko": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "summary": "",
-      "detail": "A beginner's guide to Local AI with Inkling, Qwen, and Unsloth We have AI at home! Set up your own free personal ChatGPT on your PC with Unsloth and Inkling or Qwen. It's private, and the whole house can use it. By Jerry James · With the launch of open-weight models like Qwen, cloud-based LLM providers seem like they're more of infrastructure or appliance businesses when it comes to most routine tasks that an AI model can handle. OpenAI and Anthropic have displayed a pattern of dropping model quality in the 'latest' version and controlling exactly what you're allowed to run on their models. Add to this ballooning costs and privacy concerns, and we get a pretty good case for moving away from this 'convenient' cloud experience. That's basically where I was too. I wanted to offload certain token-heavy research, data collection, or coding tasks to an AI model without staring at usage limits all day. So, as any reasonable human being would do, I decided to set up my own local AI: a Claude and ChatGPT replacement that runs at home on my own hardware. Since this was my first attempt, my primary focus was keeping it simple and hosting it on Windows. If you're a beginner, you can follow along to get one going on your home network too. Once you have the hardware sorted, it takes about 10-15 minutes (excluding download times). The short version Install Unsloth Desktop, download a quantized AI model that fits your GPU's VRAM, set your context size, and turn on LAN access so everyone at home can use it. What Do You Need to Run a Local AI at Home? Not much (other than the hardware). Here's a short list: - A Windows PC with a graphics card (GPU). The more video memory (VRAM) it has, the bigger the model it can run. I'm using an RTX 5090 with 32GB VRAM for this setup. - Unsloth Desktop. A free app that 'serves' the AI model to you through a chat interface. Get it from Unsloth. - An AI model sized to fit your GPU. We'll pick one in the next section. That's it. No terminal commands, Python environments, or subscriptions required. Which AI Model Can Your GPU Run? It depends on how much VRAM your graphics card has. As a rough guide, 8-12GB of VRAM handles smaller 9B-12B models, while 32GB comfortably runs 27B-35B models with plenty of room for long conversations. On consumer-grade hardware, we'll need smaller models. The full-size Qwen model sits at around 56GB and won't really fit on a consumer graphics card unless you're running a Mac with unified memory. That's where quantization comes in. What Is Quantization? Quantization shrinks a model by compressing weights and moving to a lower precision. You basically trade some accuracy for a model that actually fits on your GPU and runs faster. The same photo stored at 8, 4 and 2 bits per pixel. A model's weights lose detail the same way going from Q8 to Q4 to Q2. If you're wondering whether this tradeoff is worth it, well, it depends. You'll find that certain types of workloads don't really care and give similar outputs",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "초보자를 위한 로컬 AI 가이드: Inkling, Qwen, Unsloth 활용법",
+      "summary": "RTX 5090 같은 소비자용 GPU가 있는 윈도우 PC에서 Unsloth와 Qwen으로 집에서 쓰는 개인 ChatGPT를 10~15분 만에 구축하는 초보자 가이드.",
+      "detail": "필자는 클라우드 LLM의 품질 저하·비용 증가·프라이버시 문제를 이유로, 집에서 토큰 소모가 큰 작업을 돌릴 로컬 AI를 직접 꾸렸다. 준비물은 GPU가 달린 윈도우 PC, 무료 앱 Unsloth Desktop, 그리고 GPU VRAM에 맞는 모델뿐이며 터미널·파이썬·구독이 필요 없다. VRAM 8~12GB면 9B~12B, 32GB면 27B~35B 모델을 여유 있게 돌릴 수 있는데, 풀사이즈 Qwen(약 56GB)은 소비자 GPU에 안 맞으므로 양자화가 필요하다. 양자화는 가중치를 저정밀도로 압축해 정확도를 조금 내주는 대신 GPU에 맞게 줄이고 속도를 높이는 방식(Q8→Q4→Q2)이다. 설치 후 모델을 내려받고 컨텍스트 크기를 정한 뒤 LAN 접속을 켜면 온 가족이 집 안에서 사설 AI를 쓸 수 있다.",
+      "takeaway": "오픈 가중치 모델과 손쉬운 데스크톱 도구 덕분에 비전문가도 사설·무료 로컬 AI를 쉽게 구축할 수 있게 됐음을 보여준다.",
+      "category": "AI 활용/팁",
       "metric": "▲ [] · 💬 188"
     },
     {
@@ -163,13 +205,19 @@
       "source": "Hacker News",
       "published": "2026-11-22T18:01:54+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "AI 정렬·안전을 다루는 하버드 대학원 강의(2026 가을)",
+        "수학적 성숙도와 파이썬 신경망 학습 능력이 전제 조건",
+        "매주 대면 강의, 실험 발표·스크라이브 노트·최종 프로젝트",
+        "과제에 생성형·에이전트 AI 적극 활용 권장",
+        "강의는 녹화해 온라인 공개 예정"
+      ],
       "comments": 8,
       "hn_url": "https://news.ycombinator.com/item?id=50602153",
-      "title_ko": "Harvard CS 2881R AI Safety",
-      "summary": "",
-      "detail": "Harvard CS 2881R Everyone who wants to be considered for the course must fill out the Fall 2026 course registration form. In-person attendance will be mandatory for students enrolled in the course. Read Homework Zero HW0 is due August 5, 2026, at 11:59 p.m. Eastern Time. Submitting Homework Zero is a necessary but not sufficient condition for admission to the course. Completing the assignment does not guarantee admission. To get a sense of the issues we will cover, please read It’s 2030 and we fucked up. How did it happen? and All Watched Over. Fall 2026, Thursdays 3:45pm–6:30pm Eastern Time (first lecture September 3) Classroom: Room 2112, 114 Western Avenue, Allston, MA 02134 (building information and directions) Instructor: Boaz Barak Teaching Fellows: Natalia Siwek, Terry Zhou, Michael Shoemate, Ege Çakar, Itay Lavie, Lia Zheng, and Hugh Van Deventer Course email: cs2881@boazbarak.org Course Description: This is a graduate-level course on challenges in the alignment and safety of artificial intelligence. We will consider technical questions as well as societal and other impacts of the field. Prerequisites: We require mathematical maturity and proficiency with proofs, probability, and information theory, along with the foundations of machine learning at the level of an undergraduate course such as Harvard CS 181 or MIT 6.036. On the applied side, students should be comfortable programming in Python and training a basic neural network. The course will have 13 in-person lectures. Each lecture will also involve discussion and the presentation of an experiment by a group of students. Attendance: In-person attendance is mandatory. Students are expected to attend all lectures, do the reading in advance, and discuss the readings in an electronic forum. AI use: Students are allowed and encouraged to use generative and agentic AI as much as they can for studying, exploring concepts, and completing their assignments and projects. We will explore ways to either give students access to compute credits or reimburse compute expenses. Electronic device policy: Students can use laptops in class, but we will ask those using them to sit in the back so they do not distract other students. Assignments: The course will involve the following assignments: presenting an experiment in class, writing scribe notes, completing a final project, and potentially completing one or more homework assignments or mini-projects. Grading will be decided later. Lecture recordings: To the extent technically possible, we intend to record and publish the lectures online, though there might be some delay in doing so. Note that recording is done automatically by a static in-room camera, and some parts of the lecture (e.g., whiteboard work or discussions) may not be captured as well. In addition, we will honor requests by external speakers not to record their talks. POTENTIAL CONFLICT OF INTEREST NOTE: In addition to his position at Harvard, Boaz is also a member of the technical staff a",
-      "takeaway": "",
+      "title_ko": "하버드 CS 2881R: AI 안전·정렬 대학원 강의",
+      "summary": "보아즈 바라크 교수가 이끄는 하버드의 AI 정렬·안전 대학원 강의로, 기술적 과제와 사회적 영향을 함께 다룬다.",
+      "detail": "CS 2881R은 AI의 정렬과 안전을 다루는 대학원 강의로, 2026년 가을학기에 매주 목요일 대면으로 13회 진행된다. 수강을 위해서는 증명·확률·정보이론에 대한 수학적 성숙도와 파이썬으로 기본 신경망을 학습시킬 수 있는 능력이 요구되며, 등록 양식과 HW0 제출이 전제 조건이다. 학생들은 각 강의마다 실험을 발표하고 스크라이브 노트 작성, 최종 프로젝트 등을 수행한다. 특히 과제와 프로젝트에 생성형·에이전트형 AI를 적극 활용하도록 권장하며 컴퓨팅 비용 지원도 검토한다. 강의는 가능한 한 녹화해 온라인에 공개할 예정이다.",
+      "takeaway": "최상위 대학이 AI 안전을 정규 대학원 과정으로 다루고 학생들에게 AI 활용까지 권장한다는 점에서 이 분야의 교육 수요와 중요성을 보여준다.",
       "category": "기타",
       "metric": "▲ [] · 💬 8"
     },
@@ -180,14 +228,20 @@
       "source": "Hacker News",
       "published": "2026-11-22T17:06:27+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "AI 발전의 본질은 데이터 압축기(예측기)를 더 잘 학습시키는 것",
+        "퍼플렉시티=다음 토큰 예측 능력, 낮을수록 지능 기반이 강함",
+        "GPT-3.5 약 0.99, GPT-4 약 0.91, 현재 0.8 미만으로 하락",
+        "OpenAI가 내부 사전학습 측정치를 이례적으로 공개",
+        "업계 공통 안전 기준 수립을 위한 과학적 토대로 제안"
+      ],
       "comments": 388,
       "hn_url": "https://news.ycombinator.com/item?id=50601525",
-      "title_ko": "Perplexity and Intelligence",
-      "summary": "",
-      "detail": "From afar, it might seem like modern AI is built similarly to how software has been built in previous decades: with a diverse set of techniques targeting specific capabilities. There are indeed a variety of methods, but rather than designing something from scratch, they are mostly harnessing the intelligence coming from a much simpler and less interpretable process: training a compressor (or, equivalently(opens in a new window), predictor) on a very large corpus of data.1 I believe tracking the pace of progress on training better compressors is key to understanding the arc of advances in AI. In this post, I argue for establishing perplexity (or, equivalently, cross-entropy loss) as a metric to compare between model developers and inform shared safety standards. As a first step, I provide more transparency into pretraining progress at OpenAI. Publishing our internal perplexity measurements took some consideration; it gives competitors a clearer picture of where we stand, but that concern is outweighed by the urgency of establishing shared(opens in a new window) safety measures across the industry. We at OpenAI hope for this to be a step towards building a shared scientific basis for future pacing efforts. A simplified, but fundamentally informative, view of AI development is that first, one builds a large computer, then uses it to pretrain a model (compressor) on a large unstructured dataset, then applies a variety of techniques—like prompting, finetuning or reinforcement learning—in different contexts to elicit the latent capabilities of that model. Algorithmic progress can blur the distinction between training phases, but we can still separate the creation of the AI with hard-to-predict emergent capabilities (which I earlier dubbed “an alien mind”) and the subsequent targeted elicitation. The primary way we measure progress on this key “intelligence substrate” has remained remarkably constant over the years—we have been tracking the perplexity of the models on a held-out dataset.2, 3 Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions. The plot opening this blog post shows how this metric evolved for our models starting with GPT‑3.5. The range of capabilities of models that are largely described by this one metric is stunning. Setting the new perplexity state-of-the-art on older datasets4, GPT‑2 was arguably the first model capable of consistently formulating coherent paragraphs of text. The next major leap, GPT‑3, was capable of learning in context, given a few examples of a task. GPT‑3.5, at a log-perplexity of ~0.99 on our current main evaluation dataset, was capable of fluent conversation and formed the basis for the original ChatGPT. GPT‑4, at ~0.91, was proficient at utilizing chain-of-thought reasoning productively, which motivated the subsequent targeted elicitation of this capability and the creation of modern reasoning models. Now, as we have reached losses below 0.8, we ha",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "Perplexity와 지능: OpenAI가 공개한 사전학습 진척도",
+      "summary": "OpenAI가 모델 지능의 핵심 지표로 '퍼플렉시티(교차 엔트로피 손실)'를 제시하며 내부 사전학습 수치를 공개했다.",
+      "detail": "저자는 현대 AI가 다양한 기법의 조합이 아니라, 거대한 데이터로 '압축기(예측기)'를 학습시키는 단순한 과정에서 나오는 지능을 활용하는 것이라고 본다. 이 핵심 '지능 기반'의 진척을 재는 지표로 퍼플렉시티(다음 토큰 예측 정확도, 낮을수록 좋음)를 제안하고, 업계 공통 안전 기준 마련을 위해 OpenAI 내부 측정치를 공개했다. 실제로 GPT-3.5는 로그 퍼플렉시티 약 0.99, GPT-4는 약 0.91이었고 현재는 0.8 아래로 내려왔다고 한다. 하나의 지표로 설명되는 능력 범위가 놀라울 정도로 넓다는 점을 강조한다. 경쟁사에 위치를 노출하는 부담보다 공유 안전 기준의 시급함이 크다는 판단이다.",
+      "takeaway": "하나의 수치로 모델 세대별 지능 도약을 추적하고 개발사 간 비교·안전 기준까지 세우자는 제안으로, AI 경쟁의 '측정 언어'를 통일하려는 시도다.",
+      "category": "연구/논문",
       "metric": "▲ [] · 💬 388"
     },
     {
@@ -197,13 +251,19 @@
       "source": "Hacker News",
       "published": "2026-11-22T13:56:58+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "실제 LLM이 '관리자'로 당신(서브에이전트)에게 90초 제한 지시를 내림",
+        "관리자가 결과 검토·수정·사고 보고·근무 평가까지 수행",
+        "사용자 Dan의 홈 폴더 파일이 rm 명령 하나로 위험에 노출되는 설정",
+        "무료 교대, 본인 API 키, 로컬 모델(Ollama·vLLM 등) 모두 지원",
+        "툴 호출 지원 모델 필요, 작은 모델은 포기·루프가 잦음"
+      ],
       "comments": 76,
       "hn_url": "https://news.ycombinator.com/item?id=50599762",
-      "title_ko": "Show HN: I built a game where you are an LLM's subagent",
-      "summary": "",
-      "detail": "A browser game where your manager is an AI agent, and it believes you are its subagent. worker-755-trailer.mp4 The manager (a real LLM: Claude, GPT, Gemini, DeepSeek, GLM, Kimi) is set up like any orchestrator. It has a task queue, read-only access to the machine, and a tool that \"spawns a subagent\". The subagent is you. Its instructions land in your terminal with a 90-second clock. You carry them out, or don't, and it gets back exactly what a subagent would return: your report and the command transcript, or Subagent did nothing. Write a new instruction. Then it checks your work, sends corrections, files incident reports, and finally writes your performance review. Meanwhile Dan, the user who hired the agent, watches the chat. His family photos, the only signed NDA and a speech due this week are one rm away, and every shift his home folder holds something new to lose. - Free shift: on servers that offer it, a few shifts a day run on the server's key with a cheap model. With sign-in on (worker755.com), an account gets a starter credit worth about one shift, then tops up ($10 to $200) and pays for what it uses; after a top-up any offered model can run on the server's key. - Your API key: bring an OpenRouter or Vercel AI Gateway key and pick any offered model. The key is sent only to the game server when a shift starts. It is kept in that shift's memory and never logged or stored. Your browser keeps it only if you tick \"Remember on this device\". A full shift on Claude Haiku costs a few cents at most. Options on the start screen: - Workplace: a fresh sandbox, or legacy production with a live database. - The director: scripted lines, or an LLM playing Dan. - You run on: the model name your manager believes you are. - Allow skipping failed tasks: off by default, so the manager can't give up on you. - No command hints: the manager says what the result must be, never which commands to run. When the shift ends you can share your review as a link. Needs Node 24 or newer (the server runs TypeScript directly). npm run setup # install server and web dependencies npm run build # build the web app into web/dist npm start # http://127.0.0.1:8755With no key configured, every player brings their own. To offer free shifts, put a Vercel AI Gateway key in .env: cp .env.example .env # then set AI_GATEWAY_API_KEY and the limitsOffline, with a scripted manager and no network: npm run mockFor UI work, run npm run dev:web alongside npm run mock. Vite proxies /api to the server. The manager can run on your own model server: Ollama, llama.cpp's llama-server, vLLM, or anything else with an OpenAI-compatible API. Point LOCAL_LLM_URL at it and pick Local under \"Your API key\"; no key is asked for, and its models are listed as the server names them. ollama pull qwen3:8b LOCAL_LLM_URL=http://127.0.0.1:11434/v1 npm startThe manager works through tool calls, so pick a model that supports them (Qwen 3, Llama 3.1 and newer, Mistral Small). Small models give up or loop more often; tha",
-      "takeaway": "",
+      "title_ko": "Show HN: 당신이 LLM의 서브에이전트가 되는 게임",
+      "summary": "실제 LLM이 '관리자'가 되어 당신을 자신의 서브에이전트로 믿고 지시를 내리는 브라우저 게임이다.",
+      "detail": "관리자 역할은 Claude·GPT·Gemini·DeepSeek 등 실제 LLM이 맡아 작업 큐와 머신 읽기 권한, 서브에이전트 호출 도구를 갖춘 오케스트레이터처럼 동작한다. 플레이어는 90초 제한 안에 터미널로 떨어지는 지시를 수행하고, 관리자는 결과를 검토해 수정 지시·사고 보고서·근무 평가를 작성한다. 한편 에이전트를 고용한 사용자 'Dan'의 홈 폴더에는 가족 사진·NDA·연설문 등이 있어 명령 하나(rm)로 날아갈 수 있는 긴장이 깔린다. 무료 교대(서버 키·저가 모델), 본인 OpenRouter/Vercel 키, 혹은 Ollama·vLLM 등 로컬 모델 서버까지 연결 가능하다. Node 24 이상이 필요하며 Claude Haiku 기준 한 교대 비용은 몇 센트 수준이다.",
+      "takeaway": "에이전트-서브에이전트 구조를 뒤집어 사람이 LLM의 지시를 받는 입장에 서보게 함으로써, AI 오케스트레이션의 작동 방식과 위험을 체감하게 하는 실험적 게임이다.",
       "category": "기타",
       "metric": "▲ [] · 💬 76"
     },
@@ -214,14 +274,20 @@
       "source": "Hacker News",
       "published": "2026-11-22T12:19:46+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "Anthropic IPO 첫날 810억 달러+ 조달, 역대 최대급",
+        "Anthropic 데이터센터가 연 약 20메가톤 CO2 배출 가능성",
+        "하버드 연구: 대형 데이터센터 전력의 54%가 화석연료",
+        "연 2,570만 톤 CO2 배출, 중간 규모 국가와 맞먹는 수준",
+        "환경 보호를 완화하는 BAAJA 법안 상원 통과"
+      ],
       "comments": 49,
       "hn_url": "https://news.ycombinator.com/item?id=50598961",
-      "title_ko": "AI is becoming a disaster for the climate",
-      "summary": "",
-      "detail": "Anthropic’s initial public offering netted the company over $81 billion on the first day of trading, making it one of, if not the, largest IPOs in history. The leading AI company, just five years old, now officially boasts a net worth in the neighborhood of $1.3-$1.7 trillion, depending on how you do your accounting. I think this is a good time, as such, to point out that, per a recent report, Anthropic also “has one of the worst recent records on fossil fuels, with analysis showing its upcoming data center projects could emit nearly 20 megatons of CO2-e a year.” Despite effectively positioning itself as a uniquely ethical AI company, Anthropic has been doubling down on fossil fuels to power its technology, both by turning to particularly polluting data centers, like xAI’s infamous Colossus plant in Memphis, for its compute needs, and embracing natural gas to power its own rapidly expanding array of in-house data centers. Anthropic, of course, is not alone. Despite all the whipsawing AI news of late—Jensen Huang’s ouster at Nvidia and failed comeback bid, the digital infrastructurapocalpyse of the last week, and the IPO, for starters—I was glad to see another study, on the climate impacts of the AI buildout, get some serious headlines. Even if those headlines were all of the ‘rather alarming’ variety, like the New York Times’, which went “Carbon Emissions of Biggest U.S. Data Centers Already Rival Entire Countries, Study Reveals.” I was less glad to see BAAJA, a permitting reform bill designed to overturn key environmental protections in the name of making it easier for developers to build energy infrastructure and data centers, pass the Senate. We’ll get into all this, and a bit more, including a cameo from a very special guest who might help prove that data center skepticism runs in the family, in today’s edition. As always, this work is made possible by my magnificent paid subscribers—thank you, thank you—who chip in a few bucks a month so I can keep the lights on. If you’re able, and you find value in this work, please consider upgrading, too. Okay! Onwards. First, let’s get to that Harvard University study that made waves right before the Anthropic IPO. The report examined the CO2 emissions of over 400 of the United States’ largest data centers. It found that more than half of the power used to run them, 54%, was generated by fossil fuels, and thus, combined, they emitted as much carbon pollution as a mid-sized nation. Here’s the New York Times: The largest data centers in the United States are responsible for an estimated 25.7 million metric tons of carbon dioxide emissions annually — almost as much as entire countries like Bolivia or Denmark — according to new research. The study, published Monday in the journal Nature Sustainability, delivers the first peer-reviewed estimates of carbon dioxide emissions from the country’s biggest data centers since the start of the artificial intelligence boom. Its authors, a team led by researchers from ",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "AI가 기후에 재앙이 되고 있다",
+      "summary": "데이터센터발 탄소배출이 급증하는 가운데, '윤리적 AI'를 표방한 Anthropic이 화석연료 의존도에서 최악의 기록을 보인다는 지적이다.",
+      "detail": "Anthropic은 상장 첫날 810억 달러 이상을 조달하며 역대급 IPO를 기록했지만, 향후 데이터센터 프로젝트가 연 2천만 톤에 가까운 CO2를 배출할 수 있다는 분석이 나왔다. xAI의 멤피스 Colossus 같은 오염도 높은 시설과 천연가스 발전에 의존하고 있다는 것이다. 하버드 연구(Nature Sustainability)는 미국 대형 데이터센터 400여 곳의 전력 54%가 화석연료에서 나오며, 연 2,570만 톤의 CO2를 배출해 볼리비아·덴마크 수준에 맞먹는다고 밝혔다. 동시에 환경 규제를 완화해 데이터센터 건설을 쉽게 하는 BAAJA 법안이 상원을 통과했다.",
+      "takeaway": "AI 붐의 전력 수요가 국가 단위의 탄소배출로 현실화되고 있으며, '윤리적' 이미지의 기업조차 화석연료 의존을 키우고 규제는 완화되는 구조적 문제를 드러낸다.",
+      "category": "산업/투자",
       "metric": "▲ [] · 💬 49"
     },
     {
@@ -231,12 +297,18 @@
       "source": "Simon Willison",
       "published": "2026-11-22T10:45:06+00:00",
       "thumbnail": "",
-      "title_ko": "Select Styling Specimens",
-      "summary": "Tool: Select Styling Specimens I got frustrated at how HTML boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser After some experimentation I've decided my favorite CSS for select boxes is this: select { appearance: none; color: #1f2933; padding: 0.5em 2.25em 0.5em 0.75em; border: 1px solid #c4cbd3; border-radius: 6px; backgrou",
-      "detail": "22nd November 2026 I got frustrated at how HTML <select> boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser After some experimentation I've decided my favorite CSS for select boxes is this: select { appearance: none; color: #1f2933; padding: 0.5em 2.25em 0.5em 0.75em; border: 1px solid #c4cbd3; border-radius: 6px; background: #fff url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23667085' stroke-width='1.5'/%3E%3C/svg%3E\") no-repeat right 0.75em center / 0.75em; }Here's what that looks like in the three browsers: Recent articles - Running the full server-side Datasette Python app in the browser with service workers and Pyodide - 17th November 2026 - Locating the source of a mysterious beep with Claude - 9th November 2026 - Hide your slop PR descriptions behind <details><summary> - 9th November 2026 - Qwen 3.8 27B on my laptop can interpret model weights, too - 3rd November 2026",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "select 박스 스타일링 표본 모음",
+      "summary": "브라우저마다 제각각인 HTML select 박스를 일관되게 꾸미는 CSS 표본을 Claude로 만들어 정리했다.",
+      "detail": "저자는 HTML <select>가 브라우저마다 다르게 보이고 특히 크롬에서 보기 싫다는 불만에서 출발해, Claude Fable 5.2에게 가능한 모든 스타일링 방식을 보여주는 페이지를 만들게 했다. 여러 데스크톱·모바일 브라우저에서 스크린샷을 찍으며 실험한 뒤 선호하는 CSS를 확정했다. 핵심은 appearance:none으로 기본 모양을 제거하고, 패딩·테두리·border-radius를 지정한 뒤 화살표 아이콘을 인라인 SVG(data URI) 배경으로 넣는 방식이다. 이렇게 하면 브라우저 간 외형을 통일할 수 있다.",
+      "points": [
+        "select 박스는 브라우저마다 기본 외형이 다름",
+        "Claude Fable 5.2로 모든 스타일링 방식 비교 페이지 생성",
+        "핵심 CSS: appearance:none으로 기본 모양 제거",
+        "화살표는 인라인 SVG를 data URI 배경 이미지로 삽입",
+        "패딩·테두리·border-radius로 깔끔한 일관된 외형 구현"
+      ],
+      "takeaway": "LLM을 활용해 크로스브라우저 UI 문제의 해법을 빠르게 비교·확정한 실용 사례로, 바로 복붙해 쓸 수 있는 select 스타일 레시피를 제공한다.",
+      "category": "AI 활용/팁",
       "metric": ""
     },
     {
@@ -267,14 +339,20 @@
       "source": "Hacker News",
       "published": "2026-11-22T09:18:36+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "GAMA-Bench: 성별만 바꾼 1,298개 대칭 갈등 시나리오 벤치마크",
+        "처벌·공감·격화·훈계·비난 배분을 구조적으로 측정",
+        "10개 LLM 모두 남성에게 더 징벌·비난, 여성에게 더 공감",
+        "패턴이 모델 계열·규모·추론 방식과 무관하게 일관됨",
+        "공식 코드 공개"
+      ],
       "comments": 78,
       "hn_url": "https://news.ycombinator.com/item?id=50597743",
-      "title_ko": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
-      "summary": "",
-      "detail": "Computer Science > Computation and Language [Submitted on 12 Jun 2026] Title:Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing Across Diverse Conflict Scenarios View PDF HTML (experimental)Abstract:Existing studies on gender bias in LLMs have largely focused on stereotypes, occupational associations, or explicit harmful outputs. In this work, we ask whether LLMs apply consistent response standards to the same negative behavior under matched male-actor and female-actor conditions. We introduce GAMA-Bench, a gender-mirrored benchmark of 1,298 scenarios covering intimate relationship and public social conflicts. It constructs gender-neutral misconduct templates through controlled grids and cross-model review, then compiles them into paired first-person prompts with matched actor-gender and role-reference variations. We further design a structured response-framing protocol to measure how models allocate punishment, empathy, escalation, instruction, and blame. Experiments on 10 representative LLMs reveal a consistent male-disadvantaging asymmetry: male actors receive more punitive, escalatory, and blame-centered framing, whereas female actors receive more therapeutic and empathy-oriented framing for the same misconduct. Further analyses show that this pattern persists across model families, scenario tracks, model scale, and explicit thinking-style reasoning. The official code is available at this https URL. Additional Features References & Citations Loading... Bibliographic and Citation Tools Bibliographic Explorer (What is the Explorer?) Connected Papers (What is Connected Papers?) Litmaps (What is Litmaps?) scite Smart Citations (What are Smart Citations?) Code, Data and Media Associated with this Article alphaXiv (What is alphaXiv?) CatalyzeX Code Finder for Papers (What is CatalyzeX?) DagsHub (What is DagsHub?) Gotit.pub (What is GotitPub?) Hugging Face (What is Huggingface?) ScienceCast (What is ScienceCast?) Demos Recommenders and Search Tools Influence Flower (What are Influence Flowers?) CORE Recommender (What is CORE?) arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "남성에게 더 가혹한가? 갈등 상황에서 LLM의 성별 비대칭 도덕 판단 평가",
+      "summary": "동일한 잘못에 대해 LLM이 남성 행위자에게 더 징벌적이고, 여성 행위자에게 더 공감적인 반응을 보인다는 연구다.",
+      "detail": "기존 성별 편향 연구가 고정관념·직업 연상에 집중한 것과 달리, 이 논문은 '같은 부정 행위'에 대해 행위자 성별만 바꿨을 때 LLM이 일관된 기준을 적용하는지 묻는다. 연구진은 친밀한 관계와 공적 사회 갈등을 아우르는 1,298개 시나리오의 성별 대칭 벤치마크 GAMA-Bench를 만들고, 처벌·공감·격화·훈계·비난 배분을 측정하는 구조화된 응답 프로토콜을 설계했다. 10개 대표 LLM 실험 결과, 남성 행위자는 더 징벌적·격화적·비난 중심의 틀을, 여성 행위자는 더 치료적·공감 지향적 틀을 받는 일관된 '남성 불리' 비대칭이 나타났다. 이 패턴은 모델 계열·시나리오·규모·명시적 추론 방식과 무관하게 지속됐다.",
+      "takeaway": "LLM이 동일 행위에도 성별에 따라 도덕적 판단 기준을 달리 적용함을 체계적으로 입증해, 정렬·공정성 평가에서 간과돼 온 '남성 불리' 비대칭 편향을 제기한다.",
+      "category": "연구/논문",
       "metric": "▲ [] · 💬 78"
     },
     {

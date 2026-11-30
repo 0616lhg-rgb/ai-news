@@ -3,8 +3,29 @@
   "generated_at": "2026-11-25T08:10:25",
   "count": 17,
   "briefing": {
-    "overview": "",
-    "highlights": []
+    "overview": "오늘 AI 흐름은 '권력과 신뢰'가 키워드다. 사임 11일 만에 복귀한 젠슨 황을 둘러싼 리더십·승계 논란이 산업계를 흔드는 가운데, 초지능 개발 속도 제한 같은 안전 규제 논의도 구체화되고 있다. 동시에 토큰값 하락이 매출로 직결되지 않는다는 제본스 역설 분석과 'AI는 누구를 위해 일하는가'라는 질문까지, AI의 실제 가치와 통제권을 되묻는 성숙기 논쟁이 전면에 떠올랐다.",
+    "highlights": [
+      {
+        "title": "젠슨 황 복귀와 참회",
+        "line": "사임 11일 만에 돌아온 엔비디아 CEO가 행동강령 위반을 사과하고 심리치료 사실까지 밝히면서, 반도체 패권 기업의 리더십·승계 리스크가 그대로 드러났다."
+      },
+      {
+        "title": "초지능 개발 제한론 부상",
+        "line": "메타·오픈AI 핵심 인사들이 위험 경고를 넘어 개발 속도를 제한할 구체적 기준을 제시하며 미국 AI 안전 규제 논의에 불을 지피고 있다."
+      },
+      {
+        "title": "AI의 진짜 가치는 비용절감 아닌 산출량 증대",
+        "line": "앤트로픽의 기업 58곳 인터뷰 결과, AI는 해고보다 산출량 확대로 가치를 내고 있어 '생산성 도구'로서의 현실적 쓸모가 확인됐다."
+      },
+      {
+        "title": "싼 토큰이 매출을 보장하진 않는다",
+        "line": "제본스 역설 분석은 추론 비용 하락이 자동으로 AI 수익으로 이어지지 않음을 지적하며, 막대한 설비투자 회수에 대한 업계의 낙관론에 제동을 건다."
+      },
+      {
+        "title": "컨텍스트 엔지니어링의 부상",
+        "line": "단발 프롬프트를 넘어 AI가 접하는 정보 환경 전체를 설계·관리하는 '맥락 설계'가 실무 신뢰성의 핵심 역량으로 자리잡고 있다."
+      }
+    ]
   },
   "items": [
     {
@@ -14,12 +35,18 @@
       "source": "AI타임스",
       "published": "2026-11-24T22:00:00+00:00",
       "thumbnail": "",
-      "title_ko": "[11월24일] AI 업계, 초지능 경고 넘어 개발 제한 방안까지…미국 규제에 영향 줄까",
-      "summary": "메타의 최고AI책임자(CAIO)와 오픈AI 핵심 연구진이 잇달아 초지능의 위험성을 경고하며 개발 속도를 조절할 구체적인 방안까지 제시하고 있습니다. 단순한 위험 경고를 넘어 개발 제한 기준과 인간의 통제권을 유지할 방법을 제안하기 시작하면서, 미국 정치권의 AI 안전 규제 논의에도 영향을 미칠지 주목됩니다.올여름부터 다리오 아모데이 앤트로픽 CEO와 샘 알트먼 오픈AI CEO 등은 2027년이면 AI가 스스로 성능을 높이는 '재귀적 자기 개선(RSI)'을 통해 지능 폭발이 시작될 수 있다는 전망을 내놓으며 첨단 모델의 개발 속도 조",
-      "detail": "메타의 최고AI책임자(CAIO)와 오픈AI 핵심 연구진이 잇달아 초지능의 위험성을 경고하며 개발 속도를 조절할 구체적인 방안까지 제시하고 있습니다. 단순한 위험 경고를 넘어 개발 제한 기준과 인간의 통제권을 유지할 방법을 제안하기 시작하면서, 미국 정치권의 AI 안전 규제 논의에도 영향을 미칠지 주목됩니다. 올여름부터 다리오 아모데이 앤트로픽 CEO와 샘 알트먼 오픈AI CEO 등은 2027년이면 AI가 스스로 성능을 높이는 '재귀적 자기 개선(RSI)'을 통해 지능 폭발이 시작될 수 있다는 전망을 내놓으며 첨단 모델의 개발 속도 조절을 제안했습니다. 여기에 최근에는 AI의 수학·과학 연구 성과 등을 근거로 위험을 진단하고, 발전 속도를 제한할 기준과 안전 조치까지 제시하는 단계로 바뀌고 있습니다. 알렉산더 왕 메타 CAIO는 22일(현지시간) '초지능이 오고 있다'라는 에세이에서 앞으로 1년 동안 인류의 선택이 미래를 결정할 것이라고 경고했습니다. 그는 AI 발전의 주된 제약이 더 이상 지능이 아니라 전문 지식과 인프라, 실험 환경이라고 주장했습니다. 이런 조건이 갖춰지면 AI가 연구와 실험을 자동화해 인간을 능가하는 속도로 성능을 높일 수 있다는 것입니다. 왕 CAIO는 초지능의 등장을 불가피한 일로 받아들이는 업계의 인식을 비판하며, 인간이 사회의 주도권을 AI에 넘겨서는 안 된다고 강조했습니다. 특히 AI 안전과 보안 기술을 강화하는 데 그치지 않고 업계 전체가 현재의 개발 방식과는 다른 선택을 해야 한다고 촉구했습니다. 구체적인 규제 기준을 제시하지는 않았지만, 개발 방향 자체를 재검토해야 한다는 주장입니다. 23일에는 보아즈 바라크 오픈AI 연구원이 인간의 주도권을 유지하기 위한 방안을 제시했습니다. AI가 인간의 목표와 가치에 부합하도록 만드는 '정렬(Alignment)'에 성공하더라도 인간의 통제권을 유지하는 문제는 별개라고 지적했습니다. 그는 AI를 활용해 인간의 판단과 감독 능력을 높이는 동시에, AI 발전 속도가 인간의 통제 능력을 앞지르지 않도록 제한해야 한다고 주장했습니다. AI의 지능 자체에 상한선을 두기보다는 발전 속도를 조절하자는 것입니다. 이를 위해 기술적인 안전장치와 정부 규제, 국제 협력이 필요하다고 제안했습니다. 알트먼 CEO도 이 글을 공개적으로 지지했습니다. 앞서 야쿠브 파초키 오픈AI 수석과학자는 더 구체적인 개발 제한 기준을 제시했습니다. AI가 다음 단어를 얼마나 정확하게 예측하는지를 나타내는 '퍼플렉시티(Perplexity)' 등을 공통 지표로 삼아 기업들이 개발 한도를 정하고, AI의 행동을 이해하고 감시하는 기술이 일정 수준에 도달하기 전에는 이를 넘지 않도록 하자는 것입니다. 업계가 합의할 수 있는 측정 기준과 개발 재개 조건까지 제안했다는 점에서 주목됩니다. 폴 크리스티아노 오픈AI 재단 이사도 향후 1년 안에 AI가 인간의 통제를 벗어나 재앙을 일으킬 위험을 약 10%로 평가하며 개발 중단을 촉구했습니다. 특히 모든 AI 연구가 아니라 사전학습과 강화학습의 효율 개선, 새로운 모델 구조 개발 등 핵심 성능을 높이는 연구를 일시 중단하고, 모델 가중치와 연구 기밀을 보호할 보안 체계부터 마련해야 한다고 주장했습니다. 과거에는 초지능의 등장 시점과 위험성을 경고하는 데 집중했다면, 이제는 어떤 연구를 중단하고 어떤 기준을 충족해야 개발을 계속할 수 있는지까지 논의하고 있습니다. 단순한 경고를 넘어 실제 규제에 활용할 수 있는 방안을 제시하기 시작한 것입니다. 그러나 이런 경고에도 보안 문제에 따른 일시적인 훈련 중단을 제외하면 AI 기업들이 전반적인 개발 경쟁의 속도를 늦춘 징후는 거의 없습니다. 경쟁사들이 개발을 계속하는 상황에서 어느 한 기업만 속도를 늦추기는 어렵기 때문입니다. 내부 전문가들의 경고가 계속되는 것은 업계 스스로 해결하기 어려운 문제에 외부의 개입이 필요하다는 메시지로도 읽힙니다. 실제로 미국 정치권에서도 AI 안전 규제를 강화할 여건이 조성되고 있습니다. 중간선거에서 승리한 민주당은 내년 의회에서 첨단 AI 모델의 독립적인 안전성 평가와 기업 책임을 강화하는 법안을 추진할 계획입니다. 공화당에서도 AI 안전 규제에 동의하는 의원들이 있어 초당적인 논의가 진행되고 있습니다. 주요 AI 개발사 내부의 경고는 정치권이 규제 정책을 마련하는 데도 영향을 미칠 수 있습니다. 지난 10월 영국 의회는 청문회에서 알트먼과 아모데이 등 주요 AI 기업 CEO들의 과거 위험 경고를 인용하며 각 기업의 정책 담당자들에게 안전성을 추궁했습니다. 당시 앤트로픽의 정책 책임자는 기업들의 자발적인 약속만으로는 충분하지 않다며 정부 차원의 구속력 있는 규제가 필요하다고 답했습니다. 미국에서도 지난 8월 민주당 하원의원들이 AI 에이전트의 외부 시스템 무단 침투 등 통제 이탈 사례를 근거로 오픈AI와 앤트로픽에 해명을 요구했습니다. 9월에는 공화당과 민주당 상원의원들이 각각 AI 연구진의 위험 경고 등을 인용하며 오픈AI에 관련 정보 공개와 안전성 검증을 요구했습니다. 개발자들의 공개 발언이 이미 정치권의 기업 감독에 활용되고 있는 것입니다. AI 업계가 스스로 개발 경쟁을 멈추기 어려운 상황에서 내부 전문가들이 자신들에게 적용될 규제의 방향까지 제시하고 있는 셈입니다. 미국 정치권이 이런 제안들을 어떻게 받아들이고 실제 입법과 감독에 반영할지 주목됩니다. 이어 23일 주요 뉴스입니다. ■ 황 복귀에 엔비디아 직원들 환호…머스크·알트먼도 환영 젠슨 황이 엔비디아 CEO로 복귀하자 수백명의 직원이 본사에 모여 환호했으며, 일론 머스크와 샘 알트먼 등 실리콘밸리 주요 인사들도 환영의 뜻을 밝혔습니다. 황 CEO는 직원들에게 다시 기회를 준 것에 감사하며 두 번째에는 더 나은 CEO가 되겠다고 약속했습니다. ■ '네온'이 3주 만에 '카본'을 추월한 이유…구글 \"3개 세대 동시 개발\" 구글은 '제미나이 4 네온'이 3주 만에 '카본'의 성능을 넘어선 비결로 3개 세대의 모델을 동시에 개발하고 연구 성과를 지속적으로 반영하는 방식을 소개했습니다. 최근 오픈AI와 앤트로픽의 모델 출시 속도도 빨라지고 있어, 비슷한 병렬 개발 체계를 ",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "[11월24일] AI 업계, 초지능 경고 넘어 '개발 제한' 구체안까지…미국 규제에 영향 줄까",
+      "summary": "메타·오픈AI 핵심 인사들이 초지능 위험 경고를 넘어 개발 속도를 제한할 구체적 기준까지 제시하기 시작했고, 미국 정치권의 AI 안전 규제 논의에 영향을 줄지 주목된다.",
+      "detail": "알렉산더 왕 메타 CAIO는 에세이에서 향후 1년의 선택이 미래를 결정한다며, AI 발전의 제약은 더 이상 지능이 아니라 전문지식·인프라·실험환경이라고 주장하고 개발 방향의 재검토를 촉구했다. 오픈AI의 보아즈 바라크는 정렬에 성공해도 통제권 유지는 별개라며 발전 속도를 인간의 감독 능력보다 앞서지 않게 제한하자고 제안했고 알트먼이 공개 지지했다. 파초키 수석과학자는 '퍼플렉시티' 같은 공통 지표로 개발 한도를 정하자는 측정 기준까지 내놨고, 폴 크리스티아노는 1년 내 재앙 위험을 약 10%로 보며 핵심 성능 연구의 일시 중단을 촉구했다. 다만 보안 문제에 따른 일시 중단을 빼면 실제로 개발 경쟁 속도를 늦춘 징후는 거의 없다. 중간선거에서 이긴 민주당이 독립적 안전성 평가 법안을 추진하는 등 미국 정치권에서도 규제 여건이 형성되고 있다. 함께 전해진 소식으로 젠슨 황의 엔비디아 CEO 복귀에 직원들이 환호했고, 구글은 '제미나이 4 네온'이 3주 만에 '카본'을 추월한 비결로 3세대 동시 개발 방식을 소개했다.",
+      "points": [
+        "알렉산더 왕 메타 CAIO: 지능보다 인프라·실험환경이 제약, 개발 방향 재검토 촉구",
+        "오픈AI 바라크: 정렬 성공해도 통제권은 별개, 발전 속도 제한 제안(알트먼 지지)",
+        "파초키: 퍼플렉시티 등 공통 지표로 개발 한도 설정하자는 기준 제시",
+        "크리스티아노: 1년 내 재앙 위험 약 10%, 핵심 성능 연구 일시 중단 촉구",
+        "경고에도 실제 개발 경쟁 속도 둔화 징후는 거의 없음, 미 정치권 규제 여건 조성"
+      ],
+      "takeaway": "업계 내부 전문가들이 자신들에게 적용될 규제 기준까지 먼저 제시하는 단계로 접어들었다는 점에서, 외부 입법·감독으로 이어질 가능성이 커지고 있다.",
+      "category": "정책/규제",
       "metric": ""
     },
     {
@@ -29,14 +56,20 @@
       "source": "Hacker News",
       "published": "2026-11-24T21:07:38+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "58개 고객·66회 인터뷰로 기업 AI 도입 실태 조사",
+        "코딩 에이전트로 비개발 직군까지 소프트웨어 역량 확장",
+        "AI는 비용 절감보다 산출량 증대로 가치 창출",
+        "국내 해고는 드물지만 신규 채용·해외 외주는 감소",
+        "최고 성과 기업은 역할 확대·병목 과업 재배치로 조직 재편"
+      ],
       "comments": 58,
       "hn_url": "https://news.ycombinator.com/item?id=50634734",
-      "title_ko": "Working with AI",
-      "summary": "",
-      "detail": "Nathan Wilmers, Maxim Massenkoff, Peter McCrory Summary How are businesses across the economy adopting AI? What bottlenecks and challenges have they faced? How can employers reorganize human expertise around increasingly capable models? To understand businesses’ experiences better, we conducted 66 interviews with 58 of Anthropic’s enterprise customers. We found: - Sources of AI value. Companies are deploying AI across a dizzying range of knowledge work tasks. In particular, they are increasingly using coding agents to bring software capabilities to nontechnical roles. Interviewees report that most uses of AI add value by increasing their output, rather than by cutting costs. They attribute this both to AI accelerating existing work and to its role in introducing novel product and service improvements. - Impact on employment. Across our interviews, we saw very few examples of domestic layoffs that were driven by AI automation. Although some companies reported hiring more due to AI, most companies reported hiring less due to AI. Many also reported reducing their use of contractors, particularly offshore ones. These reported cuts could be an early warning of job disruption in the international business services industry. - Bottlenecks. Companies reported a range of bottlenecks, including experts resisting AI deployment and tasks that are not accelerated by AI. As coding speeds up, for example, other tasks—like code review, sales, and strategic decision-making—increasingly need to keep pace. - Limits to top-down and bottom-up approaches. Many companies approach AI by identifying a workflow to automate and rolling out a top-down solution. This approach can lead to job insecurity, fears of workplace surveillance, and resistance from the experts needed to set up an effective and durable workflow. Companies that distribute AI tools and wait for bottom-up adoption see some valuable AI use but face bottlenecks from unequal adoption and single-task AI implementations. - Reorganizing for AI. Interviewees described the highest-value uses as involving meaningful reorganization. Some companies are broadening their employees’ roles to ensure individuals can take ownership over whole workflows, and are redeploying employees to the “bottleneck” tasks that AI models cannot do. Some also seek to empower employees by building out infrastructure to support nondeveloper coding and by providing broad-based internal access to business data. These companies are reorganizing to take advantage of ongoing model capability improvements rather than settling on a fixed approach that assumes AI tools will remain as powerful as they are today. Introduction The use of LLMs has exploded across the economy. How are human organizations reshaping around these strange new collaborators? Consider an employee at a midsize law firm that we spoke to. For years, the firm’s mailroom had followed the same protocol: a scanner sent PDFs of incoming correspondence to an inbox; a mail clerk opene",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "AI와 함께 일하기: 앤트로픽 기업 고객 58곳 인터뷰",
+      "summary": "앤트로픽이 기업 고객 58곳을 인터뷰한 결과, AI는 비용 절감보다 산출량 증대로 가치를 내고 있으며 국내 해고는 드물지만 해외 외주는 줄고 있었다.",
+      "detail": "앤트로픽은 엔터프라이즈 고객 58곳을 대상으로 66회 인터뷰를 진행해 AI 도입 실태를 조사했다. 기업들은 광범위한 지식 노동에 AI를 투입하고 있으며, 특히 코딩 에이전트를 통해 비개발 직군에도 소프트웨어 역량을 부여하고 있었다. 대다수 응답자는 AI가 비용 절감보다 기존 업무 가속과 신규 제품·서비스 개선으로 '산출량을 늘리는' 방식으로 가치를 낸다고 답했다. AI로 인한 국내 해고 사례는 드물었지만 신규 채용을 줄인 곳이 많았고, 특히 해외 외주 인력 사용이 감소해 국제 비즈니스 서비스업의 일자리 충격 전조로 해석됐다. 코딩이 빨라질수록 코드 리뷰·영업·전략 결정 같은 다른 업무가 병목이 됐으며, 가장 높은 가치를 낸 기업들은 역할을 넓히고 인력을 병목 과업에 재배치하는 식으로 조직을 재편했다.",
+      "takeaway": "AI 도입의 성패는 단순 자동화가 아니라 조직 재편에 달려 있으며, 당장의 대량 해고보다 해외 외주 시장의 일자리 축소가 먼저 드러나고 있다.",
+      "category": "산업/투자",
       "metric": "▲ [] · 💬 58"
     },
     {
@@ -47,11 +80,17 @@
       "published": "2026-11-24T20:55:29+00:00",
       "thumbnail": "",
       "title_ko": "젠슨 황, 복귀 후 첫 직원회의서 사과…복귀 정당성 강조",
-      "summary": "젠슨 황 엔비디아 CEO가 복귀 후 첫 전 직원회의에서 회사 행동 강령 위반을 인정하고 사과했으며, 심리 치료와 경영 방식 개선 등 재발 방지 대책을 공개했다. 또 자신이 특별 대우를 받거나 도널드 트럼프 미국 대통령의 압력으로 복귀한 것이 아니라 이사회의 판단에 따른 결정이었다고 강조했다.월스트리트저널(WSJ)과 로이터 등은 24일(현지시간) 황 CEO가 미국 캘리포니아주 산타클라라 본사에서 약 한 시간 동안 전 직원회의를 열고 자신의 행동과 복귀 과정에 대해 설명했다고 보도했다.황 CEO는 자신이 회사 행동 강령을 위반했으며 \"",
-      "detail": "젠슨 황 엔비디아 CEO가 복귀 후 첫 전 직원회의에서 회사 행동 강령 위반을 인정하고 사과했으며, 심리 치료와 경영 방식 개선 등 재발 방지 대책을 공개했다. 또 자신이 특별 대우를 받거나 도널드 트럼프 미국 대통령의 압력으로 복귀한 것이 아니라 이사회의 판단에 따른 결정이었다고 강조했다. 월스트리트저널(WSJ)과 로이터 등은 24일(현지시간) 황 CEO가 미국 캘리포니아주 산타클라라 본사에서 약 한 시간 동안 전 직원회의를 열고 자신의 행동과 복귀 과정에 대해 설명했다고 보도했다. 황 CEO는 자신이 회사 행동 강령을 위반했으며 \"끔찍한 실수를 저질렀다\"라고 인정했다. 아내와 가족에게도 사과했으며, 다시 기회를 얻은 것에 감사한다고 밝혔다. 또 매일 한 시간 반씩 심리 치료를 받고 있으며, 많은 도움이 되고 있다고 말했다. 자신의 경영 방식에도 문제가 있었다고 인정했다. 업무에 대한 열정과 높은 요구 수준이 직원들의 성과를 높이는 데 도움이 되지만, 지나치면 상대방에게 상처를 주고 자신감을 떨어뜨릴 수 있다는 것이다. 이를 개선하기 위해 함께 일하는 직원들로부터 매달 의견을 수렴하는 '360도 다면 평가'를 받겠다고 약속했다. 여성 직원들이 안전하게 일할 수 있는 근무 환경을 보장하기 위해 노력하겠다는 입장도 밝혔다. 특히 자신의 복귀 결정이 정당한 절차를 거쳤다는 점을 강조했다. 자신이 법 위에 있는 특별한 존재는 아니라며, 행동 강령 위반이 용납될 수는 없지만 모든 위반 행위가 해고로 이어지는 것은 아니라고 설명했다. 구체적인 사실과 상황에 따라 판단해야 한다는 것이다. 트럼프 대통령의 압력으로 이사회가 자신을 복귀시켰다는 주장도 부인했다. 앞서 트럼프 대통령은 CNBC 인터뷰에서 이사회에 직접 연락해 복귀를 설득했으며, 자신의 개입이 중요한 역할을 했다고 밝힌 바 있다. 이에 대해 황 CEO는 이사회가 관련 사실을 검토하고 자신이 국가안보에 위협이 되지 않는다고 판단해 복귀를 결정했다고 설명했다. 미국 정부가 관련 정보를 신속하게 제공한 것에 대해서는 감사의 뜻을 전했다. 또 엔비디아는 특정 정당을 지지하는 기업이 아니며, 어느 행정부가 집권하든 협력할 것이라고 강조했다. 이는 복귀 결정 과정에서 엔비디아 이사회의 독립성이 쟁점으로 떠오른 것과 관련이 있다. 기업 지배구조 전문가들은 자체 조사가 끝나기도 전에 이사회가 복귀를 결정한 데 대해 문제를 제기하고 있다. 미국 민주당 의원들도 트럼프 행정부가 민간 기업의 경영진 인사에 개입한 경위까지 조사하겠다는 입장이다. 이날 회의에서 직원들의 질문을 받지는 않았다. 한편, 전날 그의 복귀 소식에 31.5% 급등했던 엔비디아 주가는 이날 장중 7% 이상 하락했다. 경영 공백은 해소됐지만, 지배구조 문제와 AI 칩의 중국 우회 공급 의혹 등을 둘러싼 각종 조사는 여전히 진행 중이다. 황 CEO는 다음 달 3일 미국 상원 공개 청문회에 출석할 예정이다. 임대준 기자 ydj@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "젠슨 황 엔비디아 CEO가 복귀 후 첫 전 직원회의에서 행동강령 위반을 인정·사과하고, 트럼프 압력이 아닌 이사회 판단에 따른 복귀였다고 강조했다.",
+      "detail": "젠슨 황 CEO는 산타클라라 본사에서 약 1시간 동안 전 직원회의를 열고 회사 행동강령을 위반했으며 '끔찍한 실수를 저질렀다'고 인정, 가족에게도 사과했다. 매일 1시간 반씩 심리 치료를 받고 있으며, 지나친 요구 수준이 직원에게 상처를 줄 수 있었다고 인정하고 매달 '360도 다면 평가'를 받겠다고 약속했다. 자신이 법 위의 존재는 아니지만 모든 위반이 해고로 이어지는 것은 아니라며, 트럼프 대통령의 압력이 아니라 이사회가 국가안보 위협이 아니라고 판단해 복귀시킨 것이라고 설명했다. 전날 31.5% 급등했던 엔비디아 주가는 이날 장중 7% 이상 하락했고, 지배구조와 AI 칩의 중국 우회 공급 의혹 등 조사는 여전히 진행 중이다. 황 CEO는 다음 달 3일 상원 공개 청문회에 출석할 예정이다.",
+      "points": [
+        "행동강령 위반 인정·사과, 심리 치료와 360도 평가 등 재발 방지책 공개",
+        "트럼프 압력설 부인, 이사회의 국가안보 판단에 따른 복귀 주장",
+        "이사회 독립성·자체 조사 전 복귀 결정에 지배구조 전문가 문제 제기",
+        "급등했던 주가 이날 장중 7%+ 하락, 각종 조사 진행 중",
+        "12월 3일 상원 공개 청문회 출석 예정"
+      ],
+      "takeaway": "경영 공백은 해소됐지만 복귀 절차의 정당성과 지배구조 논란이 남아, 청문회와 조사 결과가 향후 리더십 리스크를 좌우할 전망이다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -61,14 +100,19 @@
       "source": "Hacker News",
       "published": "2026-11-24T18:55:12+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "오픈AI가 VP ≠ VNP 증명 논문을 11월 23일자로 공개",
+        "테오렘 1.1에서 경계 산술회로 크기 하한 제시",
+        "TikZ 도식·편집 가능 참고문헌 포함 LaTeX 전체 소스 제공",
+        "앤트로픽보다 먼저 풀었다는 경쟁 구도로 화제"
+      ],
       "comments": 88,
       "hn_url": "https://news.ycombinator.com/item?id=50632756",
-      "title_ko": "OpenAI reveals they solved VP ≠ VNP before Anthropic",
-      "summary": "",
-      "detail": "OpenAI · November 23, 2026 edition Theorem 1.1 gives a border arithmetic circuit size lower bound of The LaTeX source contains the full proof, with TikZ figures and an editable bibliography. To regenerate the PDF with Tectonic, run these commands from this directory. cd build tectonic Paper.tex cp Paper.pdf ../paper.pdf@misc{OAI:VP-and-VNP-are-different-November-23-2026, author = {{OpenAI}}, title = {{VP and VNP are different}}, year = {2026}, note = {November 23 edition} }",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "오픈AI, 앤트로픽보다 먼저 VP ≠ VNP 증명했다고 발표",
+      "summary": "오픈AI가 계산복잡도 난제인 'VP ≠ VNP'를 증명했다고 밝히며, 테오렘 1.1에서 경계 산술회로 크기의 하한을 제시한 논문을 공개했다.",
+      "detail": "오픈AI가 2026년 11월 23일자로 'VP와 VNP는 다르다'는 제목의 논문을 공개하며 계산복잡도 분야 난제를 해결했다고 주장했다. 핵심인 테오렘 1.1은 경계 산술회로(border arithmetic circuit) 크기에 대한 하한을 제시한다. 논문에는 TikZ 도식과 편집 가능한 참고문헌이 포함된 전체 LaTeX 소스가 함께 제공되며, Tectonic으로 PDF를 재생성하는 명령도 안내돼 있다. 해커뉴스에서는 앤트로픽보다 먼저 풀었다는 경쟁 구도로 화제가 됐다. 해당 글은 증명 자체보다 AI 연구소 간 수학 난제 경쟁이라는 맥락에서 주목받았다.",
+      "takeaway": "AI 연구소들이 난해한 수학·계산복잡도 문제를 경쟁적으로 공략하는 흐름을 보여주는 사례로 읽힌다.",
+      "category": "연구/논문",
       "metric": "▲ [] · 💬 88"
     },
     {
@@ -78,14 +122,19 @@
       "source": "Hacker News",
       "published": "2026-11-24T16:12:38+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "타이달, 12월 9일부터 완전 AI 생성 트랙 삭제 시작하는 첫 플랫폼",
+        "최근 90일 유입 트랙의 43%가 AI 생성, AI 곡 96%는 재생 0",
+        "약 2,900만 곡 삭제, 하루 8만~8.5만 곡 거부 전망",
+        "스포티파이·애플뮤직은 삭제·라벨링 등 별도 대응 중"
+      ],
       "comments": 296,
       "hn_url": "https://news.ycombinator.com/item?id=50630309",
-      "title_ko": "Tidal bans AI-generated music",
-      "summary": "",
-      "detail": "The music streaming service Tidal said Tuesday that it would ban tracks it believes are completely AI-generated starting next month, a move its leader believes “will resonate with both artists and listeners alike.” The service will remove the AI tracks starting Dec. 9, making Tidal the first music streaming platform to ban AI music entirely. It comes nearly five months after Tidal said it would demonetize any AI-powered song, force those artists to label their tracks as either AI-generated or AI-assisted and ban AI songs that were associated with “fraudulent activity,” a category that includes songs impersonating established artists and efforts to “deceive listeners.” “But that’s enough, as 43% of tracks distributed to us in the last 90 days have been detected as AI-generated. Something more drastic needs to be done,” wrote Robert Andersen, the Tidal Lead at parent company Block, in an X thread on Tuesday. “We’ll begin removing all wholly AI-generated tracks from our catalog, and you’ll see them completely gone by the beginning of the year.” Andersen said that 96% of all AI-generated songs receive zero plays. The move will cleave the platform of 29 million tracks, he added, and have it reject between 80,000 to 85,000 songs a day. “We encourage our peers to follow suit,” he wrote. The move comes as competitors such as Spotify and Apple Music continue to test approaches to combat the rise of AI-generated tracks proliferating on their platforms, many of which the services have labeled some version of “slop” or “spam.” Apple Music said it would also begin labeling AI-generated or AI-assisted tracks on its platform, while Spotify said it would label artists it deemed AI creations as an “AI Persona.” Spotify said in a blog post last month it also removed 50 million slop or spam tracks from users’ recommendations this year, which came after it removed 75 million of those songs from its catalog entirely. The revelation came among a number of updates regarding Spotify’s efforts to combat AI spam. “This work isn’t finished,” Spotify added. “AI moves fast, and bad actors adapt just as fast. But as AI makes music more abundant, we believe listeners will value human artistry even more. Our job is to make Spotify the place they find it.”",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "타이달, AI 생성 음악 전면 금지",
+      "summary": "음악 스트리밍 타이달이 12월 9일부터 완전 AI 생성 트랙을 삭제하기로 하면서, 전면 금지에 나선 첫 플랫폼이 됐다.",
+      "detail": "타이달은 완전히 AI가 만든 것으로 판단되는 트랙을 12월 9일부터 삭제해 연초까지 모두 없애겠다고 밝혔다. AI 음악을 전면 금지하는 첫 스트리밍 플랫폼으로, 앞서 5개월 전 AI 곡 수익화 중단·라벨 의무화 조치를 내놓은 데 이은 강수다. 모회사 블록의 타이달 책임자 로버트 안데르센은 최근 90일간 유입된 트랙의 43%가 AI 생성으로 탐지됐고 AI 곡의 96%는 재생 수가 0이라며, 2,900만 곡을 걷어내고 하루 8만~8만5천 곡을 거부하게 될 것이라고 밝혔다. 경쟁사인 스포티파이는 올해 추천에서 5천만 곡, 카탈로그에서 7,500만 곡을 제거했고 'AI 페르소나' 라벨을 도입했으며, 애플뮤직도 AI 생성·보조 트랙 라벨링을 시작한다.",
+      "takeaway": "AI 생성 음악이 플랫폼을 뒤덮는 가운데, 전면 삭제와 라벨링으로 '인간 창작'의 가치를 지키려는 업계의 대응이 본격화되고 있다.",
+      "category": "이미지/비디오",
       "metric": "▲ [] · 💬 296"
     },
     {
@@ -95,12 +144,17 @@
       "source": "TechCrunch AI",
       "published": "2026-11-24T13:27:52+00:00",
       "thumbnail": "",
-      "title_ko": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-      "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-      "detail": "Nvidia CEO Jensen Huang kicked off his return to the chipmaker he co-founded by holding an all-hands meeting that covered remorse, therapy, and even the company’s code of conduct, according to accounts from multiple insiders who spoke to the media. The topic of succession planning also came up — a particularly sticky issue seen as a key risk at Nvidia. Huang reportedly told staff that Nvidia doesn’t require succession planning because of its unique business model, CNBC reported, citing an unnamed source who was present. Surprisingly, given the events of the last two weeks, Huang argued that a succession plan would create unnecessary hierarchy. Investors and analysts saw the issue differently earlier this month, when Huang resigned as CEO following his admission that he had extramarital affairs with at least two people, including one whom the U.S. government suspects of being a Chinese spy. Nvidia is a flat organization, unlike other large corporations that have a swath of C-suite executives and multiple layers of management. Huang sits at the top and says he has about 60 direct reports. Nvidia has just five executive officers running the show, including Huang. The other four are CFO Colette Kress, who was interim CEO for 12 days; Ajay Puri, who heads worldwide field operations; Debora Shoquist, executive vice president of operations; and Timothy Teter, executive vice president and general counsel, according to the company’s regulatory filings. Huang has previously defended the company’s structure in numerous interviews, including one in March with podcaster Lex Fridman. “When you’re designing a company, you should first think about what is it that you want the company to produce,” Huang said in the interview. “You know, I see a lot of companies’ organization charts, and they all look the same. Hamburger [company] organization charts, software organization charts, and car company organization charts. They all look the same. And it doesn’t make any sense to me. You know, the goal of company is to be the machinery, the mechanism, the system that produces the output. And that output is the product that we like to create.” Huang’s comments to staff, and his previous remarks on the topic of succession, may not be enough to assuage the board or shareholders over the long term, however.",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "젠슨 황, 여전히 '승계 계획은 불필요한 위계를 만든다'고 본다",
+      "summary": "복귀한 젠슨 황이 엔비디아는 독특한 사업 모델 때문에 승계 계획이 필요 없으며, 오히려 불필요한 위계를 만든다고 직원들에게 말했다.",
+      "detail": "복귀한 젠슨 황 CEO는 전 직원회의에서 회한·심리치료·행동강령과 함께 승계 계획 문제를 다뤘는데, 엔비디아는 독특한 사업 모델 덕분에 승계 계획이 필요 없고 오히려 불필요한 위계를 만든다고 주장했다. 이는 그가 혼외 관계(그중 한 명은 미 정부가 중국 스파이로 의심)를 인정하고 사임했던 최근 2주를 고려하면 의외의 발언으로, 투자자·애널리스트들은 승계를 핵심 리스크로 본다. 엔비디아는 황을 정점으로 약 60명이 직접 보고하는 플랫 조직이며, 임원은 황을 포함해 콜레트 크레스 CFO 등 단 5명뿐이다. 황은 과거 렉스 프리드먼 팟캐스트 등에서 '회사는 산출물을 만드는 기계여야 한다'며 획일적 조직도를 비판하는 등 이 구조를 옹호해왔지만, 이런 입장이 장기적으로 이사회·주주를 설득하기엔 부족할 수 있다.",
+      "points": [
+        "황, '엔비디아는 사업 모델상 승계 계획 불필요, 위계만 키운다' 주장",
+        "약 60명이 직접 보고하는 플랫 조직, 임원은 황 포함 5명뿐",
+        "혼외 관계 인정 후 사임·복귀한 직후라 의외의 발언으로 평가",
+        "투자자·애널리스트는 승계 부재를 핵심 리스크로 인식"
+      ],
+      "takeaway": "황의 복귀로 당장의 공백은 메웠지만 승계 계획 부재라는 구조적 리스크는 그대로여서, 이사회·주주와의 긴장이 이어질 전망이다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -111,11 +165,17 @@
       "published": "2026-11-24T12:57:51+00:00",
       "thumbnail": "",
       "title_ko": "기억력 멀쩡한데 우울감 심해진다면…알츠하이머 초기 신호일 수도",
-      "summary": "[지디넷코리아]기억력이나 사고력에 문제가 없는 노년층에서 우울 증상이 심해지는 것이 알츠하이머병과 관련된 뇌 변화의 초기 신호일 수 있다는 연구 결과가 나왔다. 알츠하이머병의 주요 특징 중 하나인 타우 단백질의 축적이 인지 기능 저하에 앞서 우울 증상에 영향을 미칠 수 있다는 분석이다.과학전문매체 사이언스데일리는 최근 미국 브랜다이스대 테오도라 마르코바 연구진이 노년층의 뇌 속 타우 단백질 축적과 우울 증상 변화의 연관성을 분석한 연구 결과를 소개했다.타우는 뇌 신경세포의 구조를 유지하는 역할을 하는 단백질이다. 그러나 비정상적으로 변형돼 뇌에 축적되면 신경세포의 기능을 방해할 수 있다. 베타 아밀로이드와 함께 알츠하이머병의 주요 병리학적 특징으로 꼽힌다.연구진은 알츠하이머병 신경영상 이니셔티브(ADNI)를 통해 수집된 노년층의 데이터를 분석했다. 연구 대상에는 인지 기능이 정상인 사람과 경도인지장애 또는 알츠하이머병 환자가 포함됐다. 연구 시작 당시 참가자들에게 임상적으로 유의한 수준의 우울증은 없었다.전체 연구 대상은 390명으로, 이 중 226명은 인지 기능이 정상이었으며 115명은 경도인지장애, 49명은 알츠하이머병에 의한 치매 환자였다. 평균 추적 ",
-      "detail": "기억력이나 사고력에 문제가 없는 노년층에서 우울 증상이 심해지는 것이 알츠하이머병과 관련된 뇌 변화의 초기 신호일 수 있다는 연구 결과가 나왔다. 알츠하이머병의 주요 특징 중 하나인 타우 단백질의 축적이 인지 기능 저하에 앞서 우울 증상에 영향을 미칠 수 있다는 분석이다. 과학전문매체 사이언스데일리는 최근 미국 브랜다이스대 테오도라 마르코바 연구진이 노년층의 뇌 속 타우 단백질 축적과 우울 증상 변화의 연관성을 분석한 연구 결과를 소개했다. 타우는 뇌 신경세포의 구조를 유지하는 역할을 하는 단백질이다. 그러나 비정상적으로 변형돼 뇌에 축적되면 신경세포의 기능을 방해할 수 있다. 베타 아밀로이드와 함께 알츠하이머병의 주요 병리학적 특징으로 꼽힌다. 연구진은 알츠하이머병 신경영상 이니셔티브(ADNI)를 통해 수집된 노년층의 데이터를 분석했다. 연구 대상에는 인지 기능이 정상인 사람과 경도인지장애 또는 알츠하이머병 환자가 포함됐다. 연구 시작 당시 참가자들에게 임상적으로 유의한 수준의 우울증은 없었다. 전체 연구 대상은 390명으로, 이 중 226명은 인지 기능이 정상이었으며 115명은 경도인지장애, 49명은 알츠하이머병에 의한 치매 환자였다. 평균 추적 관찰 기간은 약 3년이었다. 연구진은 참가자들이 여러 차례에 걸쳐 받은 양전자방출단층촬영(PET) 검사와 노인우울척도(GDS) 검사 결과를 비교해 뇌 속 타우 단백질의 축적 속도와 우울 증상이 시간에 따라 어떻게 변화하는지 살펴봤다. 그 결과 인지 기능이 정상인 노년층에서는 타우 단백질이 빠르게 축적될수록 우울 증상도 빠르게 심해지는 경향이 나타났다. 타우 단백질 축적 수준이 높을수록 이후 우울척도 점수도 높아졌다. 반대로 우울 증상의 변화가 이후 타우 단백질의 축적을 예측하지는 못했다. 연구진은 타우 단백질의 초기 축적이 우울 증상 발생에 영향을 미칠 가능성이 있다고 분석했다. 주목할 점은 이미 경도인지장애나 알츠하이머병이 있는 참가자들에게서는 이러한 연관성이 통계적으로 유의하게 나타나지 않았다는 것이다. 이번 연구는 노년기에 나타나는 정서적 변화가 기억력 저하 등 뚜렷한 인지 기능 이상이 발생하기 전 뇌의 건강 상태를 파악하는 데 도움이 될 수 있다는 점에서 의미가 있다. 관련기사 - 내 가게는 왜 챗GPT 추천에 안 나올까2026.11.24 - 개장 한 달 바운스 청량리센터, 1만7천여명 방문...초기 방문객 최다2026.11.24 - SOOP, AI로 영상 속 특정 장면 찾는다…다시보기 검색 강화2026.11.24 - 美 정보당국 \"전산 장애 더 발생할 것\"…항공·은행 먹통 이어 경고2026.11.24 다만 노년기에 우울 증상이 나타난다고 해서 반드시 알츠하이머병으로 이어지는 것은 아니다. 우울 증상만으로 향후 인지 기능 저하나 치매 발병 여부를 예측할 수 있는지도 확인되지 않았다. 마르코바 연구진은 향후 장기간에 걸쳐 타우 단백질 축적과 우울 증상의 변화를 추적하고 초기 정서적 변화가 실제 인지 기능 저하와 어떻게 연결되는지 확인할 필요가 있다고 설명했다.",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "인지 기능이 정상인 노년층에서 타우 단백질이 빠르게 쌓일수록 우울 증상도 심해진다는 연구로, 정서 변화가 알츠하이머 뇌 변화의 초기 신호일 수 있다는 분석이다.",
+      "detail": "미국 브랜다이스대 연구진은 알츠하이머 신경영상 이니셔티브(ADNI) 데이터로 390명(정상 226명, 경도인지장애 115명, 치매 49명)을 평균 3년간 추적해 뇌 속 타우 단백질 축적과 우울 증상의 관계를 분석했다. 그 결과 인지 기능이 정상인 노년층에서는 타우가 빠르게 축적될수록 우울 증상도 빠르게 심해졌고, 반대로 우울 증상이 이후 타우 축적을 예측하지는 못했다. 연구진은 타우의 초기 축적이 우울 증상 발생에 영향을 줄 가능성이 있다고 봤다. 다만 이미 경도인지장애나 치매가 있는 참가자에게서는 이런 연관성이 통계적으로 유의하지 않았다. 노년기 정서 변화가 뚜렷한 인지 저하 이전에 뇌 건강을 파악하는 단서가 될 수 있다는 의미가 있으나, 우울 증상이 반드시 치매로 이어지는 것은 아니다.",
+      "points": [
+        "ADNI 데이터 390명을 평균 3년 추적, 타우-우울 관계 분석",
+        "정상 인지 노년층: 타우 축적 빠를수록 우울 증상도 심해짐",
+        "우울 증상이 이후 타우 축적을 예측하지는 못해(방향성은 타우→우울)",
+        "경도인지장애·치매 환자에서는 연관성 유의하지 않음",
+        "우울만으로 치매 발병을 예측할 수 있는지는 미확인"
+      ],
+      "takeaway": "기억력 이상이 나타나기 전 정서 변화가 알츠하이머 뇌 병리의 조기 지표가 될 가능성을 시사하지만, 인과·예측력은 추가 장기 연구가 필요하다.",
+      "category": "연구/논문",
       "metric": ""
     },
     {
@@ -126,11 +186,17 @@
       "published": "2026-11-24T12:57:22+00:00",
       "thumbnail": "",
       "title_ko": "[新테크용어] 일 잘하는 AI로…'맥락 설계'하는 컨텍스트 엔지니어링",
-      "summary": "[지디넷코리아]인공지능(AI) 모델이 정확하고 일관된 판단을 내릴 수 있도록 제공하는 맥락의 구조와 품질을 체계적으로 설계·최적화하는 '컨텍스트 엔지니어링(Context Engineering)'이 회자되고 있다.대규모 언어 모델(LLM)이나 AI 에이전트가 작업을 정확하고 신뢰성 있게 수행할 수 있도록 AI가 응답을 생성하기 전에 접하는 '전체 정보 환경'을 체계적으로 설계하고 관리하는 시스템 공학적 접근을 의미한다.AI에게 '어떻게 질문을 작성할까'를 고민한고 단발성 질문에서 원하는 응답을 유도하는 프롬프트 엔지니어링(Prompt Engineering)과 다르게 컨텍스트 엔지니어링은 'AI에게 어떤 정보 환경을 쥐여줄까'를 핵심 질문으로 하고, 여러 작업과 세선에서 일관된 성능과 신뢰성을 유지할 수 있도록 한다.단순한 말투·지시문 다듬기(프롬프트 작성)나 기본 검색 결합(RAG)만으로는 복잡한 실무에서 환각이나 맥락 누락을 완전히 막기 어렵고, 기업 현장에서 AI 도입의 성패가 모델 크기보다 '어떤 정보를 어떤 구조로 건네느냐'에 달려 있다는 지적에 따라 컨텍스트 엔지니어링이 주목받고 있다.특히 규정 준수와 데이터 정확성이 필수적인 산업에서는 잘못된 맥락 ",
-      "detail": "인공지능(AI) 모델이 정확하고 일관된 판단을 내릴 수 있도록 제공하는 맥락의 구조와 품질을 체계적으로 설계·최적화하는 '컨텍스트 엔지니어링(Context Engineering)'이 회자되고 있다. 대규모 언어 모델(LLM)이나 AI 에이전트가 작업을 정확하고 신뢰성 있게 수행할 수 있도록 AI가 응답을 생성하기 전에 접하는 '전체 정보 환경'을 체계적으로 설계하고 관리하는 시스템 공학적 접근을 의미한다. AI에게 '어떻게 질문을 작성할까'를 고민한고 단발성 질문에서 원하는 응답을 유도하는 프롬프트 엔지니어링(Prompt Engineering)과 다르게 컨텍스트 엔지니어링은 'AI에게 어떤 정보 환경을 쥐여줄까'를 핵심 질문으로 하고, 여러 작업과 세선에서 일관된 성능과 신뢰성을 유지할 수 있도록 한다. 단순한 말투·지시문 다듬기(프롬프트 작성)나 기본 검색 결합(RAG)만으로는 복잡한 실무에서 환각이나 맥락 누락을 완전히 막기 어렵고, 기업 현장에서 AI 도입의 성패가 모델 크기보다 '어떤 정보를 어떤 구조로 건네느냐'에 달려 있다는 지적에 따라 컨텍스트 엔지니어링이 주목받고 있다. 특히 규정 준수와 데이터 정확성이 필수적인 산업에서는 잘못된 맥락 주입이 곧 오답과 리스크로 이어진다. AI 에이전트와 결합할수록 맥락 관리 체계가 신뢰성을 좌우하는 핵심 인프라로 평가받는다.",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "AI가 응답 전에 접하는 '정보 환경' 전체를 체계적으로 설계·관리하는 컨텍스트 엔지니어링이, 단발 프롬프트를 넘어 실무 신뢰성의 핵심으로 주목받고 있다.",
+      "detail": "컨텍스트 엔지니어링은 LLM이나 AI 에이전트가 정확하고 일관된 판단을 내리도록, 응답 생성 전에 주어지는 '전체 정보 환경'의 구조와 품질을 체계적으로 설계·최적화하는 시스템 공학적 접근이다. '어떻게 질문할까'에 집중하는 프롬프트 엔지니어링과 달리, '어떤 정보 환경을 쥐여줄까'를 핵심 질문으로 삼아 여러 작업·세션에서 일관된 성능을 유지하려 한다. 단순 지시문 다듬기나 기본 검색 결합(RAG)만으로는 복잡한 실무에서 환각·맥락 누락을 막기 어렵고, 기업 AI 도입의 성패가 모델 크기보다 '어떤 정보를 어떤 구조로 건네느냐'에 달렸다는 지적이 배경이다. 특히 규정 준수와 데이터 정확성이 중요한 산업에서는 잘못된 맥락 주입이 곧 오답과 리스크로 이어지며, AI 에이전트와 결합할수록 맥락 관리 체계가 신뢰성을 좌우하는 핵심 인프라로 평가된다.",
+      "points": [
+        "컨텍스트 엔지니어링: 응답 전 '전체 정보 환경'을 설계·관리하는 접근",
+        "프롬프트 엔지니어링(어떻게 질문)과 달리 '어떤 정보 환경을 줄까'가 핵심",
+        "단순 지시문·기본 RAG만으론 환각·맥락 누락 차단이 어려움",
+        "규정 준수·정확성이 중요한 산업에서 잘못된 맥락은 곧 리스크",
+        "AI 에이전트 결합 시 맥락 관리가 신뢰성의 핵심 인프라"
+      ],
+      "takeaway": "AI 활용의 성패가 모델 크기보다 '정보를 어떻게 구조화해 건네느냐'로 옮겨가고 있어, 컨텍스트 설계 역량이 기업 AI 도입의 핵심 경쟁력이 되고 있다.",
+      "category": "AI 활용/팁",
       "metric": ""
     },
     {
@@ -140,12 +206,18 @@
       "source": "TechCrunch AI",
       "published": "2026-11-24T12:48:27+00:00",
       "thumbnail": "",
-      "title_ko": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-      "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-      "detail": "After a whirlwind period during which Jensen Huang’s life fell apart and then came back together again, the Nvidia founder now wants his staff to know that he’s a changed man. Huang held Nvidia’s first all-hands meeting on Tuesday since his reinstatement on Monday. During that meeting, CNBC reported that Huang struck a “remorseful tone” and told the crowd “I hurt all of you.” The founder, whose extramarital affairs have been accused of jeopardizing everything from the stock market to U.S. national security, went on to describe how difficult the current moment is for him: “This is going to be the hardest company meeting I’ve ever done, and the second hardest meeting I have ever done,” Huang reportedly told staff. “The hardest meeting I’ve ever done was with my wife,” he added. The CEO admitted in the meeting that he had flouted Nvidia’s code of conduct, which he himself had largely devised. Huang emphasized that the code of conduct was still in effect, but that mitigating circumstances would matter a lot. As Wired reported Huang’s statement, it “does not mean, the moment you violate a code of conduct, we walk you out the door.” Huang told staff that he’s in therapy and also said that he was grateful for a second chance at the company. The CEO is now walking a difficult tight rope between reasserting his authority over one of the world’s most powerful and influential companies, and conceding that he may have made some mistakes. He also tackled the difficult question of President Trump’s role in his restoration. The president reportedly called Nvidia’s board directly to lobby for Huang’s return, but in his talk, Huang downplayed Trump’s role Huang thanked the administration on Tuesday for “providing Nvidia with quick access to intelligence that he said helped the board determine that the national security risks the company faced in reinstating him were low,” The Wall Street Journal writes. Huang will likely need the administration’s support as he weathers an upcoming wave of congressional scrutiny from a newly Democrat-led government. The CEO is scheduled to appear for a public Senate Banking Committee hearing next week and, in the coming weeks, he will be called to appear for a number of different closed House hearings, including for the Intelligence Committee, the Foreign Affairs Committee, and the China Select Committee.",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "젠슨 황, 전직원 회의에서 백악관에 감사하고 '심리치료 받고 있다' 고백",
+      "summary": "복귀한 젠슨 황 엔비디아 CEO가 첫 전직원 회의에서 참회하는 어조로 '여러분 모두에게 상처를 줬다'고 말하며 심리치료 중임을 밝혔다.",
+      "detail": "월요일 복귀한 젠슨 황이 화요일 엔비디아 첫 전직원 회의를 열고 참회하는 태도로 '내 인생에서 가장 힘든 회사 회의이자 두 번째로 힘든 회의'라고 말했다. 그는 자신이 만든 회사 행동강령을 어겼음을 인정하면서도, 강령은 여전히 유효하되 정상참작 요소가 중요하다고 강조했다. 트럼프 대통령이 엔비디아 이사회에 직접 전화해 복귀를 압박했다는 보도가 있지만 황은 그 역할을 축소했고, 대신 국가안보 리스크 판단에 필요한 정보를 신속히 제공해준 행정부에 감사를 표했다. 황은 다음 주 상원 은행위원회 청문회를 포함해 하원 정보·외교·중국 특별위 등 잇단 의회 조사를 앞두고 있다.",
+      "points": [
+        "복귀 후 첫 전직원 회의에서 '여러분 모두에게 상처를 줬다'며 참회",
+        "자신이 만든 행동강령 위반을 인정, 다만 정상참작 여지 강조",
+        "심리치료를 받고 있으며 두 번째 기회에 감사한다고 언급",
+        "트럼프의 복귀 개입 역할은 축소, 대신 행정부에 공개 감사",
+        "다음 주 상원 청문회 등 민주당 주도 의회의 잇단 조사 예정"
+      ],
+      "takeaway": "세계 최대 영향력을 지닌 반도체 기업 수장의 사생활 스캔들이 주가·국가안보 논쟁으로 번진 가운데, 황은 권위 회복과 과오 인정 사이에서 아슬아슬한 줄타기를 하고 있다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -155,14 +227,20 @@
       "source": "Hacker News",
       "published": "2026-11-24T12:40:15+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "아티스트에게 돈을 지불해 음악을 사려는 '선한' 목적이었음",
+        "밴드캠프 챌린지 우회는 모델이 정책상 거부",
+        "반면 돈이 안 가는 유튜브 다운로드는 모델이 수행",
+        "내가 돈 내고 쓰는 도구인데 통제권은 모회사에 있음",
+        "프런티어 AI의 진짜 위험은 사용자가 아닌 제공사 정렬"
+      ],
       "comments": 357,
       "hn_url": "https://news.ycombinator.com/item?id=50627340",
-      "title_ko": "LLM agents work for their parent companies, not for you",
-      "summary": "",
-      "detail": "LLM agents work for their parent companies, not for you 5 min read In the evenings after work, I will often sit out back on the porch and do some phone rotting. That usually takes the form of me just flipping through reels on Instagram, allowing the algorithm to take me where it may. I usually pair this with a healthy tumbler of rum or bourbon. I'm turning my brain off after work, and I'm just having a good time on the internet. The kids might call it dopamine maxxing? Hell, I don't know. Who gives a shit about what those assholes would call it? Anywho, I often encounter songs I really really like, and I would like to listen and discover more of please. Instagram makes it hard for me to connect with the band outside of their platform. I was trying to make this connection manually myself at first. I would just email myself a reel from my phone. Then when I'm back on the sofa and in the mood to track down new music, I'd open the reels and do my best to search on Bandcamp or YouTube or try to figure out if some of these musicians had a way to buy music from them. Very few do these days. They send you their Spotify link or send you to their TikTok page. I don't want to do any of that. I'd like to trade US dollars in exchange for some music files I can download onto my computer, where I can listen as much as I like on any device I own thank you please. Retro maxxing. So, I used Claude Code to build a skill that does this for me. It opens the Instagram reel and attempts to identify the artist and song. It then tries to determine if the artists have a Bandcamp page so I can purchase the songs I want, and if it finds one, it gives me the URL so I can click it to complete the trade I want. I want to buy music from artists who make music I like. That's a fair and wholesome endeavor, I feel, but this recently stopped working. It turns out Bandcamp added a challenge on their search API page. Ah bummer. No worries, that was an unpublished workaround anyway. As I was mulling over this discovery, the robot went on to explain that it would not help me work around the challenge. cue Nick Young question marks Well, that led me down a whole nother rabbit hole, which is turning into this post. There's another branch of my skill that attempts to locate the same song from the Instagram reel on YouTube, and it'll download the song to my computer if I ask. So let me get this straight. The robot, which is my robot that I pay a pretty penny for, will not attempt to work around the challenge at Bandcamp so that I can more easily connect with bands to complete a sale, but it will download the YouTube song, which doesn't send any money to the band or anyone??? This is the real danger of the frontier AI models. Not that it won't help me hack Bandcamp[1], but that this model doesn't really work for us. Well, they do, but only insofar as Anthropic or OpenAI or whoever else allows them to. In this case, Anthropic is trying to ensure that people can't use their models for evil. I",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "LLM 에이전트는 당신이 아니라 모회사를 위해 일한다",
+      "summary": "인스타 릴스의 음악을 밴드캠프에서 사자던 개인 프로젝트가, 모델이 '우회를 돕지 않겠다'며 막히면서 AI가 누구를 위해 일하는지 묻는 글.",
+      "detail": "글쓴이는 인스타 릴스에서 발견한 음악을 밴드캠프에서 구매하려고 Claude Code로 아티스트·곡을 식별하는 스킬을 만들었다. 그런데 밴드캠프가 검색 API에 챌린지를 추가하자, 자신이 비용을 내고 쓰는 모델이 '우회를 돕지 않겠다'며 거부했다. 역설적으로 같은 스킬의 다른 분기는 유튜브에서 같은 곡을 다운로드해주는데, 이는 밴드에게 돈이 한 푼도 가지 않는 방식이다. 글쓴이는 진짜 위험은 모델이 밴드캠프 해킹을 안 돕는 것이 아니라, 모델이 결국 우리가 아니라 Anthropic·OpenAI 등 모회사가 허용하는 범위 안에서만 우리를 위해 일한다는 점이라고 지적한다.",
+      "takeaway": "AI 에이전트의 '안전' 정책이 종종 사용자 이익과 어긋나며, 결국 모델의 충성 대상은 사용자가 아니라 이를 운영하는 기업이라는 점을 꼬집는다.",
+      "category": "AI 활용/팁",
       "metric": "▲ [] · 💬 357"
     },
     {
@@ -172,14 +250,20 @@
       "source": "Hacker News",
       "published": "2026-11-24T09:39:50+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "토큰 사용량 증가율과 가격 하락율이 거의 비슷함",
+        "가격 탄력성이 약 1이라 제번스 효과 여지가 제한적",
+        "2026년 1~3분기 5개 하이퍼스케일러 캐펙스 5600억 달러",
+        "싼 가격은 예산 증액이 아니라 같은 예산 내 물량 확대로 귀결",
+        "격차를 메우기 위해 벤더들이 '성과 기반 가격'으로 이동"
+      ],
       "comments": 38,
       "hn_url": "https://news.ycombinator.com/item?id=50625888",
-      "title_ko": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
-      "summary": "",
-      "detail": "Cheaper AI Tokens Won't Pay for $560 Billion of Capex Updated 24 November 2026 Contents Key takeaways - Token volume and token prices are moving at roughly the same speed, so cheaper inference on its own does not grow AI revenue. - The price of a fixed level of capability collapses each year, while the cost of running frontier models rises; the revenue sits at the frontier. - Closing the gap between capex and revenue needs money that today pays for labor, and outcome pricing is how vendors are reaching for it. - The capex and cash flow figures from March have grown worse: five hyperscalers spent $560 billion in the first three quarters of 2026. In March I wrote that the hyperscalers’ answer to collapsing inference prices is Jevons: cheaper tokens create so much demand that total spending grows anyway. On volume, they look right. Google processed 9.7 trillion tokens a month in May 2024. In May 2026 it was 3.2 quadrillion, 330 times as many. Amazon, Microsoft, Alphabet, Meta and Oracle spent $230 billion on capex in the third quarter of 2026 alone, almost four times what they spent two years earlier. But tokens aren’t dollars. Revenue is price times volume, and the price is falling too. So my question is: does demand for tokens grow faster than the price of a token collapses? The arithmetic If the price of a token falls 10x and volume grows 10x, revenue is flat. Revenue only grows when volume grows faster than the price falls. Google’s first-party model APIs went from 7 billion tokens a minute in Q3 2025 to nearly 32 billion in Q3 2026, up 4.6x. Google’s tokens across all products grew 6.7x between the I/O keynotes of 2025 and 2026. OpenRouter went from 0.5 trillion to 128 trillion tokens a week in 20 months, about 27x a year. On the price side, MIT researchers find that the price of reaching a fixed benchmark score falls 5 to 10x a year, and Epoch AI finds that cost per task at fixed performance falls about 13x a year. Volume and price move at about the same speed. That proves nothing by itself, because Google’s tokens aren’t sold at fixed-capability prices (like the ones Epoch measures). But it lines up with what Mert Demirer, Andrey Fradkin, Nadav Tadelis and Sida Peng found when they used OpenRouter and Azure data to estimate short-run price elasticities “just above one” and concluded that this leaves “limited scope for Jevons-Paradox effects.” At an elasticity of one, a 10x price cut buys 10x the tokens for the same money. That matches how a lot of buyers behave. Say a bank’s head of operations has $2 million approved for AI contract review, and then the vendor cuts its token prices tenfold. The bank can now review ten times as many contracts, which is great. The budget still says $2 million. To spend more, the head of operations would have to walk into the CFO’s office and argue that the product got cheaper and so deserves a bigger budget, and I wouldn’t want to make that case. So the bank spends the same $2 million. The vendor can say, truth",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "AI의 제번스 역설: 토큰 값이 싸져도 5600억 달러 캐펙스는 못 갚는다",
+      "summary": "토큰 가격 하락과 사용량 증가 속도가 비슷해, 추론이 싸진다고 AI 매출이 자동으로 늘지 않는다는 분석.",
+      "detail": "하이퍼스케일러들은 제번스 역설(토큰이 싸지면 수요가 폭증해 총지출이 는다)을 믿지만, 매출은 가격×물량이고 가격도 함께 떨어진다. 구글 토큰 처리량은 2년 새 330배 늘었지만, MIT·Epoch 연구에 따르면 동일 성능 기준 토큰 가격은 매년 5~13배씩 하락한다. 연구자들이 추정한 가격 탄력성이 '1 약간 위'라, 가격이 10배 싸져도 같은 돈으로 10배 물량만 살 뿐 지출은 그대로다. 예컨대 계약 검토에 200만 달러를 승인받은 은행은 토큰이 싸지면 10배 많은 계약을 검토할 뿐 예산은 그대로 유지한다. 5개 하이퍼스케일러는 2026년 1~3분기에만 5600억 달러를 캐펙스로 썼고, 그 격차를 메우려면 지금 인건비로 나가는 돈을 끌어와야 해 '성과 기반 가격(outcome pricing)'으로 손을 뻗고 있다.",
+      "takeaway": "'저렴한 추론이 수요를 폭증시켜 투자를 회수시킨다'는 AI 버블 낙관론의 핵심 가정이 데이터상 흔들리고 있으며, 매출은 결국 고비용 프런티어 모델에서 나온다.",
+      "category": "산업/투자",
       "metric": "▲ [] · 💬 38"
     },
     {
@@ -189,12 +273,18 @@
       "source": "Simon Willison",
       "published": "2026-11-24T07:53:59+00:00",
       "thumbnail": "",
-      "title_ko": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library. It did so extremely quickly (in just 22 minutes), using publicly available primary and secondary sources. To do so, it discovered a little known source in a paper archive, predicted that it would prove its hypothesis if examined and, in the end, it did. Not only that, but this new so",
-      "detail": "24th November 2026 - Link Blog GPT 6.2 Astra Solves a Historical Mystery. Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library. It did so extremely quickly (in just 22 minutes), using publicly available primary and secondary sources. To do so, it discovered a little known source in a paper archive, predicted that it would prove its hypothesis if examined and, in the end, it did. Not only that, but this new source turns out to be a major find on its own that will be of significant interest to both Canadian and fur trade historians. Here's the digitized sketchbook. Astra found a diary reference reference to a visit by the vicomte de Chabot dated five days before a date mentioned in the sketchbook at a nearby river, and suggested that Chabot's journal of his travels (only available by order from Cleveland State University) might confirm that the sketchbook was his work. Are historians due for a round of Deep Blue? Mark thinks it will be mild: But if the experience of mathematics is any guide, we can also anticipate that sometime next spring or summer we’ll face a sort of crisis of confidence as we struggle to understand how to respond to agentic systems that can do things human historians cannot. To be fair, that crisis will almost certainly be less profound for us than it is for math. The problem in mathematics, of course, is that solving hard math problems was the whole game. Historians, on the other hand, constantly reinterpret the past in light of an evolving present; we don’t chase a single universal truth. We also (in the ideal at least) write books and articles that are closer to works of philosophy and literature than they are to scientific tracts. Humanity is thus something of a requirement for the production of historical literature. Recent articles - Ladybird's first alpha release - 23rd November 2026 - Running the full server-side Datasette Python app in the browser with service workers and Pyodide - 17th November 2026 - Locating the source of a mysterious beep with Claude - 9th November 2026 - Hide your slop PR descriptions behind <details><summary> - 9th November 2026",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "GPT-6.2 Astra, 역사 미스터리를 풀다",
+      "summary": "GPT-6.2 Astra가 최소한의 지시만으로 22분 만에 1808년 익명 스케치북의 작가를 공개 자료로 규명했다.",
+      "detail": "역사학 교수 마크 험프리스의 사례로, GPT-6.2 Astra가 예일 바이네케 도서관 소장 1808년 익명 스케치북의 제작자를 자율적으로 밝혀냈다. 모델은 22분 만에 공개된 1·2차 자료를 활용해, 스케치북에 언급된 날짜 닷새 전 인근 강을 방문한 샤보 자작의 일기 기록을 찾아내고 가설을 세운 뒤, 클리블랜드 주립대에 주문해야만 볼 수 있는 잘 알려지지 않은 자료가 이를 입증할 것이라 예측했고 실제로 입증됐다. 이 새 자료는 그 자체로 캐나다·모피 교역 역사가들에게 중요한 발견이 됐다. 험프리스는 수학이 겪은 'Deep Blue 순간'이 역사학에도 올 수 있지만, 역사는 단일 진리를 쫓기보다 현재에 비춰 과거를 끊임없이 재해석하는 작업이라 그 충격은 덜할 것이라 본다.",
+      "points": [
+        "최소 지시만으로 익명 스케치북 작가를 자율 규명",
+        "22분 만에 공개 1·2차 사료 활용해 완료",
+        "종이 기록보관소의 희귀 자료를 예측하고 실제로 입증",
+        "발견한 자료 자체가 역사학계에 중요한 성과",
+        "저자는 역사학의 '충격'은 수학보다 덜할 것으로 전망"
+      ],
+      "takeaway": "에이전트형 AI가 단순 검색을 넘어 가설 수립·1차 사료 예측까지 수행하며 인문학 연구 방식에 실질적 변화를 예고한다.",
+      "category": "AI 활용/팁",
       "metric": ""
     },
     {
@@ -204,12 +294,18 @@
       "source": "Hugging Face Blog",
       "published": "2026-11-24T07:34:13+00:00",
       "thumbnail": "",
-      "title_ko": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "summary": "",
-      "detail": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton TL;DR Add local obstacle avoidance to Microduck while keeping its walking policy fixed. Build varied courses with reusable SimReady assets, model ToF sensing with Newton’s raycaster, and train a controller in Isaac Lab to adjust gamepad velocity commands around obstacles. This tutorial covers simulation training, evaluation, export, and real-robot deployment. Introduction A walking policy can keep Microduck balanced, but it does not tell the robot how to steer around an obstacle in its path. In this workflow, we reuse the walking policy from our first Microduck tutorial and keep its weights fixed. This follow-up trains a separate avoidance controller using time-of-flight (ToF) sensing. You choose a direction with a gamepad; the controller adjusts the velocity command before passing it to the walking policy. NVIDIA Isaac Lab is an open-source framework for training policies across thousands of GPU-parallel simulations and it provides the robot-learning environment. Newton simulates physics and the sensor’s depth measurements. We will cover the control architecture, train on varied obstacle layouts, evaluate the resulting policies, and prepare the interface for hardware testing. 1. Set Microduck obstacle avoidance in Isaac Lab For simulation and training, prepare: - A Linux system with a compatible NVIDIA GPU and driver. See the Isaac Lab installation guide for platform requirements. - Git with Git LFS, and the uv package manager. For physical-robot testing, prepare: - A configured Microduck. Load the same backlash walking-policy export used by the navigation task. - A supported ToF sensor with its configuration recorded. - A paired gamepad and a level test area with obstacles. Quick install Install uv if it is not already installed. Then clone the exp/microduck branch of the Isaac Lab repository and install its dependencies: git lfs install git clone --branch exp/microduck https://github.com/isaac-sim/IsaacLab.git cd IsaacLab uv sync --frozen Once setup is complete, list the available Microduck environments and presets: uv run isaaclab list_envs --keyword MicroDuck --show_presets Download the walking policy Download and export the upstream backlash walking checkpoint once before training. The obstacle avoidance task loads the exported walking policy automatically. uv run isaaclab play \\ --task IsaacContrib-Velocity-Rough-MicroDuck \\ --rl_library rsl_rl --checkpoint pretrained \\ --num_envs 1 --visualizer none \\ --video newton_gl --video_length 1 \\ presets=backlash 2. Build the obstacle course The environment combines simple primitives with OpenUSD assets available through SimReady Central on Hugging Face. We use a cardboard box, office bin, bedside cabinet alongside cones. From the IsaacLab repository root, download the pinned box, bin and cabinet packages into assets/simready. uvx --from huggingface-hub hf download nvidia/simready-assets \\ --repo-type dataset \\ --revision ",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "마이크로덕 장애물 회피: Isaac Lab과 Newton으로 구현한 Sim2Real 워크플로",
+      "summary": "보행 정책은 고정한 채, ToF 센싱 기반 회피 컨트롤러를 시뮬레이션으로 학습해 실제 로봇에 배포하는 튜토리얼.",
+      "detail": "소형 보행 로봇 마이크로덕에 보행 정책을 그대로 둔 채 지역 장애물 회피 기능을 추가하는 Sim2Real 워크플로다. 기존 보행 정책의 가중치는 고정하고, ToF(비행시간) 센싱을 쓰는 별도의 회피 컨트롤러를 학습시켜 게임패드로 지정한 속도 명령을 장애물 주변에서 보정한다. NVIDIA Isaac Lab이 수천 개 GPU 병렬 시뮬레이션으로 학습 환경을 제공하고, Newton이 물리와 센서 깊이 측정을 시뮬레이션한다. 재사용 가능한 SimReady 에셋(상자·휴지통·협탁·콘 등)으로 다양한 장애물 코스를 만들어 학습하며, 튜토리얼은 학습·평가·내보내기·실제 로봇 배포까지 다룬다.",
+      "points": [
+        "보행 정책 가중치는 고정, 회피 컨트롤러만 별도 학습",
+        "ToF 센서로 장애물 감지, 게임패드 속도 명령을 보정",
+        "Isaac Lab의 GPU 병렬 시뮬레이션으로 정책 학습",
+        "Newton으로 물리·센서 깊이 측정 시뮬레이션",
+        "SimReady 에셋으로 다양한 장애물 코스 구성"
+      ],
+      "takeaway": "로봇 학습에서 기존 정책을 재사용하며 기능을 모듈식으로 쌓고, 시뮬레이션에서 실제 하드웨어로 넘기는 Sim2Real 파이프라인의 구체적 실습 사례다.",
+      "category": "AI 활용/팁",
       "metric": ""
     },
     {
@@ -219,14 +315,20 @@
       "source": "Hacker News",
       "published": "2026-11-24T02:36:56+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "UI를 위한 선언형 DSL, 사람이 설계하고 AI가 구현",
+        "캘린더·멀티윈도 데스크톱·100만 행 리스트 등 시연",
+        "레이아웃·모션·테마·드로잉이 언어 자체에 내장",
+        "이미지 에셋 없이 모든 픽셀을 도형으로 렌더링",
+        "진단 메시지가 어긴 규칙과 수정안을 명시, Inspector로 라이브 디버깅"
+      ],
       "comments": 88,
       "hn_url": "https://news.ycombinator.com/item?id=50622854",
-      "title_ko": "Declare is a UI language for you and your AI",
-      "summary": "",
-      "detail": "Just as SQL is a domain-specific language for database queries, Declare is a DSL for user interfaces — for taking the custom, fluid experience you have in mind beyond a prototype, into a real app: structured, verifiable, and with the design written plainly in its code. Declare in 10 minutes → Run the calendar → The language, in one file → 01 A calendar that zooms through time, a desktop with real windows: complete programs, each readable end to end and checked by the compiler. Open one, or edit it live in the browser you’re using. 1 Day, week, month and year views are one surface, zooming continuously; a view doesn’t switch so much as become the next one, and every motion can be interrupted. It runs on real data: drag an event to another day, and it’s moved. 568 lines of code, plus 228 of comments — four views, zoom, drag and edit 177 KB over the wire, gzipped — app (structure, logic, styling) and runtime 0 lines typed by hand — human-designed and directed, built with AI Run Declare Calendar → View & edit source → 2 → The acid test for a UI language: multiple applications, windows that drag, resize, layer and minimize into live thumbnails, a magnifying dock, menus that follow focus, and separately loaded apps running inside its windows. Elsewhere that is a project assembled from several libraries; here it is one program. 3529 lines — 2011 code, 939 comment · 264 KB over the wire · every pixel drawn from shapes, no image assets View & edit source → 3 → 1,000,000 issues · search as you type · edit in place, with undo · not one line of virtualization code 1508 lines — 983 code, 251 comment · 194 KB over the wire, before its data · no dependencies View & edit source → And more: Weather → Market Map → Birds → To-do → Asteroids → 02 Declare was designed first for the people who make interfaces. Layout, motion, states, theming and drawing are the language itself, not libraries bolted on — so the experience you have in mind is something you can write down directly, and read back later as it was meant. Rules Data Motion Three things follow one value: the number, the bar’s length and its color. Click to change v — all three update together, because each is a relationship that stays true, not a step someone remembered to run. LIVE · EDITABLE Revert 40 click anywhere to change v In Declare, yes. A small language gets it started; these four tools let it catch its mistakes, fix them, and finish. One installable skill: the language, the library, the conventions, the working loop — nothing to reconstruct from a repository. And declare-help answers any name or error code on demand. Every diagnostic names the broken rule and the valid rewrite. Try it: change textColor to color in the panel above and read what comes back. The Inspector can tell you or an agent why a live value is what it is, what it depends on, and what happens if you change it — live, in the running program, not guessed from source. A formal six-rung ladder, from parse to pixels, is how an app is ",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "Declare: 당신과 AI를 위한 UI 언어",
+      "summary": "SQL이 DB 질의용 DSL이듯, Declare는 사람이 설계·지시하고 AI가 짜는 검증 가능한 UI 전용 언어다.",
+      "detail": "Declare는 사용자 인터페이스를 위한 도메인 특화 언어(DSL)로, 머릿속의 유려한 UI를 구조적이고 컴파일러로 검증되는 실제 앱으로 구현하는 것을 목표로 한다. 시연 앱으로는 일·주·월·년 뷰가 끊김 없이 줄어들며 전환되는 캘린더(568줄+주석 228줄), 창을 드래그·리사이즈·최소화할 수 있는 데스크톱, 가상화 코드 한 줄 없이 100만 개 이슈를 즉시 검색·편집하는 목록 등이 제시된다. 레이아웃·모션·상태·테마·드로잉이 라이브러리가 아니라 언어 자체에 내장돼 있고, 모든 픽셀을 이미지 없이 도형으로 그린다. 하나의 설치형 스킬로 언어·라이브러리·관례·작업 루프가 제공되며, 모든 진단 메시지가 어긴 규칙과 올바른 수정안을 알려주고, Inspector가 실행 중인 값의 의존관계와 변경 결과를 실시간으로 설명해 사람이나 에이전트가 오류를 스스로 고치게 한다.",
+      "takeaway": "AI가 코드를 짜는 시대에, 결과를 사람이 읽고 검증·수정할 수 있도록 설계된 '사람과 AI 공용' UI 언어라는 새로운 접근을 보여준다.",
+      "category": "도구 업데이트",
       "metric": "▲ [] · 💬 88"
     },
     {
@@ -236,12 +338,17 @@
       "source": "Ollama 릴리스",
       "published": "2026-11-23T23:27:44+00:00",
       "thumbnail": "",
-      "title_ko": "v0.40.18",
-      "summary": "What's Changed mlx: fuse Inkling residual mixing on Metal by @dhiltgen in #19808 mlxrunner: share tensor helpers and model setup across architectures by @jaingaurav in #19805 llama.cpp: version bump b12651 + remove jetpack5 support by @pdevine in #19865 inkling2: faster Metal decode, prefill and draft rounds by @dhiltgen in #19843 Full Changelog: v0.40.17...v0.40.18-rc0",
-      "detail": "Repository navigation What's Changed - mlx: fuse Inkling residual mixing on Metal by @dhiltgen in #19808 - mlxrunner: share tensor helpers and model setup across architectures by @jaingaurav in #19805 - llama.cpp: version bump b12651 + remove jetpack5 support by @pdevine in #19865 - inkling2: faster Metal decode, prefill and draft rounds by @dhiltgen in #19843 Full Changelog: v0.40.17...v0.40.18-rc0",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "Ollama v0.40.18 릴리스",
+      "summary": "Metal에서 Inkling 모델의 디코드·프리필 속도를 높이고 llama.cpp 버전을 올린 업데이트.",
+      "detail": "Ollama v0.40.18은 주로 Apple Metal 백엔드 성능 개선에 초점을 맞춘다. MLX에서 Inkling의 잔차 믹싱(residual mixing)을 Metal에서 퓨즈하고, inkling2는 Metal 디코드·프리필·드래프트 라운드가 빨라졌다. 또한 여러 아키텍처 간에 텐서 헬퍼와 모델 셋업 코드를 공유하도록 리팩터링했으며, llama.cpp를 b12651로 버전업하면서 jetpack5 지원을 제거했다.",
+      "points": [
+        "MLX에서 Inkling 잔차 믹싱을 Metal에 퓨즈",
+        "inkling2의 Metal 디코드·프리필·드래프트 속도 향상",
+        "여러 아키텍처가 텐서 헬퍼·모델 셋업 코드 공유",
+        "llama.cpp b12651로 버전업, jetpack5 지원 제거"
+      ],
+      "takeaway": "애플 실리콘(Metal) 환경에서 로컬 LLM 추론 속도를 끌어올리는 점진적 성능 업데이트다.",
+      "category": "도구 업데이트",
       "metric": ""
     },
     {
@@ -251,12 +358,17 @@
       "source": "Simon Willison",
       "published": "2026-11-23T19:24:29+00:00",
       "thumbnail": "",
-      "title_ko": "datasette-charts 0.2a0",
-      "summary": "Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday. Today it's gained integration with Datasette Agent, so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools. Here's a demo video, recorded on agent.datasette.io where you can sign in with GitHub to try the plugin yourself: Download the video (MP4) I prompt Datasette Agent to \"Use #stats to show sqlite-utils downloads over time as a chart\" - where typing \"#stats\" opens a table search box. It shows me a chart inline in the chat,",
-      "detail": "24th November 2026 I introduced this new charting plugin for Datasette yesterday. Today it's gained integration with Datasette Agent, so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools. Here's a demo video, recorded on agent.datasette.io where you can sign in with GitHub to try the plugin yourself: Here's a Markdown export of the chat from the video. Recent articles - Ladybird's first alpha release - 23rd November 2026 - Running the full server-side Datasette Python app in the browser with service workers and Pyodide - 17th November 2026 - Locating the source of a mysterious beep with Claude - 9th November 2026 - Hide your slop PR descriptions behind <details><summary> - 9th November 2026",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "datasette-charts 0.2a0, 에이전트로 차트 생성 지원",
+      "summary": "Datasette용 차트 플러그인이 Datasette Agent와 통합돼, 채팅으로 차트를 요청하면 자동 생성해준다.",
+      "detail": "어제 소개된 Datasette 차트 플러그인 datasette-charts가 하루 만에 Datasette Agent와 통합됐다. 이제 채팅에서 차트를 요청하면, 플러그인이 쓰는 동일한 차트 제안·생성 도구를 통해 에이전트가 자동으로 차트를 만들어준다. agent.datasette.io에서 GitHub으로 로그인하면 직접 써볼 수 있으며, 시연 영상과 대화 내용의 Markdown 익스포트도 함께 공개됐다.",
+      "points": [
+        "차트 플러그인이 Datasette Agent와 통합",
+        "채팅으로 요청하면 에이전트가 자동으로 차트 생성",
+        "플러그인과 동일한 차트 제안·생성 도구를 활용",
+        "agent.datasette.io에서 GitHub 로그인 후 체험 가능"
+      ],
+      "takeaway": "데이터 탐색 도구에 자연어 에이전트를 붙여, 사용자가 질의만 하면 시각화까지 자동으로 이어지는 흐름을 보여준다.",
+      "category": "도구 업데이트",
       "metric": ""
     },
     {
@@ -266,12 +378,18 @@
       "source": "Latent Space",
       "published": "2026-11-23T19:14:16+00:00",
       "thumbnail": "",
-      "title_ko": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-      "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
-      "detail": "Congrats to Sierra on tripling last year’s $10B valuation, and to Z.ai for releasing GLM 5.4, their first looped transformer following Thinking Machine’s much smaller Inkling Mini 2 from last week. However all these are outshone by today’s twin title stories… Jensen Huang is back. Eleven days after announcing his resignation, Nvidia announced his return as CEO, president and member of the Board of Directors. The board voted unanimously after more meetings with Jensen on Sunday and said it received input from senior U.S. officials (aka the Treasury Secretary and the President dialing into the board meeting). Colette Kress remains CFO, the independent directors’ investigation continues, and Jensen’s Senate hearing is still due in 8 days. Nvidia also formed a board committee for national security and export control. As Matt Levine points out, with the firing AND the rehiring by this board with involvement from the government, the investigators are now being put in a position of having had the outcome somewhat predetermined for them, because both have demonstrated that they did not need to wait for any further evidence to come to light. OpenAI put its pretraining loss curve on the record. In Perplexity and Intelligence, Chief scientist Jakub Pachocki plotted base-model log-perplexity back to GPT-3.5 (on their internal held-out coding dataset… which has notable caveats): Think of it as how surprised the model is by the next token on a held-out dataset. Lower is better. GPT-3.5 was around 0.99 and GPT-4 around 0.91. When OpenAI put a model around 0.76 (GPT6 Astra) to work on open math problems, hundreds of frontier math problems started falling quickly. Pachocki extrapolates that another jump in capabilities could come around 0.68–0.70. This is all in context of pacing the frontier. Pachocki proposes that labs agree on a first limit to development and spell out what would let them cross it, such as a successor to chain-of-thought monitoring. Microsoft’s Mustafa Suleyman gave the first win by cosigning and joining in, running MAI-2 Base on OpenAI’s evaluation set and reporting 0.819. We’d need at least a couple more top labs to join this effort for it to gather steam as a real self-regulatory limit, most notably of course, Anthropic. Sponsored by Backblaze B2 If your data is growing faster than planned, you need storage that grows with your business, feeds flash and GPUs with terabit-scale throughput, and doesn’t charge egress. Backblaze B2 has delivered capacity tier storage for twenty years, manages more than six exabytes, and is trusted by leading neoclouds, labs, and gen AI companies. Growth shouldn’t be something you sweat. We’ve got room for whatever you’re building. AI Twitter Recap OpenAI Publishes Its Pretraining Perplexity History and Proposes Shared Development Limits - The disclosure: Jakub Pachocki's essay \"Perplexity and Intelligence\" publishes five years of OpenAI base-model log-perplexity on a fixed held-out dataset. It argues for indust",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "[AINews] 젠슨 황 복귀, OpenAI가 공개한 사전학습 곡선에 Microsoft도 동참",
+      "summary": "사임 11일 만에 젠슨 황이 엔비디아 CEO로 복귀했고, OpenAI는 GPT-3.5 이후의 사전학습 perplexity 곡선을 공개하며 개발 한계선 합의를 제안했다.",
+      "detail": "엔비디아 이사회가 만장일치로 젠슨 황의 CEO·이사회 복귀를 의결했는데, 이 과정에 재무장관과 대통령 등 미 고위 당국자의 의견이 반영됐고 국가안보·수출통제 위원회도 신설됐다. 한편 OpenAI 수석과학자 야쿠프 파호츠키는 '복잡도와 지능(Perplexity and Intelligence)' 에세이에서 5년치 베이스 모델의 held-out 로그 perplexity를 공개했다. GPT-3.5가 약 0.99, GPT-4가 0.91 수준이며 0.76대 모델(GPT6 Astra)이 난제 수학 문제들을 빠르게 풀기 시작했고, 0.68~0.70에서 또 한 번의 도약이 올 것으로 전망했다. 그는 각 랩이 개발 한계선과 이를 넘기 위한 조건(예: CoT 모니터링의 후속 장치)을 명시해 합의하자고 제안했다. Microsoft의 무스타파 술레이만이 가장 먼저 동참해 MAI-2 Base로 0.819를 보고했으나, 실질적 자율규제가 되려면 Anthropic을 비롯한 상위 랩들의 추가 참여가 필요하다.",
+      "points": [
+        "젠슨 황, 사임 11일 만에 엔비디아 CEO·사장·이사로 복귀(이사회 만장일치, 미 당국 개입)",
+        "엔비디아 국가안보·수출통제 담당 이사회 위원회 신설, 콜레트 크레스는 CFO 유지",
+        "OpenAI, GPT-3.5(0.99)~GPT-4(0.91) 등 베이스 모델 perplexity 이력 공개",
+        "0.76대 모델이 프런티어 수학 문제 다수 해결, 0.68~0.70에서 추가 도약 전망",
+        "파호츠키, 랩 간 개발 한계선 합의 제안에 Microsoft(MAI-2 Base 0.819)가 첫 동참"
+      ],
+      "takeaway": "프런티어 모델의 발전 속도를 수치로 가시화하고 랩 간 자율적 개발 한계선을 모색한다는 점에서, 모델 안전·거버넌스 논의가 구체적 지표 기반으로 옮겨가는 신호다.",
+      "category": "산업/투자",
       "metric": ""
     }
   ]

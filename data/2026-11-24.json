@@ -3,8 +3,29 @@
   "generated_at": "2026-11-24T08:08:18",
   "count": 15,
   "briefing": {
-    "overview": "",
-    "highlights": []
+    "overview": "오늘 AI 분야는 젠슨 황의 엔비디아 CEO 복귀가 압도적 화두였다. 사임 11일 만의 복귀에 주가가 31% 급등하고 트럼프의 직접 개입까지 드러나며, 한 인물에 쏠린 AI 반도체 생태계의 구조적 취약성을 다시 확인시켰다. 한편 범용 AI가 로봇 제어와 수학 난제로 영역을 넓히는 기술적 진전과, AI 버블 붕괴를 경고하는 목소리가 동시에 커지고 있다.",
+    "highlights": [
+      {
+        "title": "젠슨 황, 엔비디아 CEO 전격 복귀",
+        "line": "사임 11일 만에 이사회가 만장일치로 결정을 뒤집었고 트럼프의 직접 개입이 배경으로 드러나, AI 반도체 리더십의 정치·경영적 무게를 보여준다."
+      },
+      {
+        "title": "엔비디아 주가 31% 급등",
+        "line": "복귀 소식 하나로 시총이 약 9500억 달러 늘고 반도체·나스닥까지 동반 반등하며, 한 사람에 쏠린 AI 밸류에이션의 민감도를 드러냈다."
+      },
+      {
+        "title": "GPT-6, 로봇 두뇌까지 맡다",
+        "line": "오픈AI GPT-6 아스트라가 로봇 전용 학습 없이 휴머노이드 작업 계획·동작 생성을 수행해, 로봇 AI의 데이터 부족 문제를 푸는 새 경로로 주목된다."
+      },
+      {
+        "title": "커지는 AI 버블 붕괴 경고",
+        "line": "앤트로픽 IPO를 정점으로 본 데이터센터 반발·순환 금융 구조 비판이 겹치며, 과열 국면에 대한 경계론이 본격화되고 있다."
+      },
+      {
+        "title": "클로드, 리만 가설 증명 주장",
+        "line": "AI가 수학 최대 난제를 풀었다는 주장을 둘러싸고 '수학의 종말' 논쟁이 벌어지며, 연구 영역에서 AI의 역할이 재정의되고 있다."
+      }
+    ]
   },
   "items": [
     {
@@ -15,11 +36,17 @@
       "published": "2026-11-23T22:10:26+00:00",
       "thumbnail": "",
       "title_ko": "황 복귀에 엔비디아 직원들 환호…머스크·알트먼도 환영",
-      "summary": "젠슨 황이 엔비디아 CEO로 복귀하자, 수백명의 직원이 본사에 모여 그의 이름을 연호하며 환호했다. 황은 \"두 번째에는 더 나은 CEO가 되겠다\"라고 약속했으며, 일론 머스크 테슬라 CEO와 샘 알트먼 오픈AI CEO 등 실리콘밸리 주요 인사들도 환영의 뜻을 밝혔다.테크크런치와 워싱턴포스트 등은 23일(현지시간) 황이 엔비디아 CEO로 복귀한 직후 회사 직원과 기술기업 경영진, 투자자들의 환영이 이어졌다고 보도했다.이날 캘리포니아주 산타클라라의 엔비디아 본사에서는 황의 복귀를 환영하는 직원 수백명이 건물 로비와 여러 층에 모여 박수",
-      "detail": "젠슨 황이 엔비디아 CEO로 복귀하자, 수백명의 직원이 본사에 모여 그의 이름을 연호하며 환호했다. 황은 \"두 번째에는 더 나은 CEO가 되겠다\"라고 약속했으며, 일론 머스크 테슬라 CEO와 샘 알트먼 오픈AI CEO 등 실리콘밸리 주요 인사들도 환영의 뜻을 밝혔다. 테크크런치와 워싱턴포스트 등은 23일(현지시간) 황이 엔비디아 CEO로 복귀한 직후 회사 직원과 기술기업 경영진, 투자자들의 환영이 이어졌다고 보도했다. 이날 캘리포니아주 산타클라라의 엔비디아 본사에서는 황의 복귀를 환영하는 직원 수백명이 건물 로비와 여러 층에 모여 박수를 보냈다. X에 공개된 영상에는 직원들이 \"젠슨! 젠슨!\"을 연호하며 환호하는 모습이 담겼다. 황은 직원들에게 \"다시 한번 기회를 줘서 감사하다\"라며 \"두 번째에는 더 나은 CEO가 되겠다\"라고 말했다. 또 이날을 자신의 '첫 출근 날'이라고 표현하며 IT 부서에서 새 컴퓨터를 받아야 한다고 농담하기도 했다. Hearing $NVDA employees chant “Jensen! Jensen! Jensen!” as he returned to headquarters today was unlike anything I’ve ever seen in corporate world. This is what we meant when we said Jensen is the Michael Jordan of tech. pic.twitter.com/zSnGEFvVE0 — Shay Boloor (@StockSavvyShay) November 23, 2026 실리콘밸리 주요 경영진도 복귀 결정을 환영했다. 황의 복귀를 가장 적극적으로 요구했던 머스크는 X에 \"잘못된 결정이 바로잡혔다\"라고 적었다. 머스크는 앞서 황의 사임을 두고 \"연승 중인 팀에서 마이클 조던을 내보내는 것과 같다\"라고 비판한 바 있다. 그는 황의 복귀를 요구하는 온라인 청원에도 서명했으며, 엔비디아의 핵심 사업과 AI 산업에서 황의 리더십이 중요하다고 강조해 왔다. 알트먼도 X에 \"젠슨!(Jensen!)\"이라는 짧은 메시지를 올렸다. 그는 앞서 \"젠슨이 없는 AI 산업은 상상하기 어렵다\"라고 말한 바 있다. 알트먼 자신도 2023년 오픈AI 이사회에 의해 CEO에서 해임됐다가 직원과 투자자들의 지지 속에 나흘 만에 복귀한 경험이 있다. 팀 스위니 에픽게임즈 CEO는 황의 복귀가 기업과 정치권, 언론의 잘못된 판단을 극복하는 미국의 회복력을 보여주는 사례가 될 것이라고 평가했다. 억만장자 투자자 빌 애크먼도 \"대중의 지혜가 승리했다\"라며 환영했다. 애크먼은 앞서 엔비디아 이사회가 주주의 이익을 충분히 고려하지 않고 있다고 비판한 바 있다. 실리콘밸리의 환영 분위기는 황의 사임 이후 이어진 복귀 운동과도 연결된다. 황의 복귀를 요구하는 온라인 청원에는 20만명 이상이 서명했으며, 이 가운데 현직 엔비디아 직원도 약 1만명 포함된 것으로 전해졌다. 그러나 모든 직원이 복귀를 환영한 것은 아니다. 일부 직원들은 황의 과거 경영 방식에 불만을 나타냈다. 뉴욕타임스는 최근 전·현직 직원들의 증언을 토대로 황이 직원들을 공개적으로 질책하거나 모욕하는 방식으로 조직을 운영했다는 의혹을 보도했다. 황의 복귀는 실리콘밸리에서 그가 차지하는 영향력과 엔비디아 내부의 높은 지지를 보여줬다. 동시에 황이 직원들에게 직접 더 나은 CEO가 되겠다고 약속한 만큼, 앞으로 경영 방식에도 변화가 나타날지 주목된다. 임대준 기자 ydj@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "젠슨 황이 엔비디아 CEO로 복귀하자 직원 수백 명이 본사에서 그의 이름을 연호하며 환영했고, 머스크·알트먼 등 실리콘밸리 주요 인사들도 지지를 보냈다.",
+      "detail": "젠슨 황이 엔비디아 CEO로 복귀한 23일, 산타클라라 본사에서는 직원 수백 명이 로비와 여러 층에 모여 '젠슨!'을 연호하며 박수를 보냈다. 황은 '두 번째에는 더 나은 CEO가 되겠다'며 다시 기회를 준 데 감사를 표했다. 복귀를 가장 적극적으로 요구했던 머스크는 '잘못된 결정이 바로잡혔다'고 적었고, 알트먼도 'Jensen!'이라는 짧은 메시지로 환영했다. 복귀 청원에는 20만 명 이상이 서명했으며 이 중 현직 직원도 약 1만 명이 포함된 것으로 전해졌다. 다만 일부 직원은 황의 공개 질책·모욕 등 과거 경영 방식에 불만을 드러내 변화 여부가 주목된다.",
+      "points": [
+        "직원 수백 명이 본사에 모여 '젠슨!'을 연호하며 복귀 환영",
+        "황은 '두 번째엔 더 나은 CEO가 되겠다'고 약속",
+        "머스크·알트먼·팀 스위니·빌 애크먼 등 실리콘밸리 인사 지지",
+        "복귀 청원 서명 20만 명, 그중 현직 직원 약 1만 명",
+        "일부 직원은 과거의 공개 질책·모욕식 경영에 불만"
+      ],
+      "takeaway": "황의 복귀는 실리콘밸리 내 그의 압도적 영향력과 엔비디아 내부 지지를 보여주지만, 직접 더 나은 리더가 되겠다고 약속한 만큼 향후 경영 방식 변화가 관건이다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -30,11 +57,17 @@
       "published": "2026-11-23T22:00:00+00:00",
       "thumbnail": "",
       "title_ko": "[11월23일] 'GPT-6'가 로봇의 두뇌까지 맡기 시작했다는 것의 의미",
-      "summary": "중국 유니트리의 왕싱싱 CEO는 최근 오픈AI의 'GPT-6 아스트라'를 활용해 휴머노이드가 별도의 작업별 모델 훈련 없이 그림을 그리고 체스를 두는 모습을 소개했습니다. 그는 앞서 로봇 분야에도 '챗GPT 모먼트'가 찾아올 것이라고 전망한 바 있습니다.엔비디아의 디푸 탈라 로봇사업 부사장도 GPT-6 아스트라가 로봇 개발에 큰 도움이 될 것으로 평가했습니다. 이들이 주목하는 것은 범용 AI가 기존 로봇 전용 모델의 역할까지 수행하기 시작했다는 점입니다. 로봇 개발에 필요한 별도의 학습과 복잡한 시스템 구성을 줄일 새로운 가능성이",
-      "detail": "중국 유니트리의 왕싱싱 CEO는 최근 오픈AI의 'GPT-6 아스트라'를 활용해 휴머노이드가 별도의 작업별 모델 훈련 없이 그림을 그리고 체스를 두는 모습을 소개했습니다. 그는 앞서 로봇 분야에도 '챗GPT 모먼트'가 찾아올 것이라고 전망한 바 있습니다. 엔비디아의 디푸 탈라 로봇사업 부사장도 GPT-6 아스트라가 로봇 개발에 큰 도움이 될 것으로 평가했습니다. 이들이 주목하는 것은 범용 AI가 기존 로봇 전용 모델의 역할까지 수행하기 시작했다는 점입니다. 로봇 개발에 필요한 별도의 학습과 복잡한 시스템 구성을 줄일 새로운 가능성이 나타난 것입니다. 과거에는 로봇의 동작을 일일이 프로그래밍하거나, 영상을 이해하는 시각언어모델(VLM)과 작업을 판단하는 언어모델(LLM), 움직임을 생성하는 행동모델을 연결하는 방식이 사용됐습니다. 최근에는 시각·언어·동작을 통합한 시각언어행동모델(VLA)이 발전했지만, 로봇 동작 데이터로 별도 학습하는 과정이 여전히 중요했습니다. 아스트라는 카메라 영상과 로봇의 구조, 상태 정보를 바탕으로 주변 환경을 이해하고 작업 순서를 계획한 뒤 로봇 팔의 목표 위치나 관절값까지 직접 계산하는 능력을 보여줬습니다. 로봇 전용으로 추가 훈련하지 않은 상태에서 멀티모달 이해와 추론 능력을 실제 동작 생성에 활용했다는 점이 특징입니다. 엔비디아 연구진은 아스트라가 로봇 팔을 직접 제어하는 시뮬레이션에서 66.3%, 이전 작업 기록을 유지하고 외부 도구를 활용하는 '코덱스' 에이전트와 결합했을 때는 74.8%의 성공률을 기록했다고 밝혔습니다. 연구진은 실행 결과를 확인하면서 로봇의 행동을 수정하는 방식도 시험했습니다. 실제 로봇에서도 관련 시연이 나왔습니다. 유니트리도 그림을 그리는 과정에서 붓을 씻고 물감을 섞는 작업을 GPT-6으로 수행했다고 설명했습니다. 실제 동작에는 기존 로봇 제어 소프트웨어와 작업별 스킬이 함께 사용됐습니다. 범용 AI의 로봇 제어 능력은 다른 기업에서도 확인되고 있습니다. 앤트로픽의 '클로드 페이블 5.2'는 자체 로봇 조작 시뮬레이션 평가에서 64.9%의 성공률을 기록해 같은 평가에 참여한 아스트라의 29.8%를 앞섰습니다. 구글은 범용 AI의 추론 능력과 로봇 전용 '제미나이 로보틱스 2.5'를 결합해 자동차 생산라인에서 부품을 분류하는 시험을 진행했습니다. 범용 AI가 동작까지 직접 생성하는 방식과 전문 모델을 결합하는 방식이 동시에 발전하고 있는 것입니다. 오픈AI가 최근 독립적인 로봇 연구팀을 해체하고 관련 연구원들을 범용 AI 연구 조직에 통합한 것도 주목할 변화입니다. 카네기멜런대의 구안야 스 교수는 이를 로봇공학을 별도의 특수한 문제가 아니라 범용 AI의 응용 분야로 보는 변화의 신호로 해석했습니다. 이러한 기술이 주목받는 가장 큰 이유는 로봇 AI의 오랜 난제인 학습 데이터 부족을 완화할 가능성 때문입니다. 언어나 이미지와 달리 로봇의 실제 동작 데이터는 확보하기 어렵고, 로봇마다 구조도 달라 수집과 훈련에 많은 시간과 비용이 필요합니다. 이미 광범위한 지식을 학습한 범용 AI가 새로운 로봇과 작업에 적응할 수 있다면, 작업별 데이터 수집과 추가 훈련의 부담을 크게 줄일 수 있습니다. 그러나 아직은 초기 연구 단계입니다. 엔비디아의 성능 평가는 시뮬레이션에서 이뤄졌고, 아스트라는 동작을 한 번 계산하는 데 평균 18.56초가 걸렸습니다. 실제 로봇에서는 정밀한 제어와 안전성을 확보하기 위한 전문 기술과 학습 데이터가 여전히 필요합니다. 왕싱싱 CEO도 로봇이 물리적 움직임의 마지막 몇 밀리미터를 정확히 제어하는 문제가 어렵다고 지적했습니다. 그는 앞서 낯선 가정에서도 별도 훈련 없이 지시받은 작업의 약 80%를 수행할 수 있어야 진정한 '챗GPT 모먼트'라고 설명했습니다. 아직 그 수준에는 도달하지 못했지만, 범용 AI의 멀티모달·추론 능력이 발전하면서 로봇 전용 학습에 대한 의존도를 줄일 새로운 길이 열리고 있다는 평가입니다. 이 기술이 데이터 부족과 정밀 제어의 장벽까지 넘어선다면, 전문가들이 기대하는 로봇의 '챗GPT 모먼트'도 현실이 될 수 있습니다. 이어 주말 주요 뉴스입니다. ■ 오픈AI \"사전학습으로 AI 지능 급성장…RSI 대비해 개발 제한해야\" 오픈AI는 최근 AI 모델의 지능이 급격히 발전한 주요 원인이 사전학습 성능 향상에 있다고 밝혔습니다. 여기에 AI가 스스로를 개선하는 RSI까지 더해지면 통제가 사실상 어려워질 수 있다며, 주요 AI 기업들이 공동으로 개발 속도를 조절하자고 제안했습니다. ■ 미국 AI 칩 규제에 중국 기업들 잇단 타격…WSJ \"엔비디아 금단 현상\" 미국이 해외 데이터센터를 통한 첨단 AI 칩 이용까지 제한하면서 중국 AI 기업들이 모델 개발과 사업 운영에 어려움을 겪고 있다는 소식이 이어지고 있습니다. 이는 중국 기업들이 여전히 엔비디아 칩에 크게 의존하고 있다는 사실을 보여주는 것으로, 엔비디아 금단 현상에 직면했다는 평가까지 나왔습니다. ■ 앤트로픽 수학자 \"클로드로 167년 난제 리만 가설 증명\"...검증 착수 앤트로픽의 수학자가 세계에서 가장 유명한 수학 난제 중 하나인 '리만 가설'을 AI 모델 '클로드'의 도움으로 증명했다고 주장했습니다. 실제로 가설을 완전히 증명했는지는 아직 확인되지 않았으며, 수학계의 추가 검증이 필요한 상태입니다. AI타임스 news@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "범용 AI인 오픈AI 'GPT-6 아스트라'가 로봇 전용 학습 없이 휴머노이드의 작업 계획과 동작 생성까지 수행하며, 로봇 AI의 데이터 부족 문제를 풀 새 길로 주목받고 있다.",
+      "detail": "유니트리 왕싱싱 CEO는 'GPT-6 아스트라'로 휴머노이드가 작업별 모델 훈련 없이 그림을 그리고 체스를 두는 모습을 선보였다. 아스트라는 카메라 영상과 로봇 상태 정보를 바탕으로 환경을 이해하고 작업 순서를 계획한 뒤 관절값까지 직접 계산했는데, 로봇 전용 추가 학습 없이 멀티모달 추론을 동작 생성에 활용한 점이 특징이다. 엔비디아 시뮬레이션에서 66.3%, 코덱스 에이전트와 결합 시 74.8% 성공률을 기록했다. 앤트로픽 '클로드 페이블 5.2'(64.9%)와 구글 '제미나이 로보틱스 2.5' 등 범용 AI의 로봇 제어 시도가 잇따르고, 오픈AI는 독립 로봇팀을 범용 AI 조직에 통합했다. 다만 아스트라는 동작 1회 계산에 평균 18.56초가 걸리는 등 아직 초기 연구 단계다.",
+      "points": [
+        "GPT-6 아스트라, 로봇 전용 학습 없이 작업 계획·관절값 계산까지 수행",
+        "엔비디아 시뮬레이션 성공률 66.3%, 코덱스 결합 시 74.8%",
+        "범용 AI가 로봇 동작 데이터 부족 문제를 완화할 가능성이 핵심",
+        "앤트로픽·구글 등도 범용 AI 기반 로봇 제어 시도 중",
+        "동작 1회 계산에 18.56초 소요 등 정밀 제어·속도는 과제"
+      ],
+      "takeaway": "로봇의 가장 큰 난제인 학습 데이터 부족을 범용 AI가 메울 수 있다면 로봇의 '챗GPT 모먼트'가 현실이 될 수 있으나, 밀리미터 단위 정밀 제어와 속도는 아직 넘어야 할 벽이다.",
+      "category": "연구/논문",
       "metric": ""
     },
     {
@@ -45,10 +78,16 @@
       "published": "2026-11-23T21:30:47+00:00",
       "thumbnail": "",
       "title_ko": "[기고] AI가 리만 가설을 풀었다면 수학은 끝난 것인가",
-      "summary": "■ 1700만 줄짜리 증명이 도착했다지난 20일 AI 기업 앤트로픽의 수학자 레벤트 알포게가 자사 AI '클로드'로 리만 가설을 증명했다고 발표했다. 1859년 리만이 제기한 뒤 167년 동안 아무도 풀지 못한 수학에서 가장 유명한 난제다. 증명은 컴퓨터가 검사하는 코드 1700만 줄로 쓰였다.다만 컴퓨터의 검사를 통과한 것과 사람이 이해한 것은 다른 일이다. 발표자 자신도 증명을 다 이해하지 못했다고 하고, 수학자들의 평가는 이제 시작이다. 그런데도 며칠 사이 같은 질문을 여러 번 받았다. \"교수님 이제 수학은 끝난 건가요?\"■",
-      "detail": "■ 1700만 줄짜리 증명이 도착했다 지난 20일 AI 기업 앤트로픽의 수학자 레벤트 알포게가 자사 AI '클로드'로 리만 가설을 증명했다고 발표했다. 1859년 리만이 제기한 뒤 167년 동안 아무도 풀지 못한 수학에서 가장 유명한 난제다. 증명은 컴퓨터가 검사하는 코드 1700만 줄로 쓰였다. 다만 컴퓨터의 검사를 통과한 것과 사람이 이해한 것은 다른 일이다. 발표자 자신도 증명을 다 이해하지 못했다고 하고, 수학자들의 평가는 이제 시작이다. 그런데도 며칠 사이 같은 질문을 여러 번 받았다. \"교수님 이제 수학은 끝난 건가요?\" ■ 소수는 제멋대로 나타나는가 리만 가설은 소수(素數)에 관한 이야기다. 소수는 2, 3, 5, 7, 11처럼 1과 자기 자신으로만 나누어지는 수다. 소수는 아무 규칙 없이 나타나는 것처럼 보여서 다음 소수가 어디에 나올지 알려 주는 간단한 공식은 아직 없다. 그런데 멀리서 보면 질서가 있다. 동전을 한 번 던진 결과는 몰라도 만 번 던지면 앞면이 5000 번 안팎인 것과 같다. 수학자들의 공식으로 1000만 이하의 소수 개수를 예측하면 66만4918개인데 실제로 세어 보면 66만4579개다. 66만개가 넘는 수를 세는데 339개밖에 틀리지 않는다. 리만 가설은 수가 아무리 커져도 위 사례처럼 오차가 작게 유지된다는 주장이다. 가설이 참이라면 소수의 분포를 놀랄 만큼 정확하게 예측할 수 있다. ■ 어두운 전망 셋 난제가 AI의 손에서 잇따라 풀리고 있으니 수학은 끝이라는 말이 나올 만하다. 비관론에는 귀담아들을 대목이 적어도 세 가지 있다. 첫째, 순수 수학자가 풀 문제를 AI에게 빼앗기고 있다. 이번 작업에 걸린 시간은 6주 남짓이라고 한다. 대학원생이 박사 학위를 걸고 몇 해를 매달리던 문제를 AI가 며칠 만에 풀어 버린다면 젊은 수학자는 무엇으로 자신을 증명해야 하는가. 당장은 수학자가 할 일이 없어 보인다는 불안은 과장이 아니다. 둘째, 이해 없는 진리가 쌓일 수 있다. 수학자가 증명을 읽는 까닭은 참인지 확인하려는 것만이 아니라 '왜' 참인지 알고 싶어서다. 1700만 줄을 처음부터 끝까지 읽을 수 있는 사람은 없다. 맞다는 도장은 찍혔는데 아무도 이유를 모르는 정리가 늘어난다면 수학은 이해의 학문에서 검수의 학문으로 쪼그라들지 모른다. 셋째, 정답 고르기 중심의 수학 교육과 입시가 의미를 잃는다. 문제를 비추기만 하면 답을 알려 주는 AI 안경까지 등장했다. 단답형 문제를 빨리 푸는 능력으로 학생을 줄 세우는 지금의 수학 입시는 더 이상 수학 실력을 재지 못한다. 정답만 고르게 하는 수학 교육은 이제 지양해야 한다. ■ 그래도 밝은 전망 그러나 나는 수학이 끝났다고 보지 않는다. 이유는 분명하다. 수학의 본질은 답을 내는 일보다 통찰에 있다. 리만 가설을 낳은 것은 리만의 계산 솜씨가 아니라 '소수의 흔들림에 한계가 있을 것'이라는 통찰이었다. 난제 하나가 풀리면 그 위에서 더 멀리 보이는 새로운 추측이 생긴다. AI는 그 추측을 찾고, 증명하는 수학자의 새로운 도구이자 무기다. AI를 고도화해 새로운 추측을 찾아내고, AI가 내놓은 증명을 사람의 언어로 풀어 이해하는 일은 이제 막 열린 넓은 땅이다. 뉴턴은 자신이 더 멀리 보았다면 거인들의 어깨 위에 서 있었기 때문이라고 했다. 이제 수학은 AI라는 새 거인의 어깨 위에 올라섰다. ■ 수학이 먼저 맞은 파도 수학이 가장 먼저 큰 타격을 받은 것은 우연이 아니다. 수학은 공리와 정의 위에서 직관으로 길을 찾고, 논리적 추론으로 그 길을 확정하는 학문이다. 그 가운데 논리적 추론은 AI가 가장 잘하는 일이다. 게다가 수학의 답은 옳고 그름을 기계로 가릴 수 있다. AI가 실력을 드러내기에 이보다 좋은 무대는 없었다. 하지만 이 충격은 수학을 끝내기보다 수학의 발전을 새롭게 가속할 것이다. 사람과 AI가 일을 어떻게 나눌지, 기계가 만든 증명을 어떻게 믿고 이해할지, 다음 세대에게 무엇을 가르칠지를 수학계는 지금 누구보다 먼저 정해야 한다. 물리학도, 의학도, 법학도 머지않아 같은 파도를 맞는다. 수학이 이 고비를 얼마나 슬기롭게 넘느냐가 다른 분야의 앞날에도 크게 영향을 줄 것이다. 수학은 끝난 것이 아니라 가장 먼저 시험대에 올랐다. 김종락 서강대학교 수학과 교수",
-      "points": [],
-      "takeaway": "",
+      "summary": "앤트로픽 수학자가 '클로드'로 리만 가설을 증명했다고 주장한 가운데, 수학과 교수가 'AI 시대에 수학은 끝났는가'라는 질문에 답하는 기고.",
+      "detail": "지난 20일 앤트로픽의 수학자 레벤트 알포게가 자사 AI '클로드'로 167년 난제 리만 가설을 증명했다고 발표했는데, 증명은 컴퓨터가 검사하는 1700만 줄 코드로 작성됐고 발표자 본인도 전부 이해하지 못했다고 밝혔다. 필자는 비관론으로 세 가지를 꼽는다. 순수 수학자가 몇 년 걸릴 문제를 AI가 며칠에 풀어 젊은 수학자의 입지가 흔들리는 점, 아무도 이유를 모르는 '이해 없는 진리'가 쌓일 수 있는 점, 정답 고르기 중심 수학 교육·입시가 무의미해지는 점이다. 그러나 필자는 수학의 본질이 답이 아니라 통찰에 있으며, AI는 새로운 추측을 찾고 증명하는 도구이자 '새 거인의 어깨'라고 본다. 논리적 추론과 기계적 검증이 가능한 수학이 이 파도를 가장 먼저 맞았을 뿐, 물리·의학·법학도 곧 같은 시험대에 오른다고 전망한다.",
+      "points": [
+        "클로드로 리만 가설 증명 주장, 1700만 줄 코드로 작성돼 검증은 이제 시작",
+        "비관론: 수학자 역할 축소, '이해 없는 진리' 누적, 정답 중심 교육 무력화",
+        "낙관론: 수학의 본질은 답이 아니라 통찰이며 AI는 새 도구",
+        "AI가 가장 잘하는 논리 추론·기계 검증 덕에 수학이 먼저 충격",
+        "물리·의학·법학도 머지않아 같은 파도를 맞을 것"
+      ],
+      "takeaway": "AI가 난제를 풀어도 수학은 끝나지 않으며, 인간과 AI의 역할 분담·기계 증명의 신뢰와 이해·교육 방향을 어떻게 정하느냐가 다른 학문의 미래에도 영향을 준다.",
       "category": "기타",
       "metric": ""
     },
@@ -60,11 +99,17 @@
       "published": "2026-11-23T20:22:38+00:00",
       "thumbnail": "",
       "title_ko": "젠슨 황 복귀에 엔비디아 주가 31% 급등…AI 관련주 동반 반등",
-      "summary": "젠슨 황이 엔비디아 CEO로 복귀하자 주가가 31% 급등하며 시가총액이 약 9500억달러(약 1275조원) 증가했다. 최근 급락했던 AI 반도체와 데이터센터 관련주에도 매수세가 몰리면서 나스닥 지수가 6% 넘게 오르는 등 미국 증시가 큰 폭으로 반등했다.23일(현지시간) 미국 증시에서 엔비디아 주가는 오후 3시12분 기준 전 거래일보다 31.27% 오른 164.78달러에 거래됐다. 장중에는 171.50달러까지 상승하며 36% 넘는 상승률을 기록했다.이에 따라 엔비디아 시가총액은 약 4조달러 수준으로 회복했다. 하루 동안 늘어난 시가",
-      "detail": "젠슨 황이 엔비디아 CEO로 복귀하자 주가가 31% 급등하며 시가총액이 약 9500억달러(약 1275조원) 증가했다. 최근 급락했던 AI 반도체와 데이터센터 관련주에도 매수세가 몰리면서 나스닥 지수가 6% 넘게 오르는 등 미국 증시가 큰 폭으로 반등했다. 23일(현지시간) 미국 증시에서 엔비디아 주가는 오후 3시12분 기준 전 거래일보다 31.27% 오른 164.78달러에 거래됐다. 장중에는 171.50달러까지 상승하며 36% 넘는 상승률을 기록했다. 이에 따라 엔비디아 시가총액은 약 4조달러 수준으로 회복했다. 하루 동안 늘어난 시가총액만 약 9500억달러로, 미국 증시에서도 이례적인 규모다. 엔비디아 주가는 이날 20여년 만에 최대 일일 상승률을 기록할 가능성이 커졌다. 엔비디아의 급등은 미국 증시 전체로 이어졌다. 이날 오후 나스닥 종합지수는 6%대 후반, S&P500 지수는 5% 안팎, 다우존스 산업평균지수는 3% 넘게 상승했다. 나스닥과 S&P500은 2025년 4월 이후 최대 일일 상승률을 기록할 것으로 예상됐다. 특히 AI 관련 종목이 상승을 주도했다. 필라델피아 반도체 지수는 13%가량 급등했으며, S&P500 정보기술 업종 지수도 9% 넘게 올랐다. 주요 반도체 기업과 마이크로소프트, 아마존, 알파벳 등 대형 기술주도 동반 상승했다. AI 데이터센터 기업들의 상승세도 두드러졌다. 엔비디아 GPU를 구매해 클라우드 서비스를 제공하는 코어위브는 20% 이상 올랐으며, 아이렌과 네비우스도 각각 20% 넘는 상승률을 기록했다. 이들 기업은 최근 AI 인프라 투자 수익성과 자금 조달에 대한 의문이 커지면서 주가가 크게 하락했다. 특히 엔비디아는 반도체를 공급하는 동시에 AI 기업에 직접 투자하고 GPU 구매 자금 조달에도 관여해 왔기 때문에, 황의 퇴진이 AI 산업 전반의 사업 관계를 흔들 수 있다는 불안이 제기됐다. 황의 복귀로 이러한 불확실성이 일부 해소됐다는 평가가 나온다. 그는 엔비디아의 GPU 기술 개발뿐 아니라 주요 고객사와의 협상, AI 기업 투자, 데이터센터 생태계 구축까지 직접 이끌어 왔다. 엔비디아의 경영 공백이 장기화하면 AI 산업 전체의 투자와 사업 확장에도 차질이 생길 수 있다는 전망이 나왔다. 토머스 마틴 글로벌트인베스트먼츠 수석 포트폴리오 매니저는 로이터에 \"젠슨 황이 엔비디아와 AI 투자 시장에 특별히 중요한 인물이라는 생각이 있었고, 오늘 시장에서 그것이 확인되고 있다\"라고 말했다. 그러나 중요한 문제 하나가 해결됐을 뿐 다른 문제들이 어떻게 전개될지는 지켜봐야 한다고 덧붙였다. 이번 반등은 직전 주의 폭락과도 대조된다. 엔비디아 주가는 지난주에만 약 23% 하락했다. 황의 복귀 소식에 30% 이상 급등했지만, 스캔들이 처음 불거지기 이전 수준까지 회복하지는 못했다. AI 관련주의 반등에도 투자자들이 제기해 온 의문은 남아 있다. 막대한 자금이 투입되는 AI 데이터센터 사업의 수익성과 기업들의 차입 부담, 향후 규제 강화 가능성 등은 황의 복귀와 별개로 해결해야 할 문제다. 이번 급등은 엔비디아의 경영 안정이 AI 산업 전체의 투자 심리에 얼마나 큰 영향을 미치는지 보여줬다. 황의 복귀로 당장의 불확실성은 줄었지만, AI 인프라 투자에 대한 신뢰가 지속적으로 회복될지는 기업들의 실적과 수익성에 달려 있다는 평가다. 임대준 기자 ydj@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "젠슨 황의 CEO 복귀 소식에 엔비디아 주가가 31% 급등해 시총이 약 9500억 달러 늘고, 반도체·데이터센터주와 나스닥까지 동반 반등했다.",
+      "detail": "23일 엔비디아 주가는 전 거래일보다 31.27% 오른 164.78달러에 거래됐고 장중 36% 넘게 상승했다. 하루 만에 늘어난 시총만 약 9500억 달러로, 20여 년 만에 최대 일일 상승률을 기록할 가능성이 커졌다. 상승세는 증시 전체로 번져 나스닥 6%대, S&P500 5% 안팎, 필라델피아 반도체 지수는 13%가량 급등했다. 코어위브·아이렌·네비우스 등 AI 데이터센터주도 20% 넘게 올랐다. 엔비디아는 칩 공급뿐 아니라 AI 기업 투자·GPU 구매 자금 조달까지 관여해 황의 퇴진이 산업 전반을 흔들 수 있다는 불안이 컸던 만큼, 복귀로 불확실성이 일부 해소됐다는 평가다. 다만 직전 주 23% 하락 이전 수준까지 회복하진 못했고 수익성·차입 부담 등 과제는 남았다.",
+      "points": [
+        "엔비디아 주가 31% 급등, 시총 하루 만에 약 9500억 달러 증가",
+        "나스닥 6%대·필라델피아 반도체 지수 13%가량 동반 급등",
+        "코어위브·아이렌·네비우스 등 데이터센터주 20% 이상 상승",
+        "황의 경영 공백이 AI 산업 투자 차질로 이어질 우려가 해소",
+        "데이터센터 수익성·차입 부담·규제 등 근본 과제는 여전"
+      ],
+      "takeaway": "엔비디아 경영 안정이 AI 산업 전체 투자 심리에 얼마나 큰 영향을 미치는지 확인됐지만, 신뢰의 지속 회복은 기업들의 실적과 수익성 입증에 달려 있다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -75,11 +120,17 @@
       "published": "2026-11-23T20:07:15+00:00",
       "thumbnail": "",
       "title_ko": "젠슨 황 복귀 배경은…트럼프 개입·주가 폭락·후임자 난항",
-      "summary": "젠슨 황의 복귀를 거부했던 엔비디아 이사회가 불과 엿새 만에 결정을 뒤집은 데에는 도널드 트럼프 미국 대통령의 직접 개입과 주가 폭락, 후임자 물색의 어려움 등이 복합적으로 작용한 것으로 분석된다. 특히 백악관이 JD 밴스 부통령까지 동원해 이사회를 설득한 것으로 알려져, 미국 정부의 개입이 복귀 결정에 중요한 역할을 했다는 평가가 나온다.악시오스는 23일(현지시간) 엔비디아 이사회가 황의 복귀를 결정한 이유로 트럼프 대통령의 개입, 주가 폭락, 실리콘밸리의 반발, 창업자를 대체하기 어려운 경영 구조, 이사회의 감독 강화 조치 등",
-      "detail": "젠슨 황의 복귀를 거부했던 엔비디아 이사회가 불과 엿새 만에 결정을 뒤집은 데에는 도널드 트럼프 미국 대통령의 직접 개입과 주가 폭락, 후임자 물색의 어려움 등이 복합적으로 작용한 것으로 분석된다. 특히 백악관이 JD 밴스 부통령까지 동원해 이사회를 설득한 것으로 알려져, 미국 정부의 개입이 복귀 결정에 중요한 역할을 했다는 평가가 나온다. 악시오스는 23일(현지시간) 엔비디아 이사회가 황의 복귀를 결정한 이유로 트럼프 대통령의 개입, 주가 폭락, 실리콘밸리의 반발, 창업자를 대체하기 어려운 경영 구조, 이사회의 감독 강화 조치 등 5가지를 꼽았다. 엔비디아 이사회는 지난 17일 실적 발표에서 황을 CEO로 복귀시킬 의사가 없다고 밝혔다. 당시 하비 존스 이사회 의장은 그의 행동이 회사의 윤리 규정과 기업문화에 부합하지 않는다며 사임 결정을 유지하겠다는 입장을 밝혔다. 그러나 엿새 만인 23일에는 황을 CEO와 사장, 이사회 이사로 복귀시키기로 만장일치로 결정했다. 이러한 입장 변화에서 가장 주목받는 것은 트럼프 대통령의 개입이다. 트럼프는 지난 16일부터 황의 복귀를 공개적으로 지지했으며, 23일 CNBC 인터뷰에서는 이사회와 직접 또는 간접적으로 접촉했다고 밝혔다. 그는 자신의 개입이 \"매우 중요했다\"라며 이사회가 백악관이 원하는 결정을 내렸다고 말했다. 실제로 트럼프 대통령은 이사회를 설득하기 위해 JD 밴스 부통령까지 동원했다. 월스트리트저널(WSJ)은 트럼프가 황의 복귀를 추진하면서 밴스에게 이사회 설득을 맡겼다고 보도했다. 밴스는 엔비디아 이사회에 미국 정부가 황을 국가안보 위험 인물로 판단하지 않는다는 입장을 전달한 것으로 알려졌다. 미국 정부는 황의 복귀와 관련해 국가안보 문제에 대한 의견도 전달했다. 엔비디아는 공식 발표에서 정부 고위 당국자들의 의견을 청취했으며, 이를 토대로 이사회가 황의 복귀에 국가안보상 위험이 없다고 판단했다고 밝혔다. 이는 중국 정보기관의 접근 의혹이 제기된 황을 다시 경영에 참여시키는 데 중요한 근거가 됐다. 그러나 이사회가 처음 황의 사임을 받아들인 이유는 국가안보 문제뿐 아니라 개인적 행동과 기업 윤리 문제였다. 정부의 국가안보 관련 의견이 기존의 윤리적 판단까지 바꿀 수 있는지는 별개의 문제로 남아 있다. 주가 폭락에 따른 투자자들의 압박도 중요한 요인이었다. 엔비디아 주가는 황의 사임 이후 AI 투자 수익성에 대한 불안과 맞물려 급락했다. 황의 퇴진이 엔비디아의 성장 전략을 흔들 수 있다는 전망까지 나오면서 AI 관련주 전반으로 매도세가 번졌다. 반대로 황의 복귀 발표 직후 엔비디아 주가는 장중 30% 이상 급등했다. 이는 투자자들이 엔비디아의 기술 경쟁력과 사업 전략을 황 개인의 리더십에 얼마나 크게 의존하고 있는지 보여주는 사례로 받아들여졌다. 실리콘밸리에서도 복귀 요구가 이어졌다. 일론 머스크 CEO를 비롯한 주요 기술기업 경영진이 황을 공개적으로 지지했으며, 엔비디아 직원과 투자자들도 복귀를 촉구했다. 황은 지난 17일 자신을 다시 CEO로 복귀시켜 달라는 직원과 주주, 고객사, 협력사의 요구가 이어지고 있다며 복귀 의사를 직접 밝혔다. 후임 CEO를 찾기 어렵다는 현실도 이사회의 선택에 영향을 미친 것으로 분석된다. 황은 1993년 엔비디아를 공동 창업한 이후 30년 넘게 회사를 이끌었으며, GPU 기술 개발뿐 아니라 주요 고객사와의 관계, AI 기업 투자, 데이터센터 생태계 구축까지 직접 관여해 왔다. 특히 엔비디아는 최근 AI 기업에 대한 지분 투자와 GPU 구매 자금 지원을 통해 반도체 판매를 넘어 AI 산업 전반에 영향력을 행사해 왔다. 이러한 공격적인 사업 전략은 황 개인의 판단과 주요 기업 경영진과의 관계에 상당 부분 의존해 왔다는 평가를 받는다. 이사회가 내부와 외부에서 후임자를 찾더라도 황과 같은 방식으로 사업을 이끌기는 쉽지 않다는 것이다. 임시 CEO를 맡았던 콜레트 크레스 최고재무책임자(CFO)는 재무와 경영 관리에 전문성을 갖췄지만, 황이 담당했던 기술 개발과 사업 확장까지 대체할 수 있을지는 의문이 제기됐다. 엔비디아가 최근 감독 체계를 강화한 점도 이사회가 복귀를 승인하는 데 도움이 됐을 것으로 분석된다. 이사회는 황이 외국 정보기관의 접근 대상이 됐다는 의혹을 조사하기 위해 독립위원회를 구성했으며, 지난 17일에는 국가안보와 반도체 수출 통제를 감독하는 별도 위원회도 설치했다. 23일 복귀 발표에서는 최고준법책임자(CCO)를 새로 선임하고, 관련 조사를 끝까지 진행하겠다고 밝혔다. 황을 경영에 복귀시키면서도 국가안보와 규정 준수 문제에 대한 독립적인 감독은 유지하겠다는 것이다. 그러나 이사회의 결정에 대한 비판도 나오고 있다. 기업 지배구조 전문가들은 이사회가 외부의 압력과 주가 하락 때문에 기존 방침을 바꾸면서 독립적인 감독 권한을 약화시켰다고 지적했다. 특히 창업자의 경영 능력에 대한 의존도가 높을수록 이사회가 경영진의 잘못된 행동을 통제하기 어려워질 수 있다는 문제도 제기됐다. 결국 이번 복귀 결정은 황을 대체하기 어려운 엔비디아의 경영 구조와 그의 퇴진이 AI 산업 전체에 미치는 영향력을 동시에 보여줬다. 황은 CEO 자리를 되찾았지만, 엔비디아 이사회에는 창업자의 경영 능력에 의존하면서도 독립적인 감독 기능을 유지해야 하는 과제가 남았다. 임대준 기자 ydj@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "복귀를 거부했던 엔비디아 이사회가 엿새 만에 입장을 뒤집은 배경에는 트럼프의 직접 개입, 주가 폭락, 실리콘밸리 반발, 대체 불가한 경영 구조 등이 복합적으로 작용했다.",
+      "detail": "악시오스는 이사회가 황 복귀를 결정한 이유로 트럼프 개입, 주가 폭락, 실리콘밸리 반발, 창업자를 대체하기 어려운 경영 구조, 감독 강화 조치 등 다섯 가지를 꼽았다. 지난 17일 복귀 불가를 못 박았던 이사회는 23일 만장일치로 입장을 뒤집었다. 특히 트럼프는 CNBC에서 이사회와 접촉했다고 밝혔고 JD 밴스 부통령까지 동원해 '정부가 황을 국가안보 위험으로 보지 않는다'는 입장을 전달했다. 황 사임의 본래 이유가 혼외 관계 등 윤리 문제였던 만큼 안보 해명이 윤리적 판단까지 바꿀 수 있는지는 별개 쟁점으로 남았다. 이사회는 독립위원회·준법 감독 체계를 유지하겠다고 밝혔으나, 전문가들은 외압에 밀려 독립적 감독 권한을 약화시켰다고 비판했다.",
+      "points": [
+        "악시오스가 꼽은 복귀 5대 요인: 트럼프 개입·주가 폭락·실리콘밸리 반발·대체 불가 구조·감독 강화",
+        "트럼프, JD 밴스 부통령 동원해 '국가안보 위험 아님' 입장 전달",
+        "사임 본래 사유인 윤리 문제까지 해소됐는지는 별개 쟁점",
+        "30년 창업자 황을 대체할 후임 찾기가 현실적으로 어려움",
+        "지배구조 전문가들 '외압에 이사회 독립 감독 약화' 비판"
+      ],
+      "takeaway": "이번 복귀는 황을 대체하기 어려운 엔비디아의 구조와 그의 산업적 영향력을 동시에 드러냈으며, 이사회는 창업자 의존과 독립 감독 유지라는 과제를 안게 됐다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -90,11 +141,17 @@
       "published": "2026-11-23T19:50:17+00:00",
       "thumbnail": "",
       "title_ko": "젠슨 황, 사임 11일 만에 엔비디아 CEO 복귀…트럼프 직접 개입",
-      "summary": "젠슨 황이 사임 11일 만에 엔비디아 CEO로 복귀했다. 복귀를 거부했던 이사회가 도널드 트럼프 미국 대통령의 개입 이후 결정을 뒤집은 것으로, 황의 복귀를 요구해 온 투자자와 AI 업계의 요구가 받아들여졌다.엔비디아는 23일(현지시간) 공식 발표를 통해 이사회가 만장일치로 황의 CEO 복귀를 승인했다고 밝혔다. 이에 따라 황은 즉시 CEO와 사장, 이사회 이사직에 복귀했다.엔비디아는 이사회가 황과 여러 차례 논의하고 면담한 끝에 그의 정직성과 경영 능력에 대한 신뢰를 회복했다고 설명했다. 특히 미국 정부 고위 당국자들의 의견을 청",
-      "detail": "젠슨 황이 사임 11일 만에 엔비디아 CEO로 복귀했다. 복귀를 거부했던 이사회가 도널드 트럼프 미국 대통령의 개입 이후 결정을 뒤집은 것으로, 황의 복귀를 요구해 온 투자자와 AI 업계의 요구가 받아들여졌다. 엔비디아는 23일(현지시간) 공식 발표를 통해 이사회가 만장일치로 황의 CEO 복귀를 승인했다고 밝혔다. 이에 따라 황은 즉시 CEO와 사장, 이사회 이사직에 복귀했다. 엔비디아는 이사회가 황과 여러 차례 논의하고 면담한 끝에 그의 정직성과 경영 능력에 대한 신뢰를 회복했다고 설명했다. 특히 미국 정부 고위 당국자들의 의견을 청취한 결과 황의 복귀가 국가안보에 위험을 초래하지 않는다고 판단했다고 밝혔다. 하비 존스 엔비디아 이사회 의장은 \"이사회는 젠슨이 엔비디아를 이끌 적임자이며, 그의 복귀가 주주와 직원, 협력사, 고객 모두에게 최선의 이익이라고 믿는다\"라고 말했다. 이번 결정에는 트럼프 대통령의 개입이 중요한 역할을 했다. 트럼프 대통령은 이날 CNBC 인터뷰에서 엔비디아 이사회와 직접 또는 간접적으로 접촉했으며, 황의 복귀를 위해 자신이 개입한 것이 매우 중요했다고 밝혔다. 그는 엔비디아 이사회에 황의 복귀가 국가안보에 문제가 되지 않는다는 정부 차원의 보증을 제공했다고 설명했다. 또 트루스소셜을 통해 이사회의 복귀 결정이 \"옳고 적절한 결정\"이라며 미국 경제의 성공과 번영을 위해 황의 리더십이 필요하다고 강조했다. 이번 복귀는 불과 며칠 전까지 황의 재기용을 거부했던 엔비디아 이사회의 방침을 뒤집은 것이다. 황은 여러 차례의 혼외 관계가 드러난 뒤 지난 12일 CEO와 이사회 이사직에서 물러났다. 당시 이사회는 그의 행동이 회사의 윤리 규정과 기업문화에 부합하지 않는다는 이유로 사임을 받아들였으며, 이후 복귀 가능성도 배제해 왔다. 그러나 엔비디아 주가가 급락하고 AI 관련주까지 동반 하락하면서 복귀를 요구하는 목소리가 커졌다. 일론 머스크 CEO를 비롯한 실리콘밸리 주요 인사들이 공개적으로 지지 의사를 밝혔고, 복귀 청원에는 18만명 이상이 서명했다. 황은 성명을 통해 \"새로운 산업혁명이 시작되는 시점에 세계에서 가장 중요한 기술 기업 중 하나인 엔비디아를 다시 이끌게 돼 영광\"이라며 \"더 큰 겸손과 새로운 책임감을 가지고 역할을 수행하겠다\"라고 말했다. 이어 이사회와 직원, 주주, 협력사들의 지지에 감사를 표하며 \"빨리 업무에 복귀하고 싶다\"라고 밝혔다. 임시 CEO를 맡았던 콜레트 크레스는 다시 최고재무책임자(CFO) 업무에 집중하게 된다. 존스 의장은 이사회 의장직을 계속 맡는다. 황의 복귀에도 엔비디아를 둘러싼 조사와 법적 문제는 남아 있다. 엔비디아는 외국 정보기관의 접근 의혹을 조사하는 독립위원회를 운영하고 있으며, 국가안보와 반도체 수출 통제를 감독하는 이사회 위원회도 신설했다. 미국 증권거래위원회(SEC)와 법무부의 조사 및 주주 소송도 계속되고 있다. 황의 복귀 소식에 엔비디아 주가는 23일 장중 30% 이상 급등했으며, AI 반도체와 데이터센터 관련주도 일제히 상승했다. 시장이 황의 복귀를 환영한 가운데, 엔비디아는 경영 안정과 함께 남아 있는 규제·법적 문제를 해결해야 하는 과제를 안게 됐다. 임대준 기자 ydj@aitimes.com",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "summary": "혼외 관계로 물러났던 젠슨 황이 사임 11일 만에 엔비디아 CEO로 복귀했으며, 트럼프의 개입 이후 이사회가 만장일치로 결정을 뒤집었다.",
+      "detail": "엔비디아는 23일 이사회가 만장일치로 황의 CEO·사장·이사직 복귀를 승인했다고 발표했다. 이사회는 여러 차례 면담 끝에 그의 정직성과 경영 능력에 대한 신뢰를 회복했고, 정부 고위 당국자 의견 청취 결과 복귀가 국가안보에 위험이 없다고 판단했다고 밝혔다. 트럼프는 CNBC에서 이사회와 직간접 접촉했으며 자신의 개입이 '매우 중요했다'고 밝혔고, 트루스소셜에 '옳고 적절한 결정'이라고 적었다. 황은 여러 혼외 관계가 드러나 지난 12일 물러났으나, 주가 급락과 머스크 등 실리콘밸리의 지지, 18만 명 이상 서명한 청원 속에 복귀했다. 다만 외국 정보기관 접근 의혹 조사, SEC·법무부 조사, 주주 소송 등 법적 문제는 그대로 남았다.",
+      "points": [
+        "이사회 만장일치로 황의 CEO·사장·이사직 복귀 승인",
+        "트럼프, 정부 차원의 국가안보 보증 제공하며 개입",
+        "황은 '더 큰 겸손과 새 책임감으로 역할 수행' 입장 밝혀",
+        "임시 CEO였던 콜레트 크레스는 CFO 업무로 복귀",
+        "외국 정보기관 접근 의혹·SEC·법무부 조사·주주 소송은 지속"
+      ],
+      "takeaway": "시장은 복귀를 환영했지만, 윤리 사임을 뒤집은 결정과 남은 규제·법적 조사로 인해 엔비디아는 경영 안정과 신뢰 회복이라는 이중 과제를 떠안았다.",
+      "category": "산업/투자",
       "metric": ""
     },
     {
@@ -104,14 +161,20 @@
       "source": "Hacker News",
       "published": "2026-11-23T17:19:25+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "에이전트는 스크린샷+접근성 트리로 화면을 인식하고 좌표·요소명으로 클릭",
+        "접근성 트리 텍스트는 1984년 시작된 화면 읽기 기술에서 유래",
+        "모델이 좌표를 텍스트로 써내야 해 작은 타깃·해상도 변화에 취약",
+        "2024 OSWorld에서 스크린샷만 본 모델은 20개 중 1개꼴만 성공",
+        "스크린샷 단독·접근성 트리·요소 ID 클릭 3가지 설정을 비교 실험"
+      ],
       "comments": 20,
       "hn_url": "https://news.ycombinator.com/item?id=50615520",
-      "title_ko": "How should an LLM see a computer?",
-      "summary": "",
-      "detail": "Introduction Claude Code and Codex can both use your computer. Under the hood they work in a similar manner: both can give the model a screenshot and an accessibility tree, a text description of every button on screen, and let it click by position or by naming an element. The text version of the screen was built decades ago, for people who couldn’t see it. In 1984, two IBM mathematicians, Jim Thatcher and his former thesis adviser, Jesse Wright, who was blind, started a side project to read the PC’s screen out loud. When GUIs turned the screen into pixels, apps had to start describing themselves instead. Microsoft shipped Active Accessibility in 1997, Sun started AT-SPI for Linux in 2001, and Apple added its Accessibility API in 2002. This text has been useful for agents too. On the 2024 OSWorld benchmark, models looking only at screenshots completed about one task in twenty, whereas most models reading the screen as text performed better. How do those results hold up with stronger models? We tested screenshots on their own and with the accessibility tree on seven models, and used the results to decide how our QA agent, TREX, should see the screen. What's so hard about clicking a button? A person clicks a button by moving the mouse to it. A model, on the other hand, looks at a screenshot and has to write the coordinates out as text (e.g., ‘x=523, y=217’) before clicking on it. Getting these numbers off by a few pixels can mean it clicks the wrong thing. The same button sits at different coordinates on different screen and window sizes, so the guesses get worse when the resolution changes. Also, the model’s vision works against it as it doesn’t see a screenshot pixel by pixel. The image is initially shrunk to fit the model's size limit, then cut into tiny squares, each dozens of pixels wide. But a click still has to land on one exact pixel. Small targets are hard. On ScreenSpot-Pro, a 2025 benchmark with tiny targets on high resolution screens, the best model at release hit the right target only 18.9% of the time. Anthropic’s own docs warn that Claude “might make mistakes or hallucinate when outputting specific coordinates.” When OSWorld came out in 2024, human testers were able to complete 72% of its tasks, and the best model about 12%. The authors found that models struggled with two things: turning ‘click Save’ into the right point on the screen, and knowing how to operate the software. The first problem has a seemingly obvious fix. The accessibility tree already reveals each button's location, so the model doesn't have to go through the trouble of finding pixels. Go one step further, and the model doesn’t even need coordinates; it can pick a button by ID and let the harness click it. To test this, we built three setups, each building upon the last: - Screenshots alone - Adding an accessibility tree (clicking by coordinates) - Adding clicks by element IDs Every setup used the same agent on 172 OSWorld tasks, with one attempt per task, a 50-step",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "LLM은 컴퓨터 화면을 어떻게 봐야 하는가",
+      "summary": "컴퓨터를 조작하는 AI 에이전트가 화면을 스크린샷으로만 볼지, 접근성 트리(텍스트) 등을 함께 볼지 비교 실험한 QA 업체의 분석 글.",
+      "detail": "Claude Code와 Codex 같은 에이전트는 스크린샷과 더불어 화면 속 모든 버튼을 텍스트로 기술한 '접근성 트리'를 모델에 제공하고, 위치나 요소 이름으로 클릭하게 한다. 이 텍스트는 원래 시각장애인을 위해 1984년부터 개발된 화면 읽기 기술에서 비롯됐다. 모델은 스크린샷에서 좌표를 텍스트로 써내야 해 몇 픽셀만 어긋나도 엉뚱한 곳을 클릭하고, 작은 타깃·고해상도에서 특히 취약하다(ScreenSpot-Pro 최고 모델 정확도 18.9%). 필자들은 7개 모델을 대상으로 스크린샷 단독, 접근성 트리 추가(좌표 클릭), 요소 ID 클릭의 세 가지 설정을 OSWorld 172개 과제로 비교해 자사 QA 에이전트 TREX의 화면 인식 방식을 결정했다.",
+      "takeaway": "컴퓨터 조작 에이전트의 성패는 '화면을 어떻게 보여줄 것인가'에 크게 좌우되며, 접근성 트리와 요소 ID 기반 클릭이 좌표 추정의 한계를 보완하는 실용적 대안이 될 수 있다.",
+      "category": "AI 활용/팁",
       "metric": "▲ [] · 💬 20"
     },
     {
@@ -121,14 +184,20 @@
       "source": "Hacker News",
       "published": "2026-11-23T16:01:20+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "앤트로픽 IPO를 AI 버블의 정점으로 규정",
+        "황 복귀는 시장을 띄웠을 뿐 근본 문제 미해결",
+        "데이터센터 반대 여론·허가·전력·물·소음 분쟁이 건설 둔화 유발",
+        "실제 컴퓨팅 성장 기대치가 시장 예상보다 약 절반 낮다는 주장",
+        "순환 금융 부채가 첫 디폴트를 계기로 연쇄 붕괴할 것이라 경고"
+      ],
       "comments": 52,
       "hn_url": "https://news.ycombinator.com/item?id=50614037",
-      "title_ko": "Buckle Up the AI Bubble Is Popping",
-      "summary": "",
-      "detail": "Buckle Up! The AI Bubble is Popping Last week’s Anthropic IPO was the height of the bubble. From now on it’s chaos and, unfortunately, eventually a recession. The news this morning that Trump reinstated, or twisted Nvidia’s board to reinstate Jensen Huang is just his typical and predictable way of thinking of the market as a proxy of his manhood. It won’t solve any problems even though markets are temporarily up. Because the main problem is that very very rich people in Silicon Valley only just heard the news, via the midterms, that normal people hate them, and hate data centers, and are stopping them from happening. Literally, until now, the nerds were still computing the costs of data centers in terms of the cost of land and equipment and maybe the workers who they needed to build them. They think that way because they are trained to think that way. They have no sense of politics whatsoever until they get (consistently) surprised by it. I know this because I used to be a nerd like that. The only difference is that I didn’t think politics was stupid, I just realized I had no idea how it worked. Whereas the God-complex infused AI founders really think that, because they are good at engineering, they are smarter and wiser than whatever happens in DC. It means they have no finger on the pulse of what is actually happening. The consequences of this data center construction slow-down are important, and somewhat subtle. I don’t work at a hedge fund anymore, but if I did I would be backing out of the market values and circular financing deals and interest rates (including long-term interest rates) the following question: what is the implied rate of growth of compute that all of the dealmaking implies? It’s not just one number, it’s a graph of the rate of growth of compute over the next 5 years. And that graph is being challenged by the pushback of data center protests and new laws and fights against permitting for the electric grid, access to water, and concerns over noise and air pollution. What it means is that there’s a new graph of expected compute growth, and it is smaller than what the market thinks it is. The delta between those two graphs is about half the size of the larger graph. It’s not an estimation error, it’s a big deal. And so it’s not going to be adjusted by a small or even major shift in market values of the big companies. Because there’s an avalanche of debts that depend on this graph being right, and when the first few loans go into default, or even before they do but their companies are pushed to provide proof that they will get paid, their failures will put other debts into doubt, and the spaghetti plate of circular financing will slowly and then quickly unwind, with investors getting the fuck out of the way while they still can. The only thing in our economy that’s really growing right now is the healthcare sector, basically because people are getting older and want to stay healthy. But even that sector is going through chaos due",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "단단히 대비하라, AI 버블이 터지고 있다",
+      "summary": "앤트로픽 IPO를 버블의 정점으로 본 필자가, 데이터센터에 대한 대중의 반발과 순환 금융 구조를 근거로 AI 버블 붕괴와 경기 침체를 경고하는 칼럼.",
+      "detail": "필자는 지난주 앤트로픽 IPO를 버블의 정점으로 규정하고, 트럼프가 엔비디아 이사회를 압박해 황을 복귀시킨 것은 시장을 자신의 남성성의 대리지표로 여기는 전형적 행태일 뿐 문제를 해결하지 못한다고 본다. 핵심 문제는 실리콘밸리 부자들이 뒤늦게 중간선거를 통해 '보통 사람들이 자신들과 데이터센터를 싫어하며 건설을 막고 있다'는 사실을 깨달았다는 점이다. 엔지니어들은 데이터센터 비용을 토지·장비로만 계산할 뿐 정치 감각이 없다고 지적한다. 데이터센터 건설 둔화로 향후 5년 컴퓨팅 성장 기대치가 시장 예상보다 절반가량 낮아지고, 순환 금융에 얽힌 부채가 첫 디폴트를 계기로 연쇄적으로 풀리며 투자자들이 빠져나갈 것이라고 전망한다.",
+      "takeaway": "AI 인프라 투자의 핵심 변수는 기술이 아니라 데이터센터를 둘러싼 정치·사회적 반발이며, 이것이 꺾는 컴퓨팅 성장 기대와 순환 금융 구조가 버블 붕괴의 뇌관이 될 수 있다는 경고다.",
+      "category": "산업/투자",
       "metric": "▲ [] · 💬 52"
     },
     {
@@ -138,12 +207,18 @@
       "source": "Simon Willison",
       "published": "2026-11-23T12:46:35+00:00",
       "thumbnail": "",
-      "title_ko": "Ladybird's first alpha release",
-      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, or code brought in from Ladybird's even more ambitious predecessor project SerenityOS. This morning the Ladybird project released their first alpha, which means you can now install the browser (on mac",
-      "detail": "Ladybird’s first alpha release 23rd November 2026 Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components—HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components—things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, or code brought in from Ladybird’s even more ambitious predecessor project SerenityOS. This morning the Ladybird project released their first alpha, which means you can now install the browser (on macOS or Linux) without having to compile it yourself! I’ve been trying it out today, and it’s very impressive. It feels fast, the UI is lightweight and intuitive, and most of the websites I’ve tried to load in it have worked as they should. It looks like this (showing my video-compressor tool): Here’s the process tree after I opened six tabs in one window and another tab in a second window (generated by this script, thanks Claude): Ladybird (72925) [240 MB] └── Hub (72926) [61 MB] ├── RequestServer (72927) [29 MB] ├── ProcessReaper (72928) [1 MB] ├── Compositor (72930) [123 MB] ├── RequestServer (72953) [36 MB] ├── WebContent (72984) [819 MB] ├── MediaServer (73006) [118 MB] ├── VideoDecoderServer (73007) [20 MB] ├── WebContent (73052) [144 MB] ├── WebContent (73057) [73 MB] ├── WebContent (73073) [166 MB] ├── WebContent (73094) [70 MB] ├── WebContent (73112) [116 MB] ├── RequestServer (73113) [27 MB] └── WebContent (73185) [60 MB]Ladybird runs different tabs in different processes, an isolation mechanism used by most browsers (well, technically Chrome uses a process-per-site). I tried Ladybird against several of my more advanced tool examples—like the video-compressor shown above, which runs ffmpeg compiled to WebAssembly. I had it resize its own screenshot using my image-resize tool. It happily runs my Pyodide REPL (Python compiled to WebAssembly) too. The one thing I tried that didn’t work was Datasette Lite, which runs Pyodide in a complicated arrangement of service workers and web workers. Attempting to start Datasette Lite displays this error: undefined is not a function (evaluated from 'navigator.serviceWorker.startMessages') I filed an issue about this, then found a FIXME annotation in the source code. The October explosion The project has been leaning heavily into coding agents this year. On February 23, 2026 Andreas Kling published Ladybird adopts Rust, with help from AI, describing how they ported parts of their LibJS JavaScript engine from C++ to 25,000 lines of Rust in two weeks using Claude Code and Codex. Here’s the GitHub contributions chart for Ladybird over the past twelve months: That uptick in October corresponds to the landing of a wealth of big improvements. This Month in Ladybird — October 2026 describes what happened. In addition to moving style and layout to their own thread, landing a new ",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "Ladybird 브라우저, 첫 알파 버전 공개",
+      "summary": "독자적 엔진으로 처음부터 만든 신생 브라우저 Ladybird가 컴파일 없이 설치 가능한 첫 알파를 공개했다.",
+      "detail": "Ladybird는 HTML 파싱, CSS 엔진, 레이아웃, 자바스크립트, 웹어셈블리까지 대부분을 자체 구현한 야심 찬 신생 브라우저로, HarfBuzz·Skia·ffmpeg·SQLite 정도만 외부 컴포넌트를 쓴다. 이번 첫 알파로 macOS·Linux에서 직접 컴파일하지 않고도 설치할 수 있게 됐다. 체험 결과 속도가 빠르고 UI가 가벼우며 대부분의 사이트가 정상 동작했고, 탭마다 별도 프로세스로 격리하는 구조를 갖췄다. ffmpeg나 Pyodide(WASM) 기반 고급 도구도 돌아갔지만, 서비스워커를 복잡하게 쓰는 Datasette Lite는 아직 실패했다. 올해 프로젝트는 코딩 에이전트를 적극 활용해, Claude Code와 Codex로 2주 만에 LibJS 일부를 2만5천 줄의 Rust로 포팅하는 등 10월에 큰 개선이 몰렸다.",
+      "points": [
+        "HTML·CSS·JS·WASM까지 대부분을 자체 구현한 독립 브라우저",
+        "첫 알파로 macOS·Linux에서 컴파일 없이 설치 가능",
+        "탭별 프로세스 격리 등 주요 브라우저와 유사한 구조",
+        "ffmpeg·Pyodide 등 WASM 고급 도구는 동작, 서비스워커 복잡 사례는 아직 미지원",
+        "AI 코딩 에이전트로 2주 만에 JS 엔진 일부를 Rust 2.5만 줄로 포팅"
+      ],
+      "takeaway": "크롬·사파리 엔진 독점 구도 속에서 완전히 새로운 독립 엔진이 실사용 가능한 단계에 진입했다는 점에서 의미가 크다.",
+      "category": "도구 업데이트",
       "metric": ""
     },
     {
@@ -153,13 +228,18 @@
       "source": "Hacker News",
       "published": "2026-11-23T12:41:14+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "WSJ의 아모데이 남매 프로필에서 나온 일화",
+        "AI발 대량 실업과 정치 혼란 가능성을 인정",
+        "해법으로 몰입형 비디오게임을 제시했다는 슬랙 메시지 회자",
+        "'대중을 게임으로 달랜다'는 디스토피아적 발상이라는 비판"
+      ],
       "comments": 81,
       "hn_url": "https://news.ycombinator.com/item?id=50610830",
-      "title_ko": "Amodei reportedly suggested games could pacify masses after AI took their jobs (2015)",
-      "summary": "",
-      "detail": "T Dario Amodei reportedly suggested video games could pacify the masses after AI took their jobs. A profile of Dario and Daniela Amodei, published in the Wall Street Journal following Anthropic’s record-breaking IPO, includes an anecdote in which Dario seems to acknowledge the world-destabilizing potential of AI, then suggests a particularly dystopian solution: There, he engaged in debates with his fellow employees, suggesting that immersive video games might be a solution for the political strife caused by AI-induced joblessness, according to widely circulated Slack messages. Follow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates. Loading comments Getting the conversation ready...",
-      "takeaway": "",
+      "title_ko": "아모데이, 'AI 실업 대중을 게임으로 달랠 수 있다' 발언 논란",
+      "summary": "Anthropic CEO 다리오 아모데이가 AI발 실업으로 인한 정치 혼란을 몰입형 게임으로 달랠 수 있다고 언급했다는 일화가 보도됐다.",
+      "detail": "Anthropic의 기록적 IPO 이후 공개된 월스트리트저널의 다리오·다니엘라 아모데이 프로필에 논란이 될 만한 일화가 담겼다. 다리오가 AI의 세계 불안정화 잠재력을 인정하면서도, 그 해법으로 몰입형 비디오게임을 제시했다는 것이다. 사내 토론에서 'AI로 인한 실업이 낳는 정치적 갈등을 게임이 완화할 수 있다'고 말한 슬랙 메시지가 널리 회자됐다고 한다. 디스토피아적 발상이라는 비판이 따랐다.",
+      "takeaway": "선도 AI 기업 수장이 AI발 실업을 기정사실처럼 보고 대증적 해법을 거론했다는 점에서, 기술 리더들의 사회적 책임 인식을 둘러싼 논쟁을 자극한다.",
       "category": "기타",
       "metric": "▲ [] · 💬 81"
     },
@@ -170,12 +250,17 @@
       "source": "Claude Code 릴리스",
       "published": "2026-11-23T12:34:41+00:00",
       "thumbnail": "",
-      "title_ko": "v2.1.331",
-      "summary": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535) Added an API connectivity section to claude doctor that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested Added a notice when tap-mode voice dictation stops by itself, after 15 seconds without recognized speech or at its 2-minute l",
-      "detail": "Claude Code 2.1.331 변경사항(CHANGELOG):\n- Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS\n- Added `oidc.groups_jsonpath` to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)\n- Added an API connectivity section to `claude doctor` that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested\n- Added a notice when tap-mode voice dictation stops by itself, after 15 seconds without recognized speech or at its 2-minute limit\n- Added `CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION` to ask for uncompressed model responses behind a proxy that cuts compressed ones off; not advised yet for self-hosted runners or Remote Control\n- Added `CLAUDE_GATEWAY_IDP_CONNECT_BY_HOSTNAME=1` for Claude apps gateways: with `oidc.use_proxy: true`, sign-in requests hand the proxy an `https` IdP's hostname even with `NO_PROXY` set\n- Added `gen_ai.usage.*`, `gen_ai.response.model` and `gen_ai.operation.name` to `claude_code.llm_request` trace spans; `gen_ai.usage.input_tokens` includes prompt cache tokens\n- Added `optionalDependencies` to plugin manifests: plugins that install with the plugin listing them and can be disabled or uninstalled on their own\n- Fixed MCP tool calls hanging for up to 30 minutes on some malformed replies from a local or WebSocket server\n- Fixed PushNotification telling a headless run, such as a scheduled one, that the terminal was active in its first minute, instead of saying whether a mobile push was requested\n- Fixed `/install-github-app` skipping the repository step after setup warnings when no repository was found, and Esc not going back from its workflow list and sign-in steps\n- Fixed one-line tool results cut with no ellipsis in narrow windows, Markdown stars in the Auto mode tab of /permissions, and a hook's reason to stop a forked skill showing twice\n- Fixed `/diff` hiding its key hints and not selecting files in windows of 24 to 26 rows, and leaving out files added with `git add -N` in a repository with no commits\n- Fixed the first-run theme list showing too few themes in short windows, and /usage and other tall screens coming out garbled there\n- Fixed `/bug` in fullscreen hiding its Yes and No answers behind a long report, and Yes staying out of view in very short windows\n- Fixed /compact and auto-compact sometimes losing part of the conversation summary when the summary quoted certain XML tags\n- Fixed Claude not being told when permission rules on the Agent tool dropped its queued message to a subagent that had already ended\n- Fixed a Remote Control message sometimes showing above the reply that was finishing when it was sent\n- Fixed Stop hooks that read the transcript missing the last reply in Claude Desktop; SubagentStop hooks now wait for it too\n- Fixed turns and subagents failing in cloud sessions, or timing out on long replies els",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "Claude Code 2.1.331 업데이트",
+      "summary": "Bedrock·Google·Azure 등에서 터미널 Code Mode 지원이 추가되고 다수의 버그가 수정된 유지보수 릴리스.",
+      "detail": "Claude Code 2.1.331은 기능 추가와 다량의 버그 수정을 담은 릴리스다. 가장 눈에 띄는 변화는 Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry, AWS의 Claude Platform 터미널 세션에서 Code Mode를 지원하게 된 점이다. 진단 측면에서는 claude doctor에 API 연결 상태(HTTP 상태·오류 사유)를 알려주는 섹션이 추가됐다. 이 밖에 OIDC 그룹 읽기용 JSONPath 설정, 압축 응답 비활성화 환경변수, 트레이스 스팬 토큰 사용량 필드 등이 들어갔고, MCP 응답 오류로 도구 호출이 멈추던 문제와 /compact 요약 손실 등 여러 버그가 수정됐다.",
+      "points": [
+        "Bedrock·Google·Foundry·AWS 터미널에서 Code Mode 지원",
+        "claude doctor에 API 연결 진단 섹션 추가",
+        "압축 응답 비활성화 환경변수 등 프록시 관련 옵션 추가",
+        "MCP 도구 호출 멈춤, /compact 요약 손실 등 다수 버그 수정"
+      ],
+      "takeaway": "엔터프라이즈 클라우드 환경에서의 Code Mode 지원과 진단 기능 강화로 기업 도입 편의성이 한층 개선됐다.",
+      "category": "도구 업데이트",
       "metric": ""
     },
     {
@@ -185,12 +270,18 @@
       "source": "Hugging Face Blog",
       "published": "2026-11-23T08:20:37+00:00",
       "thumbnail": "",
-      "title_ko": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "summary": "",
-      "detail": "RoboTrack: Point tracking for real-world robotic manipulation 🤖 Models | 📄 Tech Report | 📊 Data | 💻 Code | 🌐 Project Page | 📈 Benchmark Deploying robots in real-world settings requires reliable perception throughout an interaction. To pick something up, a robot needs to follow the positions of its gripper and the object as they move. In a laboratory, a robot handling a pipette must keep track of its tip while aligning it with the opening of a tube. These tasks become harder when nearby objects clutter the view, the gripper obscures the object being handled, or the viewing angle changes. One way to help robots follow these interactions is to track specific locations on the objects they handle. This is the idea behind point tracking. Given a location in one video frame, a tracker estimates where that same point appears in subsequent frames, when it is occluded, and where it reappears. These trajectories can help robots learn from demonstrations, plan and guide movements, and model how objects respond to actions. Robotics systems often rely on off-the-shelf trackers to automatically annotate motion in videos and provide feedback during execution. And current trackers score well on established robotics benchmarks, suggesting they could be ready for wider use in real-world systems. We wanted to see whether those results hold up across the varied scenes, viewpoints, and object interactions robots encounter in practice. We introduce RoboTrack, a benchmark and training data suite for point tracking in robotic manipulation. RoboTrack-Bench contains 307 human-annotated videos from DROID, Ego-Exo4D, MolmoAct 2, and EgoVerse, covering different robots and human hands, cluttered scenes, and first- and third-person viewpoints. To study how training data affects tracking in these settings, we also extend MolmoSpaces, Ai2’s simulation ecosystem for robot learning, to generate dense point tracks from simulated robot manipulation trajectories. This pipeline produces RoboTrack-15M, a new synthetic training dataset targeted toward robotic manipulation. RoboTrack is a benchmark and training data suite for point tracking in robotic manipulation. Built on MolmoSpaces, RoboTrack-15M (top-left) generates point tracks for training. Training with this simulated data improves tracking on real manipulation footage. RoboTrack-Bench (top-right) provides human-annotated point tracks in real manipulation videos. Our evaluations show that leading trackers score much lower on RoboTrack-Bench than on existing robotics benchmarks. Adding RoboTrack-15M to an existing tracker’s training improves performance on real manipulation video, with gains extending to other tracking benchmarks. We bring these pieces together on a real robot, using the resulting tracker to help guide pipette handling in wet-lab tasks. Today, we’re releasing both RoboTrack components and two new point tracking models: RoboTracker and RoboTracker-Warp. RoboTracker is a fine-tuned AllTracker model using our techniq",
-      "points": [],
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "RoboTrack: 실제 로봇 조작을 위한 포인트 트래킹",
+      "summary": "현실 로봇 조작 환경에 맞춘 포인트 트래킹 벤치마크·학습데이터·모델을 공개했다.",
+      "detail": "로봇이 물체를 집으려면 그리퍼와 대상의 위치를 상호작용 내내 추적해야 하는데, 가림·시점 변화·혼잡한 장면에서 이는 어려워진다. 이를 돕는 포인트 트래킹 성능을 실제 환경에서 검증하고자 Hugging Face는 RoboTrack을 공개했다. RoboTrack-Bench는 DROID·Ego-Exo4D 등에서 수집한 307개 영상에 사람이 포인트 경로를 라벨링한 벤치마크이며, MolmoSpaces 시뮬레이션을 확장해 1,500만 규모 합성 학습데이터 RoboTrack-15M도 만들었다. 기존 상위 트래커들이 실제 조작 영상에선 기존 벤치마크보다 훨씬 낮은 점수를 받았고, RoboTrack-15M을 학습에 추가하자 실제 영상 성능이 향상됐다. 함께 공개된 RoboTracker·RoboTracker-Warp 모델은 실제 로봇의 피펫 조작 작업 안내에 활용됐다.",
+      "points": [
+        "실제 로봇 조작 환경용 포인트 트래킹 벤치마크·데이터·모델 공개",
+        "RoboTrack-Bench: 307개 영상에 사람이 라벨링한 실측 포인트 경로",
+        "RoboTrack-15M: 시뮬레이션 기반 1,500만 규모 합성 학습데이터",
+        "기존 상위 트래커가 실제 조작 영상에선 점수 급락, 합성데이터 추가로 개선",
+        "AllTracker 기반 RoboTracker·RoboTracker-Warp 모델 공개"
+      ],
+      "takeaway": "기존 벤치마크의 높은 점수가 실제 로봇 환경에서 재현되지 않는다는 점을 드러내며, 현실적 인식 성능 향상의 실마리를 제시한다.",
+      "category": "연구/논문",
       "metric": ""
     },
     {
@@ -200,13 +291,18 @@
       "source": "Hacker News",
       "published": "2026-11-23T03:45:51+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "경찰관·IT·보안·정보분석 등 여러 직군의 대량 채용",
+        "GS-04~GS-13까지 폭넓은 급여 등급",
+        "워싱턴 DC·퀀티코·헌츠빌 등 전국 다수 지역 근무지",
+        "상당수 공고가 전 미국 시민권자 대상, 일부는 SkillBridge 한정"
+      ],
       "comments": 13,
       "hn_url": "https://news.ycombinator.com/item?id=50607247",
-      "title_ko": "The FBI has 5 mass hire positions for anyone looking for work",
-      "summary": "",
-      "detail": "POLICE OFFICER, GS-04/05/06, SECURITY DIVISION, NATIONWIDE (EXTERNAL HQ TALENT NETWORK) QUALITY ASSURANCE SPECIALIST, GS 1910 - 12/13, AIR WING SUPPORT UNIT, CIRG, CHICAGO,IL(EXTERNAL) MASS HIRE - IT SPECIALIST, GS 2210-7/9, Finance and Facilities Division, Washington DC (All US Citizens) HUMAN RESOURCES SPECIALIST, GS-0201-09/11/12, Human Resources Division, Workforce Planning Unit, ALL US CITIZENS INFORMATION SYSTEMS SECURITY OFFICER (ISSO), 2210, GS-12, SALT LAKE CITY SECURITY SPECIALIST, GS-0080-12, SECURITY DIVISION, HUNTSVILLE, AL (ALL U.S. CITIZENS) SECURITY SPECIALIST, GS-0080-07/09/11, SECURITY DIVISION, HUNTSVILLE, AL (ALL U.S. CITIZENS) LOGISTICS MANAGEMENT SPECIALIST, GS-0346-11, LABORATORY DIVISION, QUANTICO, VA (ALL U.S. CITIZENS) ELECTRONICS TECHNICIAN , GS-0856 GS 7/9, 11/12/13 MULTIPLE LOCATIONS (SKILLBRIDGE ONLY) TELECOMMUNICATIONS SPECIALIST/TACTICAL COMMUNICATOR GS-0391 11/12 MULTIPLE FIELD OFFICE LOCATIONS (SKILLBRIDGE ONLY) DIGITAL OPERATIONS SPECIALIST GS 2210 7/9/11/12 MULTIPLE LOCATIONS (SKILLBRIDGE ONLY) EQUIPMENT SPECIALIST-AVIATION GS -1670 9/11 QUANTICO VA (SKILLBRIDGE ONLY) Mass Hire-Electronics Technician, GS-0856-7/9, Finance and Facilities Division (FFD); Multiple Locations (All US Citizens) POLICE OFFICER, GS-07/09, SECURITY DIVISION, NATIONWIDE (EXTERNAL HQ TALENT NETWORK) IT SPECIALIST (SYSADMN/CUSTSPT), 2210, GS-7/9/11/12, MINNEAPOLIS FIELD OFFICE (ALL U.S. CITIZENS) IT SPECIALIST (SYSADMN/CUSTSPT), 2210, GS-7/9, ANCHORAGE FIELD OFFICE (ALL U.S. CITIZENS) SECURITY SPECIALIST, 0080, GS-7/9/11, MINNEAPOLIS FIELD OFFICE (ALL U.S. CITIZENS) MASS HIRE - TRAVEL ANALYST, GS-0501-7/9, Finance and Facilities Division, Pocatello, ID (All US Citizens) INTELLIGENCE ANALYST (IA) GS 7/9/11, Multiple Locations (All US Citizens) PARALEGAL SPECIALIST, GS0950-9/11 OFFICE OF THE GENERAL COUNSEL, WASHINGTON, D.C. (EXTERNAL ONLY) ACCOUNTANT (FORENSICS), 0510, GS-11/12/13, SELECT DIVISIONS, FIELD OFFICES, AND RESIDENT AGENCIES (ALL US CITIZENS) MASS HIRE - CONTRACT SPECIALIST, GS-1101-7/9/11, Finance and Facilities Division, Huntsville, AL/Clarksburg, WV (All US Citizens) EQUIPMENT SPECIALIST AUTOMOTIVE - 1670 GS 6/7/9/11 TALENT NETWORK (ALL US CITIZENS) WEAPONS OF MASS DESTRUCTION SPECIALIST, 1801-GS 12/13, CIRG, QUANTICO, VA (TALENT NETWORK) TELECOMMUNICATIONS SPECIALIST-TACTICAL COMMUNICATOR, 0391, GS 11/12/13, CRITICAL INCIDENTS RESPONSE GROUP, QUANTICO, VA(TALENT NETWORK) POLICE OFFICER, GS-07/09, SECURITY DIVISION, LOS ANGELES, CA (EXTERNAL TALENT NETWORK) HAZARDOUS DEVICES SPECIALIST - BOMBS, 1801, GS 13, CIRG, QUANTICO, VA, (U. S. CITIZEN) (TALENT NETWORK) LEAD OPERATIONS CENTER TECHNICIAN, 0392, GS-9, DENVER FIELD OFFICE (ALL U.S. CITIZENS) PROGRAM ANALYST - CONFIDENTIAL FILE ROOM, 0343, GS-9, DENVER FIELD OFFICE (ALL U.S. CITIZENS) MASS HIRE - FACILITY OPERATIONS SPECIALIST, GS-1640-7/9/11, Finance and Facilities Division, Washington DC, Quantico VA, and Huntsville AL (All US Citizens) AUTOMOTIVE MECHANIC GS-1670 7/9/11/1",
-      "takeaway": "",
+      "title_ko": "FBI, 구직자를 위한 다수 대량 채용 공고 게시",
+      "summary": "FBI가 경찰관·IT·보안·정보분석 등 여러 직군에 걸쳐 전국 단위 대량 채용 공고를 냈다.",
+      "detail": "FBI가 다양한 직군에 걸쳐 다수의 대량 채용(mass hire) 공고를 게시했다. 경찰관, IT 전문가·시스템관리, 정보보안 책임자(ISSO), 보안 전문가, 정보분석관, 회계·계약·물류 담당 등 직무가 포함되며 급여 등급은 GS-04부터 GS-13까지 폭넓다. 근무지는 워싱턴 DC, 퀀티코, 헌츠빌, 미니애폴리스, 앵커리지 등 전국 여러 지역에 분산돼 있고, 상당수가 전 미국 시민권자 대상이다.",
+      "takeaway": "AI 관련 소식은 아니지만, 해커뉴스에서 화제가 된 공공 분야 대규모 채용 흐름을 보여준다.",
       "category": "기타",
       "metric": "▲ [] · 💬 13"
     },
@@ -217,14 +313,20 @@
       "source": "Hacker News",
       "published": "2026-11-22T23:53:00+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "도구가 아니라 '검증 가능성'을 기준으로 AI 관여도를 구분",
+        "ZER0: AI 미관여 순수 수작업",
+        "READ: AI가 참고·영감만 제공('I make')",
+        "WRITE: AI와 협업해 수정('I fix')",
+        "EXECUTE: 결과물이 전적으로 AI 생성('I curate')"
+      ],
       "comments": 17,
       "hn_url": "https://news.ycombinator.com/item?id=50605445",
-      "title_ko": "0rwx – A simple model of AI usage, inspired by Unix permissions",
-      "summary": "",
-      "detail": "INTRODUCTION We need new language to talk about large language models. 0rwx is my attempt. A labelling system is vital for domain experts to talk about AI in a clear way. The difference between the 4 levels is not necessarily about what TOOL you use, but your ability to scrutinise the generated work. I have employed this simple framework to discuss my and others' work with less judgement and confusion, and I hope the 0rwx framework makes it just a little easier for you too. They are: ZER0 AI can't read or write to your work HAND MADEI read the docs painting w/paint playing music \"I think\" READ AI has read-only permissions AI INSPIREDreference images chord inspiration \"I make\" WRITE AI has read-write permissions AI COLLABORATIONgenerated collages loop generation \"I fix\" EXECUTE YOU can no longer read your work AI MADEI vibe code image generation song generation \"I curate\" You are welcome to use these logos, which I release into the public domain. Find more options at the repo!",
-      "takeaway": "",
-      "category": "기타",
+      "title_ko": "0rwx: 유닉스 권한에서 착안한 AI 사용 단계 모델",
+      "summary": "유닉스 파일 권한에 빗대 AI가 작업에 관여하는 정도를 4단계로 분류하는 프레임워크다.",
+      "detail": "대규모 언어모델을 둘러싼 대화에 더 명확한 언어가 필요하다는 문제의식에서 나온 분류 체계다. 핵심은 '어떤 도구를 쓰느냐'가 아니라 '생성 결과를 스스로 검증할 수 있느냐'로, 유닉스 권한(rwx)에 빗대 4단계를 제시한다. ZER0는 AI가 작업에 관여하지 않는 순수 수작업, READ는 AI가 참고·영감만 주는 단계, WRITE는 AI와 협업해 결과를 고치는 단계, EXECUTE는 결과물이 전적으로 AI가 만든 것이라 더 이상 사람이 통제하지 못하는 단계다. 저자는 이 틀로 자신과 타인의 작업을 덜 판단적으로 이야기할 수 있었다고 말한다.",
+      "takeaway": "AI 활용 정도를 명확히 소통할 공용 어휘를 제시해, 창작·업무에서 AI 기여를 덜 판단적으로 논의하도록 돕는다.",
+      "category": "AI 활용/팁",
       "metric": "▲ [] · 💬 17"
     },
     {
@@ -234,13 +336,17 @@
       "source": "Hacker News",
       "published": "2026-11-22T19:50:36+00:00",
       "thumbnail": "",
-      "points": [],
+      "points": [
+        "제목 기준 2026년 가을 AI와 'P 대 NP' 관련 화제",
+        "P 대 NP는 계산복잡도 이론의 대표적 미해결 난제",
+        "본문이 제공되지 않아 구체 내용은 확인 불가"
+      ],
       "comments": 5,
       "hn_url": "https://news.ycombinator.com/item?id=50603219",
-      "title_ko": "What Happened in Fall 2026: AI and P vs. NP",
-      "summary": "",
-      "detail": "",
-      "takeaway": "",
+      "title_ko": "2026년 가을에 무슨 일이 있었나: AI와 P 대 NP 문제",
+      "summary": "2026년 가을 AI와 계산복잡도 난제 'P 대 NP'를 둘러싼 화제를 다룬 해커뉴스 글이다.",
+      "detail": "본문 내용이 제공되지 않아 상세 요약은 어렵지만, 제목으로 보아 2026년 가을 사이 AI와 컴퓨터과학 최대 난제인 'P 대 NP' 문제가 맞물려 벌어진 사건·논의를 정리한 글로 보인다. P 대 NP는 '빠르게 검증 가능한 문제를 빠르게 풀 수도 있는가'를 묻는 미해결 난제다. AI가 이 난제에 어떤 식으로 관여했는지가 해커뉴스에서 화제가 된 것으로 추정된다.",
+      "takeaway": "AI가 수학·계산이론의 근본 난제 논의에 어떻게 얽히는지 주목받는 사례로 보인다(본문 미제공으로 추정).",
       "category": "기타",
       "metric": "▲ [] · 💬 5"
     }
